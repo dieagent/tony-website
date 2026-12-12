@@ -1,0 +1,73 @@
+.n-section.products-audiences {
+    background: linear-gradient(180deg, #3D51FF 15%,  #a6c9fb 50%, rgba(58, 212, 255, 0.10) 90%, rgba(255, 255, 255, 0.00) 100%);
+}
+
+.products-audiences .light-slider {
+    padding: 3.75rem 0 0;
+}
+
+.products-audiences .light-slider__track {
+    padding-bottom: 0;
+}
+
+.products-audiences .c-team-agent-card {
+    gap: 0;
+}
+
+.products-audiences .c-team-agent-card__content {
+    align-self: stretch;
+    min-height: 17.25rem;
+    padding: 0.75rem;
+    border-radius: 2.625rem;
+}
+
+.products-audiences .team-agent-card__image {
+    margin-top: 0;
+}
+
+.team-agent-card__labels {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    align-content: flex-start;
+    gap: 0.25rem;
+    min-height: 4.25rem;
+    margin-top: 1rem;
+    padding: 0 0.75rem;
+}
+
+.products-audiences .c-label {
+    font-size: 0.6875rem;
+}
+
+
+@media screen and (max-width: 767px) {
+    .n-section.products-audiences {
+        padding: 3.5rem 0 5.75rem;
+    }
+
+    .products-audiences .light-slider {
+        padding-top: 2.25rem;
+    }
+
+    .products-audiences .c-team-agent-card__content {
+        min-height: 15.375rem;
+        margin-top: 1.25rem;
+        padding: 3rem 0.75rem;
+        border-radius: 1.625rem;
+    }
+
+    .products-audiences .team-agent-card__image {
+        width: 18.5rem;
+    }
+
+    .team-agent-card__labels {
+        min-height: 5rem;
+        padding: 0 0 1rem;
+    }
+
+    .products-audiences .light-slider__controls {
+        margin-top: 0.75rem;
+    }
+}

@@ -1,0 +1,374 @@
+    <!DOCTYPE html>
+<html data-wf-domain="https://tony-website-mocha.vercel.app" data-wf-page="69cc485c2c090d680b0e8b4e" data-wf-site="69c81138c5e35c7dfca02c4e" lang="ru" data-wf-collection="69cc485c2c090d680b0e8b48" data-wf-item-slug="ai-sticker-generator-for-telegram">
+    <head>
+        <meta charset="UTF-8">
+        <meta content="width=device-width, initial-scale=1" name="viewport">
+        <meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />
+<link rel="alternate" href="/blog/ai-sticker-generator-for-telegram" hreflang="x-default" />
+<link rel="alternate" href="/blog/ai-sticker-generator-for-telegram" hreflang="en" />
+<link rel="alternate" href="/ru/blog/ai-sticker-generator-for-telegram" hreflang="ru" />
+<link rel="alternate" href="/tr/blog/ai-sticker-generator-for-telegram" hreflang="tr" />
+<link rel="preload" href="/wp-content/themes/tony/assets/fonts/inter/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/wp-content/themes/tony/assets/fonts/denim/DenimINK-SemiBold-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <script type="text/javascript">! function ( o, c ) {
+            var n = c.documentElement, t = " w-mod-";
+            n.className += t + "js", ( "ontouchstart" in o || o.DocumentTouch && c instanceof DocumentTouch ) && ( n.className += t + "touch" )
+        }( window, document );</script>
+    
+	<title>Стикеры из фото и по описанию: ИИ-боты в Telegram | Ton'y</title>
+	<meta name="description" content="Как сделать стикеры для Telegram из фото или текстового описания. Разбираем нейросети, промпты, бесплатные варианты и подготовку собственного стикерпака." />
+	<link rel="canonical" href="/ru/blog/ai-sticker-generator-for-telegram" />
+	<meta property="og:locale" content="ru_RU" />
+	<meta property="og:type" content="article" />
+	<meta property="og:title" content="Стикеры из фото и по описанию: ИИ-боты в Telegram | Ton'y" />
+	<meta property="og:description" content="Как сделать стикеры для Telegram из фото или текстового описания. Разбираем нейросети, промпты, бесплатные варианты и подготовку собственного стикерпака." />
+	<meta property="og:url" content="/ru/blog/ai-sticker-generator-for-telegram" />
+	<meta property="og:site_name" content="Ton'y" />
+	<meta property="article:published_time" content="2026-08-21T16:18:18+00:00" />
+	<meta property="article:modified_time" content="2026-12-01T10:10:09+00:00" />
+	<meta property="og:image" content="/wp-content/uploads/2026/09/image4.webp" />
+	<meta property="og:image:width" content="1999" />
+	<meta property="og:image:height" content="1116" />
+	<meta property="og:image:type" content="image/webp" />
+	<meta name="twitter:card" content="summary_large_image" />
+
+
+<link rel='stylesheet' id='pll-language-switcher-css' href='/wp-content/plugins/polylang/css/build/language-switcher.min.css?ver=3.9.2' media='all' />
+<link rel='stylesheet' id='pll-navigation-language-switcher-css' href='/wp-content/plugins/polylang/css/build/navigation-language-switcher.min.css?ver=3.9.2' media='all' />
+<style id="tony-acf-clear-inline-css">
+.acf-field.acf-clear { clear: left !important; }
+/*# sourceURL=tony-acf-clear-inline-css */
+</style>
+<link rel='stylesheet' id='tony-fonts-css' href='/wp-content/themes/tony/assets/css/fonts.css?ver=1796896792' media='all' />
+<link rel='stylesheet' id='tony-webflow-css' href='/wp-content/themes/tony/assets/css/webflow.css?ver=1796896792' media='all' />
+<link rel='stylesheet' id='tony-theme-css' href='/wp-content/themes/tony/assets/css/theme.css?ver=1796896792' media='all' />
+<link rel='stylesheet' id='tony-header-footer-css' href='/wp-content/themes/tony/assets/css/header-footer.css?ver=1796896792' media='all' />
+<link rel='stylesheet' id='tony-ui-css' href='/wp-content/themes/tony/assets/css/components/ui.css?ver=1796896792' media='all' />
+<link rel='stylesheet' id='tony-post-css' href='/wp-content/themes/tony/assets/css/post.css?ver=1796896792' media='all' />
+<link rel='stylesheet' id='acf-tony-button-css' href='/wp-content/themes/tony/template-parts/blocks/blog/button/style.css?ver=1796896793' media='all' />
+<link rel='stylesheet' id='acf-tony-blog-cta-css' href='/wp-content/themes/tony/template-parts/blocks/blog/cta/style.css?ver=1796896793' media="print" onload="this.onload=null;this.media='all';" />
+<noscript><link rel='stylesheet' id='acf-tony-blog-cta-css' href='/wp-content/themes/tony/template-parts/blocks/blog/cta/style.css?ver=1796896793' media='all' />
+</noscript><link rel='stylesheet' id='acf-tony-blog-latest-css' href='/wp-content/themes/tony/template-parts/blocks/blog/latest/style.css?ver=1796896793' media="print" onload="this.onload=null;this.media='all';" />
+<noscript><link rel='stylesheet' id='acf-tony-blog-latest-css' href='/wp-content/themes/tony/template-parts/blocks/blog/latest/style.css?ver=1796896793' media='all' />
+</noscript><link rel='stylesheet' id='acf-tony-prompt-css' href='/wp-content/themes/tony/template-parts/blocks/blog/prompt/style.css?ver=1796896793' media='all' />
+<link rel='stylesheet' id='acf-tony-cta-video-css' href='/wp-content/themes/tony/template-parts/blocks/common/cta-video/style.css?ver=1796896793' media="print" onload="this.onload=null;this.media='all';" />
+<noscript><link rel='stylesheet' id='acf-tony-cta-video-css' href='/wp-content/themes/tony/template-parts/blocks/common/cta-video/style.css?ver=1796896793' media='all' />
+</noscript><link rel='stylesheet' id='acf-tony-faq-css' href='/wp-content/themes/tony/template-parts/blocks/common/faq/style.css?ver=1796896793' media="print" onload="this.onload=null;this.media='all';" />
+<noscript><link rel='stylesheet' id='acf-tony-faq-css' href='/wp-content/themes/tony/template-parts/blocks/common/faq/style.css?ver=1796896793' media='all' />
+</noscript><link rel='stylesheet' id='tony-swiper-css' href='/wp-content/themes/tony/assets/vendor/swiper/swiper-bundle.min.css?ver=11.2.10' media="print" onload="this.onload=null;this.media='all';" />
+<noscript><link rel='stylesheet' id='tony-swiper-css' href='/wp-content/themes/tony/assets/vendor/swiper/swiper-bundle.min.css?ver=11.2.10' media='all' />
+</noscript><script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@type": "BlogPosting",
+            "@id": "/ru/blog/ai-sticker-generator-for-telegram#article",
+            "headline": "Как создать стикеры для Telegram из фото или описания с помощью ИИ",
+            "description": "Как сделать стикеры для Telegram из фото или текстового описания. Разбираем нейросети, промпты, бесплатные варианты и подготовку собственного стикерпака.",
+            "author": {
+                "@type": "Organization",
+                "name": "tony",
+                "url": "/ru"
+            },
+            "datePublished": "2026-08-21T16:18:18+00:00",
+            "dateModified": "2026-12-01T10:10:09+00:00",
+            "image": "/wp-content/uploads/2026/09/image4.webp",
+            "url": "/ru/blog/ai-sticker-generator-for-telegram",
+            "mainEntityOfPage": {
+                "@type": "WebPage",
+                "@id": "/ru/blog/ai-sticker-generator-for-telegram"
+            },
+            "inLanguage": "ru",
+            "publisher": {
+                "@type": "Organization",
+                "name": "tony",
+                "url": "/ru"
+            },
+            "articleSection": "Маркетинг"
+        },
+        {
+            "@type": "BreadcrumbList",
+            "@id": "/ru/blog/ai-sticker-generator-for-telegram#breadcrumbs",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Главная",
+                    "item": "/ru"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Блог",
+                    "item": "/ru/blog"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "Маркетинг",
+                    "item": "/ru/blog-categories/marketing"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 4,
+                    "name": "Как создать стикеры для Telegram из фото или описания с помощью ИИ",
+                    "item": "/ru/blog/ai-sticker-generator-for-telegram"
+                }
+            ]
+        },
+        {
+            "@type": "FAQPage",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": "Создаёт ли tony стикеры для Telegram?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Да. tony создаёт стикеры и стикерпаки для Telegram прямо в чате. Отправьте фото или опишите персонажа, укажите стиль и количество стикеров, и tony пришлёт набор в ту же переписку. Без сторонних сайтов и ручной загрузки. На бесплатном тарифе стикеры можно создавать с дневными лимитами и без водяного знака. Это единственный ИИ-инструмент для создания стикеров в Telegram, который целиком работает внутри мессенджера."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Может ли ИИ создавать анимированные стикеры для Telegram?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Некоторые ИИ-инструменты умеют создавать анимированные стикеры, но качество и поддержка форматов у них заметно различаются. Для анимированных стикеров Telegram использует формат TGS: это сжатая анимация Lottie, а не GIF или видеофайл. В 2026 году очень немногие массовые ИИ-инструменты поддерживают прямой экспорт в TGS. Для большинства задач статичные ИИ-стикеры позволяют быстрее получить более качественный результат, чем анимированные."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Что такое ИИ-инструмент для создания стикеров?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Это инструмент, который использует модели генерации изображений, чтобы создавать стикеры по фото или текстовому описанию. Обычно он автоматически удаляет фон, подгоняет изображение под нужный размер и применяет стиль. Для Telegram нужен PNG или WEBP с прозрачным фоном размером 512 × 512 пикселей. Одни инструменты экспортируют стикеры прямо в Telegram, а в других после скачивания созданных изображений требуется ручная загрузка."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Можно ли сделать стикерпак для Telegram из фото с помощью ИИ?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Да. Большинство ИИ-генераторов стикеров по фото принимают изображение, удаляют фон и перерисовывают объект в выбранном стиле. Лучше всего подходят фотографии с одним чётко различимым объектом и простым фоном. Отправьте фото в tony в Telegram, опишите нужный стиль и попросите набор с разными эмоциями. Стикеры придут в тот же чат без дополнительных действий."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Какой бесплатный ИИ-генератор стикеров лучше выбрать для Telegram?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Если нужен полностью бесплатный вариант без водяного знака с получением стикеров прямо в Telegram, наиболее очевидный выбор — бесплатный тариф tony. В качестве альтернативы: Sticker.ly предлагает прямой экспорт в Telegram и достаточно удобный бесплатный тариф. PicsArt и Fotor создают качественные стикеры, но на бесплатных тарифах добавляют водяные знаки, а загружать результат в Telegram нужно вручную. Выбор лучшего бесплатного ИИ-генератора стикеров зависит от того, хотите ли вы получать их прямо в Telegram или готовы скачивать и загружать изображения самостоятельно."
+                    }
+                }
+            ]
+        }
+    ]
+}
+</script>
+<link rel="icon" href="/wp-content/themes/tony/assets/favicon/favicon-32x32.png?ver=1796896792" sizes="32x32" />
+<link rel="icon" href="/wp-content/themes/tony/assets/favicon/android-chrome-512x512.png?ver=1796896792" sizes="192x192" />
+<link rel="apple-touch-icon" href="/wp-content/themes/tony/assets/favicon/android-chrome-512x512.png?ver=1796896792" />
+<meta name="msapplication-TileImage" content="/wp-content/themes/tony/assets/favicon/android-chrome-512x512.png?ver=1796896792" />
+<style id="wp-custom-css">
+.skill-related .skill-icon__image {
+    max-width: 48px;
+    max-height: 44px;
+}
+
+.page-id-3556 .n-section.n-section_gradient.n-section_gradient_long {
+	padding-bottom: 120px;
+}
+</style>
+    </head>
+<body class="wp-singular post-template-default single single-post postid-7310 single-format-standard wp-theme-tony body">
+    <div class="w-embed w-iframe">
+        <noscript>
+            <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-K5L6QT8L" height="0" width="0" style="display:none;visibility:hidden"></iframe>
+        </noscript>
+    </div>
+    <div class="page-wrapper"><header class="site-header" data-hide-on-scroll>
+    <div class="container site-header__bar">
+        <a href="/ru" class="site-header__logo" aria-label="Ton'y"><img src="/wp-content/uploads/tony/brand/logo-dark.png" alt="Ton'y" style="height:38px;width:auto;display:block"></a>
+        <nav class="site-nav" id="site-nav" aria-label="Основная навигация"><ul class="site-nav__list"><li class="site-nav__item site-nav__item_dropdown"><button type="button" class="site-nav__top" aria-expanded="false" aria-controls="site-nav-panel-7037"><span class="site-nav__label">Продукт</span><svg class="site-nav__chevron" aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3 5.33325L8 10.3333L13 5.33325" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="site-nav__panel" id="site-nav-panel-7037"><div class="site-nav__panel-inner"><div class="site-nav__columns"><ul class="site-nav__column"><li><a href="/ru/products/team-agent" class="site-nav__link">ИИ-агент для команды</a></li></ul></div></div></div></li><li class="site-nav__item site-nav__item_dropdown"><button type="button" class="site-nav__top" aria-expanded="false" aria-controls="site-nav-panel-7039"><span class="site-nav__label">Решения</span><svg class="site-nav__chevron" aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3 5.33325L8 10.3333L13 5.33325" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="site-nav__panel" id="site-nav-panel-7039"><div class="site-nav__panel-inner"><div class="site-nav__columns"><ul class="site-nav__column"><li><a href="/ru/solutions/ai-for-marketers" class="site-nav__link">Маркетологи</a></li><li><a href="/ru/solutions/ai-for-founders-ceo" class="site-nav__link">Фаундеры и руководители</a></li><li><a href="/ru/solutions/ai-for-developers" class="site-nav__link">Разработчики</a></li><li><a href="/ru/solutions/ai-for-creators" class="site-nav__link">Креаторы</a></li><li><a href="/ru/solutions/ai-for-hr" class="site-nav__link">HR и рекрутинг</a></li><li><a href="/ru/solutions/ai-for-legal-teams" class="site-nav__link">Юристы</a></li></ul><ul class="site-nav__column"><li><a href="/ru/solutions/ai-for-freelancers" class="site-nav__link">Фрилансеры</a></li><li><a href="/ru/solutions/ai-for-project-managers" class="site-nav__link">Менеджеры проектов</a></li><li><a href="/ru/solutions/ai-for-sales" class="site-nav__link">Отдел продаж</a></li><li><a href="/ru/solutions/ai-for-small-business" class="site-nav__link">Малый бизнес</a></li><li><a href="/ru/solutions/ai-for-smm" class="site-nav__link">SMM-специалисты</a></li><li><a href="/ru/solutions/ai-for-teachers" class="site-nav__link">Учителя и преподаватели</a></li></ul><ul class="site-nav__column"><li><a href="/ru/solutions/ai-for-community-managers" class="site-nav__link">Комьюнити-менеджеры</a></li><li><a href="/ru/solutions/ai-for-e-commerce" class="site-nav__link">Интернет-магазины</a></li><li><a href="/ru/solutions/ai-for-it-operations" class="site-nav__link">DevOps и сисадмины</a></li><li><a href="/ru/solutions/ai-for-finance" class="site-nav__link">Финансисты</a></li></ul></div><a href="/ru/solutions" class="more-link site-nav__more">Показать ещё<span class="more-link__arrow" aria-hidden="true">→</span></a></div></div></li><li class="site-nav__item"><a href="/ru/integrations" class="site-nav__top">Интеграции</a></li><li class="site-nav__item"><a href="/ru/blog" class="site-nav__top">Блог</a></li></ul></nav>
+        <div class="site-header__actions">
+            <div class="site-nav__item site-nav__item_dropdown site-header__language"><button type="button" class="site-nav__top" aria-expanded="false" aria-controls="site-nav-panel-language" aria-label="Выбрать язык"><svg class="site-nav__icon" aria-hidden="true" focusable="false" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="10" cy="10" r="7.5" stroke="currentColor" stroke-width="1.6"/><path d="M2.5 10h15M10 2.5c1.95 2.05 2.9 4.55 2.9 7.5s-.95 5.45-2.9 7.5c-1.95-2.05-2.9-4.55-2.9-7.5S8.05 4.55 10 2.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg><span class="site-nav__label">RU</span><svg class="site-nav__chevron" aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3 5.33325L8 10.3333L13 5.33325" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="site-nav__panel" id="site-nav-panel-language"><div class="site-nav__panel-inner"><div class="site-nav__columns"><ul class="site-nav__column"><li><a href="/blog/ai-sticker-generator-for-telegram" class="site-nav__link" hreflang="en">English</a></li><li><a href="/ru/blog/ai-sticker-generator-for-telegram" aria-current="page" class="site-nav__link" hreflang="ru">Русский</a></li><li><a href="/tr/blog/ai-sticker-generator-for-telegram" class="site-nav__link" hreflang="tr">Türkçe</a></li></ul></div></div></div></div>            <a data-tony-cta="1" href="https://t.me/TonyadAi?start=landing" target="_blank" class="site-button site-header__cta"><span class="site-header__cta-full">Открыть приложение</span><span class="site-header__cta-short">Открыть</span><svg class="site-button__icon" aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M13 6L19.6784 12L13 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M19 12H4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <button type="button" class="site-header__burger" aria-controls="site-nav" aria-expanded="false" aria-label="Открыть меню" data-label-close="Закрыть меню"><svg class="site-header__burger-icon" aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M4.80078 9H19.2008" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M4.80078 15H19.2008" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><svg class="site-header__close-icon" aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M7 7L17 17M17 7L7 17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        </div>
+    </div>
+</header>
+    <main class="main">
+        <article class="post">
+            <div class="w-layout-blockcontainer container w-container">
+                <div class="post__inner">
+                    <header class="post-hero">
+                        <div data-wf--breadcrumbs--variant="dark" class="breadcrumbs"><div class="breadcrumbs__links"><a href="/ru" class="breadcrumbs__link w-inline-block"><img loading="lazy" src="/wp-content/themes/tony/assets/img/icons/home.svg" alt="" class="breadcrumbs__logo"><div>Главная</div></a><div class="breadcrumbs__separator">/</div><a href="/ru/blog" class="breadcrumbs__link w-inline-block"><div>Блог</div></a><div class="breadcrumbs__separator">/</div><a href="/ru/blog-categories/marketing" class="breadcrumbs__link w-inline-block"><div>Маркетинг</div></a><div class="breadcrumbs__separator">/</div><div class="breadcrumbs__link breadcrumbs__link_current"><div>Как создать стикеры для Telegram из фото или описания с помощью ИИ</div></div></div></div>                        <div class="post-hero__row">
+                            <div class="post-hero__text">
+                                <time datetime="2026-08-21" class="post-hero__date">21 августа, 2026</time>
+                                <h1 class="post-hero__title">Как создать стикеры для Telegram из фото или описания с помощью ИИ</h1>
+                            </div><img src="/wp-content/uploads/2026/09/image4.webp" width="1999" loading="eager" fetchpriority="high" alt="" class="post-hero__image" sizes="(max-width: 991px) 100vw, 529px" srcset="/wp-content/uploads/2026/09/image4-p-500.webp 500w, /wp-content/uploads/2026/09/image4-p-800.webp 800w, /wp-content/uploads/2026/09/image4-p-1080.webp 1080w, /wp-content/uploads/2026/09/image4-p-1600.webp 1600w, /wp-content/uploads/2026/09/image4.webp 1999w">                        </div>
+                    </header>
+                    <div class="post-layout">
+                        <nav class="post-toc" aria-labelledby="post-toc-title" hidden>
+                            <button type="button" class="post-toc__head" aria-expanded="false" aria-controls="post-toc-list">
+                                <span id="post-toc-title" class="post-toc__title">Оглавление</span>
+                                <span class="post-toc__chevron" aria-hidden="true"></span>
+                            </button>
+                            <ul id="post-toc-list" class="post-toc__list" data-toc=".post-content"></ul>
+                        </nav>
+                        <div class="post-content w-richtext"><p>Создать собственные ИИ-стикеры для Telegram можно за несколько минут по текстовому промпту или фото. Опишите, что хотите получить, и нейросеть для стикеров превратит вашу идею в изображение с чётко выделенным персонажем или предметом, аккуратным фоном и оформлением, подходящим для стикерпака в Telegram.</p><p>Одни инструменты создают стикеры с нуля, другие превращают фотографии, селфи, снимки питомцев или готовые изображения в стикеры. Процесс тоже различается: некоторые работают прямо в Telegram, а в других сначала нужно создать и скачать изображение на стороннем сервисе, а затем добавить его в набор.</p><p>В этой статье разберём, как работают ИИ-генераторы стикеров, какие бесплатные варианты стоит попробовать и как сделать полноценный стикерпак для Telegram по фото или текстовому описанию.</p><h2>Что делает ИИ-генератор стикеров</h2><p>ИИ-генератор превращает фото или текстовое описание в стикер: создаёт изображение, удаляет фон, сохраняя результат в PNG с прозрачностью, и приводит его к нужному для Telegram формату 512 × 512 пикселей. В этом и состоит его задача.</p><p>Есть два варианта исходных данных, и работают они по-разному:</p><ul role="list"><li><strong>Создание стикеров по тексту с помощью ИИ</strong> позволяет написать, например, «корги в деловом костюме с напряжённым видом» и получить изображение с нуля.</li><li><strong>Генерация по фото</strong> берёт за основу ваше лицо, питомца или логотип, перерисовывает в выбранном стиле, а затем удаляет фон.</li></ul><p>Удачный стикер от неудачного отличают три вещи: стиль, аккуратно удаленный фон и то, как стикер попадёт в Telegram — сразу в мессенджер или через ручную загрузку. На этом последнем шаге большинство сервисов и отнимает время.</p><h2>Лучшие ИИ-генераторы стикеров для Telegram в 2027 году</h2><p>Большинство ИИ-инструментов для создания стикеров работают как отдельное приложение или сайт. Вы создаёте стикер в одном месте, а затем сами переносите его в Telegram: открываете сервис, пишете промпт, скачиваете PNG, переходите в Telegram, открываете бота @Stickers и загружаете каждый файл.</p><p>На сам стикер уходит десять секунд. На переключения между сервисами — больше.</p><p><a href="https://t.me/TonyadAi?start=site_blog_en_ai-for-sticker-generator">Ton'y</a> берёт на себя первую часть этого процесса. Это ИИ-агент в Telegram, который создаёт изображения прямо в чате. Не нужно открывать новую вкладку, переходить на отдельный сайт или устанавливать приложение для создания ИИ-стикеров.</p><p>Шаг, ради которого обычно приходится уходить на сторонний сайт, проходит в чате, который у вас и так открыт. Остаётся добавить стикеры в набор и пользоваться.</p><div class="w-embed"><div class="post-table is-start is-end"><table style="width:100%;border-collapse:collapse;font-size:14.5px;">
+  <thead>
+    <tr style="background:#f0f0f0;">
+      <th style="padding:12px 14px;text-align:left;border-bottom:1px solid #ddd;"><strong>Инструмент</strong></th>
+      <th style="padding:12px 14px;text-align:left;border-bottom:1px solid #ddd;"><strong>Исходные данные</strong></th>
+      <th style="padding:12px 14px;text-align:left;border-bottom:1px solid #ddd;"><strong>Перенос в Telegram</strong></th>
+      <th style="padding:12px 14px;text-align:left;border-bottom:1px solid #ddd;"><strong>Анимация</strong></th>
+      <th style="padding:12px 14px;text-align:left;border-bottom:1px solid #ddd;"><strong>Бесплатный тариф</strong></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td style="padding:12px 14px;border-bottom:1px solid #eee;">Ton'y</td><td style="padding:12px 14px;border-bottom:1px solid #eee;">Фото или текст в чате</td><td style="padding:12px 14px;border-bottom:1px solid #eee;">Создаёт в чате</td><td style="padding:12px 14px;border-bottom:1px solid #eee;">Нет</td><td style="padding:12px 14px;border-bottom:1px solid #eee;">Есть</td></tr>
+    <tr><td style="padding:12px 14px;border-bottom:1px solid #eee;">Sogni</td><td style="padding:12px 14px;border-bottom:1px solid #eee;">Текстовый промпт в боте</td><td style="padding:12px 14px;border-bottom:1px solid #eee;">Создаёт в боте, затем сохранение и @Stickers</td><td style="padding:12px 14px;border-bottom:1px solid #eee;">Нужно проверить</td><td style="padding:12px 14px;border-bottom:1px solid #eee;">Есть</td></tr>
+    <tr><td style="padding:12px 14px;border-bottom:1px solid #eee;">Sticker Crafter</td><td style="padding:12px 14px;border-bottom:1px solid #eee;">Фото или текстовый промпт</td><td style="padding:12px 14px;border-bottom:1px solid #eee;">Скачать, затем загрузить через @Stickers</td><td style="padding:12px 14px;border-bottom:1px solid #eee;">Нужно проверить</td><td style="padding:12px 14px;border-bottom:1px solid #eee;">Бесплатные кредиты</td></tr>
+    <tr><td style="padding:12px 14px;border-bottom:1px solid #eee;">Canva</td><td style="padding:12px 14px;border-bottom:1px solid #eee;">Текстовый промпт или изображение</td><td style="padding:12px 14px;border-bottom:1px solid #eee;">Скачать, затем загрузить через @Stickers</td><td style="padding:12px 14px;border-bottom:1px solid #eee;">Нет</td><td style="padding:12px 14px;border-bottom:1px solid #eee;">С ограничениями</td></tr>
+    <tr><td style="padding:12px 14px;">Fotor / PicsArt</td><td style="padding:12px 14px;">Фото или текст</td><td style="padding:12px 14px;">Скачать, затем загрузить через @Stickers</td><td style="padding:12px 14px;">Ограниченно</td><td style="padding:12px 14px;">С водяным знаком</td></tr>
+  </tbody>
+</table></div></div><h2>Бесплатные ИИ-генераторы стикеров</h2><p>Бесплатного ИИ для создания стикеров обычно достаточно, чтобы попробовать формат, сделать несколько стикеров или небольшой личный набор. Большинство инструментов позволяют создавать их по текстовому промпту или фото без оплаты, но у бесплатных тарифов часто есть ограничения.</p><ul role="list"><li><strong>Дневной лимит генераций:</strong> бесплатный тариф может ограничивать количество стикеров, которые вы можете создать за день.</li><li><strong>Водяные знаки:</strong> некоторые сервисы добавляют свой логотип на скачиваемые изображения, если вы не перешли на платный тариф.</li><li><strong>Низкое разрешение:</strong> изображения при бесплатном экспорте могут быть меньше или менее детализированными, чем при платном.</li><li><strong>Ограниченный выбор стилей или моделей:</strong> расширенные возможности генерации и редактирования часто доступны только на платных тарифах.</li><li><strong>Ручной экспорт:</strong> многие бесплатные ИИ-инструменты создают только изображение, которое затем нужно скачать и самостоятельно добавить в Telegram.</li></ul><p>Если нужен один стикерпак, эти ограничения могут быть несущественны. Для большого набора в фирменном стиле, стабильного качества или регулярной генерации платный тариф может оказаться выгоднее.</p><h2>Как превратить фото или селфи в стикеры</h2><figure style="max-width:1999pxpx" class="w-richtext-align-fullwidth w-richtext-figure-type-image"><div><img alt="Как превратить фото в стикеры с помощью Ton'y" src="/wp-content/uploads/2026/11/sticker-generator-photo-ru.avif" loading="lazy"></div></figure><p>Превратить селфи, фото питомца, логотип или предмет в стикерпак для Telegram можно за несколько шагов:</p><ol role="list"><li><strong>Выберите чёткое фото:</strong> на нём должен быть один главный объект, хорошее освещение и как можно меньше лишних деталей на фоне.</li><li><strong>Выберите стиль стикеров:</strong> для лиц хорошо подходят мультяшный стиль и чиби, а для логотипов и предметов обычно лучше плоская иллюстрация.</li><li><strong>Опишите нужные изменения:</strong> попросите нейросеть для создания стикеров из фото упростить изображение, сделать эмоции ярче или сохранить определённые детали, например очки, шляпу или фирменный цвет.</li><li><strong>Запросите несколько стикеров сразу:</strong> попросите пять или шесть выражений лица или поз, чтобы получить цельный набор вместо одного отдельного изображения.</li><li><strong>Укажите прозрачный фон:</strong> так результат будет выглядеть как полноценный стикер, а не обрезанная фотография.</li><li><strong>Проверьте единообразие:</strong> убедитесь, что лицо, цвета, одежда и повторяющиеся детали похожи на всех стикерах набора.</li></ol><div class="tony-prompt"><p class="tony-prompt__label">🟢 Промпт — стикерпак по фото</p><div class="tony-prompt__text">[прикрепите фото] Преврати это изображение в стикерпак для Telegram. 5 стикеров с одним и тем же персонажем, прозрачный фон, 512 × 512. Стиль: мультяшный чиби. Эмоции: радость, грусть, удивление, смех, невозмутимость.</div></div><div class="tony-button tony-button_align_center"><a data-anchor-btn="false" data-tony-cta="1" data-wf--new-button--variant="medium-blue-arrow" href="https://t.me/TonyadAi" target="_blank" class="new-button w-variant-44845bbc-35b1-9df2-676f-e8c588bf048a w-inline-block"><div class="new-button__text">Создать с Ton'y</div><span class="new-button__arrow" aria-hidden="true"></span></a></div><h3>Как создать стикеры по текстовому описанию</h3><figure style="max-width:1999pxpx" class="w-richtext-align-fullwidth w-richtext-figure-type-image"><div><img alt="Как создать стикеры по текстовому описанию с помощью Ton'y" src="/wp-content/uploads/2026/11/sticker-generator-text-prompt-ru.avif" loading="lazy"></div></figure><p>Чтобы создать стикерпак с помощью ИИ, фотография не обязательна. Достаточно расширенного промпта для создания стикеров в нейросети.</p><ol role="list"><li><strong>Опишите персонажа:</strong> укажите, кто или что должно быть на стикере, например кот, робот, талисман или вымышленный человек.</li><li><strong>Выберите стиль:</strong> добавьте такие слова, как «мультяшный», «чиби», «3D», «аниме» или «плоская иллюстрация».</li><li><strong>Перечислите эмоции или позы:</strong> попросите набор, в котором персонаж радуется, злится, удивляется, смеётся, устаёт и празднует.</li><li><strong>Сохраните ключевые детали:</strong> укажите повторяющиеся элементы, например одежду, цвета, очки или аксессуары.</li><li><strong>Попросите прозрачный фон:</strong> так изображения будет проще использовать как стикеры в Telegram.</li></ol><div class="tony-prompt"><p class="tony-prompt__label">🟢 Промпт — стикерпак по описанию</p><div class="tony-prompt__text">Создай стикерпак для Telegram из 5 стикеров на тему: [тема]. Описание персонажа: [цвет, стиль, отличительные черты]. Стиль: [плоская векторная иллюстрация / мультяшный / пиксель-арт]. На каждом стикере разная эмоция: радость, недовольство, усталость, воодушевление, растерянность. Прозрачный фон. Квадратный формат (512 × 512 пикселей).</div></div><div class="tony-button tony-button_align_center"><a data-anchor-btn="false" data-tony-cta="1" data-wf--new-button--variant="medium-blue-arrow" href="https://t.me/TonyadAi" target="_blank" class="new-button w-variant-44845bbc-35b1-9df2-676f-e8c588bf048a w-inline-block"><div class="new-button__text">Создать с Ton'y</div><span class="new-button__arrow" aria-hidden="true"></span></a></div><p>В обоих случаях вы получаете одинаковый результат: набор созданных ИИ стикеров в едином стиле, готовый к публикации.</p><h2>Анимированные ИИ-стикеры: что действительно возможно в 2027 году</h2><p>Создавать анимированные стикеры для Telegram с помощью ИИ можно, но пока это сложнее, чем делать статичные. Генераторов статичных стикеров много, и обычно они дают хороший результат за несколько секунд. Для анимированных стикеров часто нужен дополнительный этап анимации или конвертации, прежде чем их можно будет использовать в Telegram.</p><p>Telegram поддерживает анимированные стикеры в таких форматах, как TGS и WEBM, а многие ИИ-инструменты создают GIF или видео. Поэтому для получения совместимого с Telegram файла может понадобиться отдельная программа для анимации или конвертер.</p><div class="w-embed"><div class="post-table is-start is-end"><table style="width:100%;border-collapse:collapse;font-size:14.5px;">
+  <thead>
+    <tr style="background:#f0f0f0;">
+      <th style="padding:12px 14px;text-align:left;border-bottom:1px solid #ddd;"></th>
+      <th style="padding:12px 14px;text-align:left;border-bottom:1px solid #ddd;"><strong>Статичные стикеры</strong></th>
+      <th style="padding:12px 14px;text-align:left;border-bottom:1px solid #ddd;"><strong>Анимированные стикеры</strong></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td style="padding:12px 14px;border-bottom:1px solid #eee;">Качество ИИ-генерации</td><td style="padding:12px 14px;border-bottom:1px solid #eee;">Высокое у большинства инструментов</td><td style="padding:12px 14px;border-bottom:1px solid #eee;">Менее стабильное</td></tr>
+    <tr><td style="padding:12px 14px;border-bottom:1px solid #eee;">Формат для Telegram</td><td style="padding:12px 14px;border-bottom:1px solid #eee;">PNG / WebP</td><td style="padding:12px 14px;border-bottom:1px solid #eee;">TGS или WEBM</td></tr>
+    <tr><td style="padding:12px 14px;border-bottom:1px solid #eee;">Доступные инструменты</td><td style="padding:12px 14px;border-bottom:1px solid #eee;">Большой выбор, много бесплатных</td><td style="padding:12px 14px;border-bottom:1px solid #eee;">Меньше специализированных вариантов</td></tr>
+    <tr><td style="padding:12px 14px;border-bottom:1px solid #eee;">Время генерации</td><td style="padding:12px 14px;border-bottom:1px solid #eee;">Обычно несколько секунд</td><td style="padding:12px 14px;border-bottom:1px solid #eee;">Часто дольше</td></tr>
+    <tr><td style="padding:12px 14px;">Для каких задач</td><td style="padding:12px 14px;">Повседневные наборы, стикеры брендов</td><td style="padding:12px 14px;">Реакции, выразительные или премиальные наборы</td></tr>
+  </tbody>
+</table></div></div><p>Для большинства наборов статичные ИИ-стикеры по-прежнему проще в создании. Анимированные больше подходят для идей, в которых движение играет важную роль: реакций, жестов или анимации персонажа.</p><h2>Как создать и опубликовать стикерпак в Telegram</h2><p>Когда изображения готовы, превратить их в набор, которым можно поделиться в Telegram, получится за три шага:</p><ol role="list"><li><strong>Создайте стикеры:</strong> начните с текстового промпта или загрузите фото, затем попросите ИИ сделать пять или шесть стикеров в одном стиле. Сохраняйте повторяющиеся детали, цвета и особенности персонажа во всём наборе.</li><li><strong>Подготовьте файлы:</strong> сохраните каждый стикер с прозрачным фоном. Для статичных стикеров Telegram используйте PNG или WebP и соблюдайте требования Telegram к размерам изображений.</li><li><strong>Опубликуйте набор в Telegram:</strong> откройте официального бота Telegram <strong>@Stickers</strong>, создайте новый набор, загрузите каждый стикер и назначьте ему эмодзи. Когда набор будет готов, Telegram выдаст ссылку t.me/addstickers, которой можно поделиться.</li></ol><p>Перед началом проверьте актуальные требования Telegram к размеру изображений и файлов и к поддерживаемым форматам. Если учесть их сразу, переделывать и заново экспортировать изображения потом не понадобится.</p><p>После публикации любой человек, у которого есть ссылка, сможет одним нажатием добавить весь стикерпак в Telegram.</p><h2>Удачные идеи для ИИ-стикеров</h2><p>У лучших стикерпаков обычно есть понятная тема и достаточно разных вариантов для повседневной переписки. Чтобы сохранить единый стиль, полезно создавать весь набор сразу.</p><ul role="list"><li><strong>Стикеры с реакциями:</strong> создайте привычные эмоции и жесты: радость, растерянность, фейспалм, смех, злость, усталость и большой палец вверх.</li><li><strong>Наборы по селфи:</strong> превратите одно чёткое селфи в серию эмоций и поз, сохраняя причёску, одежду и черты лица.</li><li><strong>Наборы для пары или друзей:</strong> создайте стикеры с двумя персонажами для личной или групповой переписки.</li><li><strong>Стикеры с питомцами:</strong> возьмите чёткое фото питомца и воссоздайте его с разными эмоциями, позами и реакциями.</li><li><strong>Талисманы бренда или канала:</strong> создайте постоянного персонажа для Telegram-канала, сообщества или команды по короткому описанию внешности.</li><li><strong>Собственные эмодзи:</strong> того же персонажа или стиль можно адаптировать в сочетающийся со стикерами набор эмодзи для Telegram.</li></ul><div class="tony-prompt"><p class="tony-prompt__label">🟢 Промпт — стикерпак с персонажем-талисманом</p><div class="tony-prompt__text">[прикрепите фото] Сделай набор из 4 стикеров для Telegram с моим питомцем.
+
+Сохрани рыжий полосатый окрас на каждом стикере.
+
+Стиль: милая плоская иллюстрация. Прозрачный фон, 512 × 512.
+
+Эмоции: радость, грусть, удивление, невозмутимость.</div></div><h2>Почему стикеры удобно делать в Ton'y</h2><p>Тони — ИИ-инструмент для творчества, который работает в вашем мессенджере. Чтобы сделать стикеры, отправьте фото или опишите желаемый результат и попросите Ton'y создать набор в едином стиле. Дорабатывать его можно в том же чате: менять выражения лица, цвета и детали или добавлять новые варианты.</p><figure style="max-width:1999pxpx" class="w-richtext-align-fullwidth w-richtext-figure-type-image"><div><img alt="Ton'y поддерживает GPT Image 2, Nano Banana, Seedream, Qwen, Seedance, Kling и другие модели" src="/wp-content/uploads/2026/11/sticker-generator-app-ru.avif" loading="lazy"></div></figure><p><a href="/ru/solutions/ai-for-creators">Для авторов контента</a> стикеры — лишь одна из возможностей Ton'y. Она также умеет создавать и редактировать изображения, делать видео, писать подписи и сценарии, создавать музыку и озвучку. При работе с изображениями и видео Ton'y может распределять задачи между более чем 10 моделями, включая GPT Image 2, Nano Banana, Seedream, Qwen, Seedance, Kling, Dreamactor и Omnihuman, в зависимости от того, что вы создаёте.</p><p>Тони также помогает с сопутствующими задачами. Она может адаптировать одну идею под несколько форматов, подготовить публикации к согласованию, настроить регулярный выпуск контента и выполнять сохранённые сценарии. Ton'y подключается к Notion, Google Drive, Figma, Airtable и более чем 1 000 другим интеграциям, поэтому создавать и публиковать материалы можно в рамках одного процесса.</p><div class="accent-card accent-card_big"><div class="accent-card__body"><p class="accent-card__title">Ваша ИИ-студия для творчества в Telegram</p></div><div class="accent-card__actions"><a data-anchor-btn="false" data-tony-cta="1" data-wf--new-button--variant="medium-elevated" href="https://t.me/TonyadAi?start=site_blog_en_ai-for-sticker-generator" target="_blank" class="new-button w-variant-4055dd53-8c45-bd05-6ebc-11fe99dc5e09 w-inline-block"><div class="new-button__icon-wrapper"><div class="new-button__icon w-variant-4055dd53-8c45-bd05-6ebc-11fe99dc5e09"></div></div><div class="new-button__text">Написать @TonyadAi</div><div class="new-button__icon-wrapper"></div></a><ul class="accent-card__checks"><li>Без настройки</li><li>Без нового приложения</li></ul></div></div></div>
+                                                    	<aside class="post-aside">
+		<img src="/wp-content/themes/tony/assets/img/blog/aside-picture.avif" class="post-aside__picture" alt="" loading="lazy" width="244" height="140">		<div class="post-aside__body">
+			<div>
+				<p class="post-aside__title">Доверьте рутину Ton'y. Займитесь важным</p>
+									<p class="post-aside__text">Ton'y подключается к вашим сервисам, помнит контекст работы, напоминает о важном и выполняет задачи.</p>
+													<ul class="post-aside__list">
+													<li>Подключается к 1000+ приложениям</li>
+													<li>Напоминает о важных делах</li>
+													<li>Выполняет задачи за вас</li>
+													<li>Создаёт изображения и видео</li>
+											</ul>
+							</div>
+			<a data-anchor-btn="false" data-tony-cta="1" data-wf--new-button--variant="small-blue-arrow" href="https://t.me/TonyadAi" target="_blank" class="new-button w-variant-44845bbc-35b1-9df2-676f-e8c588bf048a new-button_small w-inline-block"><div class="new-button__text">Попробовать бесплатно</div><span class="new-button__arrow" aria-hidden="true"></span></a>		</div>
+	</aside>
+	                                            </div>
+                </div>
+            </div>
+                            <div class="post-float"><a data-anchor-btn="false" data-tony-cta="1" data-wf--new-button--variant="small-blue-arrow" href="https://t.me/TonyadAi" target="_blank" class="new-button w-variant-44845bbc-35b1-9df2-676f-e8c588bf048a new-button_small w-inline-block"><div class="new-button__text">Попробовать бесплатно</div><span class="new-button__arrow" aria-hidden="true"></span></a></div>
+                    </article><div class="article-alse"><section data-wf--faq--variant="product" class="faq w-variant-345376ac-a066-75e9-2130-da6eaf947c9b faq_product">
+    <div class="w-layout-blockcontainer container w-variant-345376ac-a066-75e9-2130-da6eaf947c9b fade-in-on-scroll w-container"><h2 class="section-title w-variant-345376ac-a066-75e9-2130-da6eaf947c9b">Частые вопросы</h2>
+        <div class="faq__content"><div class="w-dyn-list"><div class="faq__list_empty-state w-dyn-empty"><ul role="list" class="faq__list w-variant-345376ac-a066-75e9-2130-da6eaf947c9b"><li class="faq__list-item w-variant-345376ac-a066-75e9-2130-da6eaf947c9b faq__list-item_first"><div class="faq__list-trigger w-variant-345376ac-a066-75e9-2130-da6eaf947c9b"><h3 class="faq__list-item-title w-variant-345376ac-a066-75e9-2130-da6eaf947c9b">Создаёт ли Ton'y стикеры для Telegram?</h3><img width="24" height="24" src="/wp-content/themes/tony/assets/img/faq/plus-blue.svg" alt="" class="faq__list-trigger-icon_open w-variant-345376ac-a066-75e9-2130-da6eaf947c9b"><img width="24" height="24" src="/wp-content/themes/tony/assets/img/faq/minus-blue.svg" alt="" class="faq__list-trigger-icon_close w-variant-345376ac-a066-75e9-2130-da6eaf947c9b"><div class="faq__list-trigger-line w-variant-345376ac-a066-75e9-2130-da6eaf947c9b"></div></div><div class="faq__list-item-content w-variant-345376ac-a066-75e9-2130-da6eaf947c9b"><div class="faq__list-item-description-space"></div><div class="faq__list-item-description w-variant-345376ac-a066-75e9-2130-da6eaf947c9b w-richtext"><p>Да. Ton'y создаёт стикеры и стикерпаки для Telegram прямо в чате. Отправьте фото или опишите персонажа, укажите стиль и количество стикеров, и Ton'y пришлёт набор в ту же переписку. Без сторонних сайтов и ручной загрузки. На бесплатном тарифе стикеры можно создавать с дневными лимитами и без водяного знака. Это единственный ИИ-инструмент для создания стикеров в Telegram, который целиком работает внутри мессенджера.</p>
+</div><div class="faq__list-item-description-space"></div></div></li><li class="faq__list-item w-variant-345376ac-a066-75e9-2130-da6eaf947c9b"><div class="faq__list-trigger w-variant-345376ac-a066-75e9-2130-da6eaf947c9b"><h3 class="faq__list-item-title w-variant-345376ac-a066-75e9-2130-da6eaf947c9b">Может ли ИИ создавать анимированные стикеры для Telegram?</h3><img width="24" height="24" src="/wp-content/themes/tony/assets/img/faq/plus-blue.svg" alt="" class="faq__list-trigger-icon_open w-variant-345376ac-a066-75e9-2130-da6eaf947c9b"><img width="24" height="24" src="/wp-content/themes/tony/assets/img/faq/minus-blue.svg" alt="" class="faq__list-trigger-icon_close w-variant-345376ac-a066-75e9-2130-da6eaf947c9b"><div class="faq__list-trigger-line w-variant-345376ac-a066-75e9-2130-da6eaf947c9b"></div></div><div class="faq__list-item-content w-variant-345376ac-a066-75e9-2130-da6eaf947c9b"><div class="faq__list-item-description-space"></div><div class="faq__list-item-description w-variant-345376ac-a066-75e9-2130-da6eaf947c9b w-richtext"><p>Некоторые ИИ-инструменты умеют создавать анимированные стикеры, но качество и поддержка форматов у них заметно различаются. Для анимированных стикеров Telegram использует формат TGS: это сжатая анимация Lottie, а не GIF или видеофайл. В 2026 году очень немногие массовые ИИ-инструменты поддерживают прямой экспорт в TGS. Для большинства задач статичные ИИ-стикеры позволяют быстрее получить более качественный результат, чем анимированные.</p>
+</div><div class="faq__list-item-description-space"></div></div></li><li class="faq__list-item w-variant-345376ac-a066-75e9-2130-da6eaf947c9b"><div class="faq__list-trigger w-variant-345376ac-a066-75e9-2130-da6eaf947c9b"><h3 class="faq__list-item-title w-variant-345376ac-a066-75e9-2130-da6eaf947c9b">Что такое ИИ-инструмент для создания стикеров?</h3><img width="24" height="24" src="/wp-content/themes/tony/assets/img/faq/plus-blue.svg" alt="" class="faq__list-trigger-icon_open w-variant-345376ac-a066-75e9-2130-da6eaf947c9b"><img width="24" height="24" src="/wp-content/themes/tony/assets/img/faq/minus-blue.svg" alt="" class="faq__list-trigger-icon_close w-variant-345376ac-a066-75e9-2130-da6eaf947c9b"><div class="faq__list-trigger-line w-variant-345376ac-a066-75e9-2130-da6eaf947c9b"></div></div><div class="faq__list-item-content w-variant-345376ac-a066-75e9-2130-da6eaf947c9b"><div class="faq__list-item-description-space"></div><div class="faq__list-item-description w-variant-345376ac-a066-75e9-2130-da6eaf947c9b w-richtext"><p>Это инструмент, который использует модели генерации изображений, чтобы создавать стикеры по фото или текстовому описанию. Обычно он автоматически удаляет фон, подгоняет изображение под нужный размер и применяет стиль. Для Telegram нужен PNG или WEBP с прозрачным фоном размером 512 × 512 пикселей. Одни инструменты экспортируют стикеры прямо в Telegram, а в других после скачивания созданных изображений требуется ручная загрузка.</p>
+</div><div class="faq__list-item-description-space"></div></div></li><li class="faq__list-item w-variant-345376ac-a066-75e9-2130-da6eaf947c9b"><div class="faq__list-trigger w-variant-345376ac-a066-75e9-2130-da6eaf947c9b"><h3 class="faq__list-item-title w-variant-345376ac-a066-75e9-2130-da6eaf947c9b">Можно ли сделать стикерпак для Telegram из фото с помощью ИИ?</h3><img width="24" height="24" src="/wp-content/themes/tony/assets/img/faq/plus-blue.svg" alt="" class="faq__list-trigger-icon_open w-variant-345376ac-a066-75e9-2130-da6eaf947c9b"><img width="24" height="24" src="/wp-content/themes/tony/assets/img/faq/minus-blue.svg" alt="" class="faq__list-trigger-icon_close w-variant-345376ac-a066-75e9-2130-da6eaf947c9b"><div class="faq__list-trigger-line w-variant-345376ac-a066-75e9-2130-da6eaf947c9b"></div></div><div class="faq__list-item-content w-variant-345376ac-a066-75e9-2130-da6eaf947c9b"><div class="faq__list-item-description-space"></div><div class="faq__list-item-description w-variant-345376ac-a066-75e9-2130-da6eaf947c9b w-richtext"><p>Да. Большинство ИИ-генераторов стикеров по фото принимают изображение, удаляют фон и перерисовывают объект в выбранном стиле. Лучше всего подходят фотографии с одним чётко различимым объектом и простым фоном. Отправьте фото в Ton'y в Telegram, опишите нужный стиль и попросите набор с разными эмоциями. Стикеры придут в тот же чат без дополнительных действий.</p>
+</div><div class="faq__list-item-description-space"></div></div></li><li class="faq__list-item w-variant-345376ac-a066-75e9-2130-da6eaf947c9b"><div class="faq__list-trigger w-variant-345376ac-a066-75e9-2130-da6eaf947c9b"><h3 class="faq__list-item-title w-variant-345376ac-a066-75e9-2130-da6eaf947c9b">Какой бесплатный ИИ-генератор стикеров лучше выбрать для Telegram?</h3><img width="24" height="24" src="/wp-content/themes/tony/assets/img/faq/plus-blue.svg" alt="" class="faq__list-trigger-icon_open w-variant-345376ac-a066-75e9-2130-da6eaf947c9b"><img width="24" height="24" src="/wp-content/themes/tony/assets/img/faq/minus-blue.svg" alt="" class="faq__list-trigger-icon_close w-variant-345376ac-a066-75e9-2130-da6eaf947c9b"><div class="faq__list-trigger-line w-variant-345376ac-a066-75e9-2130-da6eaf947c9b"></div></div><div class="faq__list-item-content w-variant-345376ac-a066-75e9-2130-da6eaf947c9b"><div class="faq__list-item-description-space"></div><div class="faq__list-item-description w-variant-345376ac-a066-75e9-2130-da6eaf947c9b w-richtext"><p>Если нужен полностью бесплатный вариант без водяного знака с получением стикеров прямо в Telegram, наиболее очевидный выбор — бесплатный тариф Ton'y. В качестве альтернативы: Sticker.ly предлагает прямой экспорт в Telegram и достаточно удобный бесплатный тариф. PicsArt и Fotor создают качественные стикеры, но на бесплатных тарифах добавляют водяные знаки, а загружать результат в Telegram нужно вручную. Выбор лучшего бесплатного ИИ-генератора стикеров зависит от того, хотите ли вы получать их прямо в Telegram или готовы скачивать и загружать изображения самостоятельно.</p>
+</div><div class="faq__list-item-description-space"></div></div></li></ul></div></div></div></div>
+</section>
+
+
+<section class="blog-listing-content">
+    <div class="w-layout-blockcontainer container w-container"><h2 class="article-hero-title">Новые статьи</h2>        <div class="w-dyn-list" data-blog-slider>
+            <div role="list" class="blog-listing-cards w-dyn-items"><div role="listitem" class="blog-listing-item w-dyn-item"><a href="/ru/blog/ai-logo-design" class="blog-listing-card w-inline-block"><img src="/wp-content/uploads/2026/12/ai-logo-design.webp" loading="eager" fetchpriority="high" alt="" class="blog-listing-card__image"><div class="blog-listing-card__content"><div class="blog-listing-card__title">Нейросеть для логотипов: как создать эскиз в Telegram</div><div class="blog-listing-card__description">Нейросеть для логотипов в Telegram: создаём три эскиза для кофейни, работаем с референсами, упрощаем знак и проверяем его в миниатюре. Промпты и советы для бизнеса.</div><time datetime="2026-12-10" class="blog-listing-card__date">10 декабря, 2026</time></div></a></div><div role="listitem" class="blog-listing-item w-dyn-item"><a href="/ru/blog/ai-avatar-for-telegram" class="blog-listing-card w-inline-block"><img src="/wp-content/uploads/2026/12/ai-avatar-for-telegram.webp" loading="eager" alt="" class="blog-listing-card__image"><div class="blog-listing-card__content"><div class="blog-listing-card__title">Как сделать аватарку нейросетью для профиля и канала Telegram</div><div class="blog-listing-card__description">Как сделать аватарку нейросетью для профиля или канала Telegram. Готовые промпты, шаблоны, советы по сохранению сходства и проверка аватарок в круге и в размере 32 пикселей.</div><time datetime="2026-12-09" class="blog-listing-card__date">9 декабря, 2026</time></div></a></div><div role="listitem" class="blog-listing-item w-dyn-item"><a href="/ru/blog/animate-old-photos-telegram" class="blog-listing-card w-inline-block"><img src="/wp-content/uploads/2026/12/animate-old-photos-telegram.webp" loading="lazy" alt="" class="blog-listing-card__image"><div class="blog-listing-card__content"><div class="blog-listing-card__title">Как оживить старое фото нейросетью в Telegram</div><div class="blog-listing-card__description">Как оживить старое фото нейросетью в Telegram: готовые промпты, пример анимации семейного снимка, сравнение лиц в видео и советы по сохранению чёрно-белого тона.</div><time datetime="2026-12-08" class="blog-listing-card__date">8 декабря, 2026</time></div></a></div></div>
+        </div>
+    </div>
+</section>
+
+
+<section class="cta cta_compact cta_product">
+    <div class="w-layout-blockcontainer container fade-in-on-scroll w-container">
+        <div class="flex-conteiner-h">
+            <div data-poster-url="/wp-content/uploads/2026/09/cta-video_poster.0000000.jpg" data-video-urls="/wp-content/uploads/2026/09/cta-video_mp4.mp4,/wp-content/uploads/2026/09/cta-video_webm.webm" data-autoplay="true" data-loop="true" data-wf-ignore="true" class="cta__video-icon w-background-video w-background-video-atom">
+                <video id="cta-video-1" autoplay="" loop="" style="background-image:url(&quot;/wp-content/uploads/2026/09/cta-video_poster.0000000.jpg&quot;)" muted="" playsinline="" data-wf-ignore="true" data-object-fit="cover"><source src="/wp-content/uploads/2026/09/cta-video_mp4.mp4" data-wf-ignore="true"/><source src="/wp-content/uploads/2026/09/cta-video_webm.webm" data-wf-ignore="true"/></video>
+            </div>
+            <h2 class="section-title main-cta-section-title">Ваш личный ИИ-ассистент в Telegram. Попробуйте Ton'y уже сегодня</h2><div class="main-cta-button-wrapper"><a data-anchor-btn="false" data-tony-cta="1" data-wf--new-button--variant="medium-blue" href="https://t.me/TonyadAi?start=blog" target="_blank" class="new-button w-variant-44845bbc-35b1-9df2-676f-e8c588bf048a w-inline-block"><div class="new-button__icon-wrapper"><div class="new-button__icon w-variant-44845bbc-35b1-9df2-676f-e8c588bf048a"></div></div><div class="new-button__text">Открыть приложение</div><div class="new-button__icon-wrapper"></div></a></div></div>
+    </div><img loading="lazy" src="/wp-content/uploads/2026/09/bg-star-blue.png" alt="" class="bg-animate cta__bg-img"></section>
+
+</div></main><footer class="site-footer">
+    <div class="container site-footer__inner">
+        <div class="site-footer__main">
+            <div class="site-footer__brand">
+                <div class="site-footer__logos">
+                    <a href="/ru" class="site-footer__logo" aria-label="Ton'y"><img src="/wp-content/uploads/tony/brand/logo-dark.png" alt="Ton'y" style="height:38px;width:auto;display:block"></a>
+                                            <a href="https://top.co/" target="_blank" class="site-footer__made" aria-label="Создано с помощью TOP"><svg aria-hidden="true" focusable="false" width="177" height="32" viewBox="0 0 177 32" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12.3804 15.2552C13.1814 15.4046 13.8398 15.805 14.3557 16.4567C14.8716 17.1083 15.1295 17.855 15.1295 18.6967C15.1295 19.4569 14.9394 20.1289 14.5593 20.7127C14.1928 21.2829 13.6565 21.7309 12.9506 22.0567C12.2446 22.3825 11.4097 22.5454 10.4459 22.5454H4.31641V8.3316H10.1811C11.145 8.3316 11.9731 8.48772 12.6655 8.79996C13.3714 9.1122 13.9009 9.54663 14.2539 10.1032C14.6204 10.6598 14.8037 11.2911 14.8037 11.9971C14.8037 12.8252 14.5797 13.5175 14.1317 14.0741C13.6973 14.6307 13.1135 15.0244 12.3804 15.2552ZM7.16732 14.1963H9.77386C10.4526 14.1963 10.9753 14.047 11.3419 13.7483C11.7084 13.4361 11.8917 12.9949 11.8917 12.4247C11.8917 11.8545 11.7084 11.4133 11.3419 11.101C10.9753 10.7888 10.4526 10.6327 9.77386 10.6327H7.16732V14.1963ZM10.0386 20.224C10.731 20.224 11.2672 20.0611 11.6473 19.7352C12.041 19.4094 12.2379 18.9478 12.2379 18.3505C12.2379 17.7396 12.0342 17.2644 11.627 16.9251C11.2197 16.5721 10.6699 16.3956 9.9775 16.3956H7.16732V20.224H10.0386Z" fill="currentColor"/><path d="M28.0111 11.264V22.5454H25.1398V21.12C24.7733 21.6087 24.2913 21.9956 23.694 22.2807C23.1102 22.5522 22.4722 22.688 21.7798 22.688C20.8974 22.688 20.1168 22.5047 19.438 22.1381C18.7592 21.758 18.223 21.2082 17.8293 20.4887C17.4491 19.7556 17.2591 18.8867 17.2591 17.8821V11.264H20.11V17.4749C20.11 18.3709 20.334 19.0632 20.782 19.552C21.23 20.0271 21.8409 20.2647 22.6147 20.2647C23.4021 20.2647 24.0198 20.0271 24.4678 19.552C24.9158 19.0632 25.1398 18.3709 25.1398 17.4749V11.264H28.0111Z" fill="currentColor"/><path d="M32.2291 9.91996C31.7268 9.91996 31.3059 9.76384 30.9665 9.4516C30.6407 9.12578 30.4778 8.72529 30.4778 8.25014C30.4778 7.77499 30.6407 7.38129 30.9665 7.06905C31.3059 6.74323 31.7268 6.58032 32.2291 6.58032C32.7314 6.58032 33.1454 6.74323 33.4712 7.06905C33.8106 7.38129 33.9803 7.77499 33.9803 8.25014C33.9803 8.72529 33.8106 9.12578 33.4712 9.4516C33.1454 9.76384 32.7314 9.91996 32.2291 9.91996ZM33.6342 11.264V22.5454H30.7832V11.264H33.6342Z" fill="currentColor"/><path d="M39.261 7.47632V22.5454H36.4101V7.47632H39.261Z" fill="currentColor"/><path d="M45.3563 13.6058V19.0632C45.3563 19.4434 45.4445 19.7217 45.621 19.8981C45.8111 20.0611 46.1233 20.1425 46.5577 20.1425H47.8814V22.5454H46.0894C43.6865 22.5454 42.485 21.3779 42.485 19.0429V13.6058H41.141V11.264H42.485V8.47414H45.3563V11.264H47.8814V13.6058H45.3563Z" fill="currentColor"/><path d="M70.342 11.264L67.0431 22.5454H63.9682L61.9115 14.6647L59.8547 22.5454H56.7595L53.4402 11.264H56.3318L58.3274 19.8574L60.486 11.264H63.4998L65.6176 19.8371L67.6133 11.264H70.342Z" fill="currentColor"/><path d="M73.2896 9.91996C72.7873 9.91996 72.3665 9.76384 72.0271 9.4516C71.7013 9.12578 71.5384 8.72529 71.5384 8.25014C71.5384 7.77499 71.7013 7.38129 72.0271 7.06905C72.3665 6.74323 72.7873 6.58032 73.2896 6.58032C73.7919 6.58032 74.206 6.74323 74.5318 7.06905C74.8712 7.38129 75.0409 7.77499 75.0409 8.25014C75.0409 8.72529 74.8712 9.12578 74.5318 9.4516C74.206 9.76384 73.7919 9.91996 73.2896 9.91996ZM74.6947 11.264V22.5454H71.8438V11.264H74.6947Z" fill="currentColor"/><path d="M80.79 13.6058V19.0632C80.79 19.4434 80.8782 19.7217 81.0547 19.8981C81.2448 20.0611 81.557 20.1425 81.9914 20.1425H83.3151V22.5454H81.5231C79.1202 22.5454 77.9187 21.3779 77.9187 19.0429V13.6058H76.5747V11.264H77.9187V8.47414H80.79V11.264H83.3151V13.6058H80.79Z" fill="currentColor"/><path d="M91.6783 11.101C92.5336 11.101 93.2938 11.2911 93.959 11.6712C94.6243 12.0378 95.1401 12.5876 95.5067 13.3207C95.8868 14.0402 96.0769 14.909 96.0769 15.9272V22.5454H93.2259V16.3141C93.2259 15.4181 93.002 14.7326 92.5539 14.2574C92.1059 13.7687 91.495 13.5243 90.7212 13.5243C89.9338 13.5243 89.3093 13.7687 88.8478 14.2574C88.3998 14.7326 88.1758 15.4181 88.1758 16.3141V22.5454H85.3249V7.47632H88.1758V12.6691C88.5423 12.1803 89.031 11.8002 89.6419 11.5287C90.2529 11.2436 90.9316 11.101 91.6783 11.101Z" fill="currentColor"/><path d="M104.656 5.76428C107.343 3.05943 113.146 4.40573 118.324 8.67834C116.422 8.67889 114.533 8.73347 112.657 8.83947C111.372 8.9121 110.615 10.289 111.241 11.4137C112.985 14.5459 114.884 17.5765 116.928 20.4938C117.624 21.4871 119.083 21.487 119.779 20.4938C121.121 18.5793 122.398 16.6147 123.611 14.6061C126.53 19.1705 127.19 23.8061 124.884 26.1285C121.858 29.1746 114.878 27.085 109.292 21.4615C103.706 15.838 101.631 8.81038 104.656 5.76428ZM118.353 8.67834C120.265 8.67834 122.164 8.73292 124.05 8.83947C125.335 8.91209 126.092 10.2891 125.467 11.4137C124.867 12.4904 124.247 13.5539 123.611 14.6061C122.702 13.1838 121.575 11.7673 120.248 10.4313C119.622 9.80129 118.977 9.21736 118.324 8.67834C118.334 8.67834 118.344 8.67834 118.353 8.67834Z" fill="currentColor"/><path d="M136.491 22.9042V11.4227H131.754V8.85337H144.119V11.4227H139.402V22.9042H136.491Z" fill="currentColor"/><path d="M152.175 23.125C151.132 23.125 150.161 22.9444 149.265 22.5831C148.368 22.2084 147.579 21.6932 146.896 21.0375C146.227 20.3684 145.699 19.5989 145.31 18.7291C144.936 17.8459 144.748 16.8958 144.748 15.8788C144.748 14.8618 144.936 13.9184 145.31 13.0486C145.699 12.1654 146.227 11.3959 146.896 10.7402C147.579 10.0711 148.368 9.55591 149.265 9.1946C150.161 8.81991 151.132 8.63257 152.175 8.63257C153.219 8.63257 154.189 8.81991 155.086 9.1946C155.996 9.55591 156.785 10.0711 157.454 10.7402C158.137 11.3959 158.665 12.1654 159.04 13.0486C159.415 13.9184 159.602 14.8618 159.602 15.8788C159.602 16.8958 159.415 17.8459 159.04 18.7291C158.665 19.5989 158.137 20.3684 157.454 21.0375C156.785 21.6932 155.996 22.2084 155.086 22.5831C154.189 22.9444 153.219 23.125 152.175 23.125ZM152.175 20.4554C152.818 20.4554 153.406 20.3416 153.942 20.1141C154.477 19.8733 154.945 19.5521 155.347 19.1506C155.748 18.7358 156.063 18.2474 156.29 17.6853C156.518 17.1233 156.631 16.5211 156.631 15.8788C156.631 15.2231 156.518 14.6209 156.29 14.0723C156.063 13.5102 155.748 13.0285 155.347 12.627C154.945 12.2122 154.477 11.891 153.942 11.6635C153.406 11.4227 152.818 11.3022 152.175 11.3022C151.546 11.3022 150.964 11.4227 150.429 11.6635C149.894 11.891 149.425 12.2122 149.024 12.627C148.622 13.0285 148.308 13.5102 148.08 14.0723C147.853 14.6209 147.739 15.2164 147.739 15.8587C147.739 16.5144 147.853 17.1233 148.08 17.6853C148.308 18.2474 148.622 18.7358 149.024 19.1506C149.425 19.5521 149.894 19.8733 150.429 20.1141C150.964 20.3416 151.546 20.4554 152.175 20.4554Z" fill="currentColor"/><path d="M162.02 22.9042V8.85337H169.066C169.989 8.85337 170.799 9.04071 171.495 9.4154C172.204 9.79009 172.759 10.312 173.161 10.9811C173.562 11.6368 173.763 12.3995 173.763 13.2694C173.763 14.099 173.562 14.8417 173.161 15.4974C172.759 16.1531 172.204 16.6683 171.495 17.043C170.786 17.4177 169.976 17.605 169.066 17.605H164.931V22.9042H162.02ZM164.931 15.1963H168.745C169.374 15.1963 169.876 15.0224 170.25 14.6744C170.638 14.3265 170.832 13.8648 170.832 13.2894C170.832 12.7006 170.638 12.2323 170.25 11.8843C169.876 11.5364 169.374 11.3624 168.745 11.3624H164.931V15.1963Z" fill="currentColor"/></svg></a>
+                                    </div>
+                <div class="site-footer__social">
+                                            <a href="https://t.me/TonyadAi" target="_blank" class="site-button site-button_icon" aria-label="X"><svg class="site-button__icon" aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M17.2151 3.86487H19.9752L13.9452 10.7568L21.0391 20.1352H15.4846L11.1342 14.4473L6.15629 20.1352H3.39451L9.84424 12.7635L3.03906 3.86487H8.73452L12.6669 9.06387L17.2151 3.86487ZM16.2464 18.4831H17.7758L7.90348 5.43016H6.26226L16.2464 18.4831Z" fill="currentColor"/></svg></a>
+                                                                <a href="https://t.me/TonyadAi?media_en" class="site-button site-footer__telegram"><svg class="site-button__icon" aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3.58136 11.7708C8.64423 9.56548 12.0194 8.11147 13.707 7.40901C18.5312 5.40313 19.5323 5.05475 20.1862 5.04308C20.33 5.04064 20.6501 5.07618 20.8591 5.24522C21.0327 5.38766 21.0816 5.5803 21.106 5.71542C21.1277 5.85054 21.1576 6.15849 21.1332 6.39888C20.8727 9.14466 19.7413 15.8078 19.1661 18.8832C18.9246 20.1846 18.4443 20.6208 17.9804 20.6634C16.9711 20.7562 16.2059 19.9971 15.2291 19.357C13.7016 18.355 12.8388 17.7315 11.3547 16.7539C9.63996 15.6241 10.7523 15.0031 11.7291 13.9883C11.9841 13.7227 16.4284 9.68134 16.5125 9.31478C16.5233 9.26893 16.5342 9.098 16.4311 9.00792C16.3307 8.91757 16.1814 8.9485 16.0729 8.97292C15.9182 9.00765 13.4791 10.6215 8.74721 13.8141C8.05534 14.29 7.4286 14.522 6.86425 14.5098C6.24564 14.4965 5.0519 14.1592 4.16468 13.8711C3.07939 13.5176 2.21383 13.3306 2.2898 12.7302C2.32779 12.4176 2.75926 12.0977 3.58136 11.7708Z" fill="currentColor"/></svg>Канал в Telegram</a>
+                                    </div>
+            </div>
+            <nav class="site-footer__nav" aria-label="Навигация в подвале"><div class="site-footer__column"><div class="site-footer__cell"><div class="site-footer__group"><div class="site-footer__title">Продукт</div><ul class="site-footer__links" id="site-footer-links-7075"><li><a href="/ru/products/team-agent" class="site-footer__link">ИИ-агент для команды</a></li></ul></div></div><div class="site-footer__cell"><div class="site-footer__group"><div class="site-footer__title">Ресурсы</div><ul class="site-footer__links" id="site-footer-links-7091"><li><a href="/ru/blog" class="site-footer__link">Блог</a></li></ul></div></div></div><div class="site-footer__column site-footer__column_tall"><div class="site-footer__cell"><div class="site-footer__group"><div class="site-footer__title">Решения</div><ul class="site-footer__links" id="site-footer-links-7077"><li><a href="/ru/solutions/ai-for-marketers" class="site-footer__link">ИИ для маркетологов</a></li><li><a href="/ru/solutions/ai-for-founders-ceo" class="site-footer__link">ИИ для основателей и руководителей</a></li><li><a href="/ru/solutions/ai-for-developers" class="site-footer__link">ИИ для разработчиков</a></li><li><a href="/ru/solutions/ai-for-creators" class="site-footer__link">Авторы контента</a></li><li><a href="/ru/solutions/ai-for-hr" class="site-footer__link">HR и подбор персонала</a></li></ul><a href="/ru/solutions" class="more-link">Показать ещё<span class="more-link__arrow" aria-hidden="true">→</span></a></div></div></div><div class="site-footer__column"><div class="site-footer__cell"><div class="site-footer__group"><div class="site-footer__title">Сравнения</div><ul class="site-footer__links" id="site-footer-links-7085"><li><a href="/ru/compare/tony-vs-chatgpt" class="site-footer__link">Ton'y и ChatGPT</a></li><li><a href="/ru/compare/tony-vs-claude" class="site-footer__link">Ton'y и Claude</a></li><li><a href="/ru/compare/tony-vs-gemini" class="site-footer__link">Ton'y и Gemini</a></li><li><a href="/ru/compare/tony-vs-grok" class="site-footer__link">Ton'y и Grok</a></li><li><a href="/ru/compare/tony-vs-microsoft-copilot" class="site-footer__link">Ton'y и Copilot</a></li><li hidden><a href="/ru/compare/tony-vs-perplexity" class="site-footer__link">Ton'y и Perplexity</a></li><li hidden><a href="/ru/compare/tony-vs-deepseek" class="site-footer__link">Ton'y и DeepSeek</a></li><li hidden><a href="/ru/compare/tony-vs-jasper" class="site-footer__link">Ton'y и Jasper</a></li><li hidden><a href="/ru/compare/tony-vs-viktor" class="site-footer__link">Ton'y и Viktor</a></li><li hidden><a href="/ru/compare/tony-vs-lindy" class="site-footer__link">Ton'y и Lindy</a></li><li hidden><a href="/ru/compare/tony-vs-folk" class="site-footer__link">Ton'y и Folk</a></li><li hidden><a href="/ru/compare/tony-vs-zapier" class="site-footer__link">Ton'y и Zapier</a></li><li hidden><a href="/ru/compare/tony-vs-poke" class="site-footer__link">Ton'y и Poke</a></li><li hidden><a href="/ru/compare/tony-vs-higgsfield" class="site-footer__link">Ton'y и Higgsfield</a></li><li hidden><a href="/ru/compare/tony-vs-openclaw" class="site-footer__link">Ton'y и OpenClaw</a></li></ul><button type="button" class="more-link" aria-expanded="false" aria-controls="site-footer-links-7085" data-footer-expand>Показать ещё<span class="more-link__arrow" aria-hidden="true">↓</span></button></div></div></div></nav>
+        </div>
+        <div class="site-footer__bottom">
+            <div class="site-footer__docs"><span class="site-footer__doc">Конфиденциальность</span><span class="site-footer__doc">Условия использования</span><span class="site-footer__doc">Файлы cookie</span></div>                            <div class="site-footer__copyright">© 2026 Все права защищены</div>
+                    </div>
+    </div>
+</footer>
+</div><!-- /.page-wrapper --><script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/tony/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+<script id="pll_cookie_script-js-after">
+(function() {
+				var expirationDate = new Date();
+				expirationDate.setTime( expirationDate.getTime() + 31536000 * 1000 );
+				document.cookie = "pll_language=ru; expires=" + expirationDate.toUTCString() + "; path=/; secure; SameSite=Lax";
+			}());
+
+//# sourceURL=pll_cookie_script-js-after
+</script>
+<script data-wp-strategy="defer" defer id="tony-header-js" src="/wp-content/themes/tony/assets/js/header.js?ver=1796896793"></script>
+<script data-wp-strategy="defer" defer id="tony-site-js" src="/wp-content/themes/tony/assets/js/site.js?ver=1796896793"></script>
+<script data-wp-strategy="defer" defer id="tony-article-toc-js" src="/wp-content/themes/tony/assets/js/components/article-toc.js?ver=1796896793"></script>
+<script data-wp-strategy="defer" defer id="tony-post-tables-js" src="/wp-content/themes/tony/assets/js/post-tables.js?ver=1796896793"></script>
+<script async data-wp-strategy="async" fetchpriority="low" id="comment-reply-js" src="/wp-includes/js/comment-reply.min.js"></script>
+<script data-wp-strategy="defer" defer id="tony-swiper-js" src="/wp-content/themes/tony/assets/vendor/swiper/swiper-bundle.min.js?ver=11.2.10"></script>
+<script data-wp-strategy="defer" defer id="acf-tony-blog-latest-script-js" src="/wp-content/themes/tony/template-parts/blocks/blog/latest/script.js?ver=1796896793"></script>
+<script data-wp-strategy="defer" defer id="acf-tony-faq-script-js" src="/wp-content/themes/tony/template-parts/blocks/common/faq/script.js?ver=1796896793"></script>
+    <script>
+        ( function () {
+            var events = [ 'scroll', 'touchstart', 'mousemove', 'keydown', 'pointerdown', 'wheel', 'touchmove', 'click' ];
+            var timer  = setTimeout( load, 10000 );
+
+            function load() {
+                clearTimeout( timer );
+                events.forEach( function ( e ) {
+                    window.removeEventListener( e, load, { passive: true } );
+                } );
+
+                ( function ( w, d, s, l, i ) {
+                    w[ l ] = w[ l ] || [];
+                    w[ l ].push( { 'gtm.start': new Date().getTime(), event: 'gtm.js' } );
+                    var f = d.getElementsByTagName( s )[ 0 ], j = d.createElement( s ), dl = l != 'dataLayer' ? '&l=' + l : '';
+                    j.async = true;
+                    j.src = 'https://www.googletagmanager.com/gtm.js?id=' + i + dl;
+                    f.parentNode.insertBefore( j, f );
+                } )( window, document, 'script', 'dataLayer', 'GTM-K5L6QT8L' );
+            }
+
+            events.forEach( function ( e ) {
+                window.addEventListener( e, load, { once: true, passive: true } );
+            } );
+        } )();
+    </script>
+    </body>
+</html>
+<!-- Dynamic page generated in 0.563 seconds. -->
+<!-- Cached page generated by WP-Super-Cache on 2026-12-11 07:32:59 -->
+
+<!-- super cache -->

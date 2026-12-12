@@ -1,0 +1,182 @@
+.integrations-use-cases {
+    padding: 6.25rem 0 12.5rem;
+    background-image: var(--color-bg-blue-fade);
+}
+
+.integrations-use-cases .c-section-subtitle {
+    color: #fff;
+}
+
+.integrations-use-cases__button {
+    display: flex;
+    justify-content: center;
+    margin-top: 1.5rem;
+}
+
+.integrations-use-cases__list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+    margin-top: 3.5rem;
+}
+
+.integrations-use-cases__card {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    padding: 0.75rem;
+    border-radius: 2.625rem;
+    background-color: #fff;
+}
+
+.integrations-use-cases__media {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+    border-radius: 1.875rem;
+    background-image: linear-gradient(#d9e5ff, #f5f8ff);
+}
+
+.integrations-use-cases__media picture,
+.integrations-use-cases__image {
+    display: block;
+    width: 100%;
+}
+
+.integrations-use-cases__image {
+    height: auto;
+}
+
+.integrations-use-cases__content {
+    display: flex;
+    flex-direction: column;
+    gap: 2.5rem;
+    min-width: 0;
+    padding: 2rem 4.5rem 0 3.75rem;
+}
+
+.integrations-use-cases__text {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.integrations-use-cases__heading {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.integrations-use-cases__role-icon {
+    flex: none;
+    width: 2.75rem;
+    height: 2.75rem;
+    object-fit: contain;
+}
+
+.integrations-use-cases__title {
+    margin: 0;
+    font-family: var(--font-heading);
+    font-size: 2rem;
+    font-weight: 600;
+    line-height: 1.1;
+    letter-spacing: -0.01em;
+}
+
+.integrations-use-cases__description {
+    margin: 0;
+    font-size: 1.25rem;
+    font-weight: 500;
+    line-height: 1.4;
+}
+
+.integrations-use-cases__labels {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.integrations-use-cases__label {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 1.25rem;
+    border-radius: 6.25rem;
+    background-color: var(--color-bg-blue);
+    font-size: 1.125rem;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+.integrations-use-cases__label-icon {
+    flex: none;
+    width: 1.5rem;
+    height: 1.5rem;
+}
+
+@media screen and (max-width: 991px) {
+    .integrations-use-cases__content {
+        padding: 1.5rem;
+    }
+}
+
+@media screen and (max-width: 767px) {
+    .integrations-use-cases {
+        padding: 3.5rem 0 5rem;
+        background-image: linear-gradient(#3d51ff, #5f86ff 19%, #82b1ff 38%, #a5d3ff 57%, #c8ecff 76%, #ebfbff 95%, #fff);
+    }
+
+    .integrations-use-cases__button {
+        margin-top: 1.25rem;
+    }
+
+    .integrations-use-cases__list {
+        margin-top: 3rem;
+    }
+
+    .integrations-use-cases__card {
+        grid-template-columns: 1fr;
+        gap: 0;
+        border-radius: 1.625rem;
+    }
+
+    .integrations-use-cases__media {
+        order: 1;
+        padding: 1rem 0.75rem;
+        border-radius: 0.875rem;
+    }
+
+    .integrations-use-cases__content {
+        gap: 2rem;
+        padding: 0.5rem 0.3125rem 2rem 0.5rem;
+    }
+
+    .integrations-use-cases__heading {
+        gap: 0.5rem;
+        min-height: 1.9375rem;
+    }
+
+    .integrations-use-cases__role-icon {
+        width: 1.75rem;
+        height: 1.9375rem;
+    }
+
+    .integrations-use-cases__title {
+        font-size: 1.5625rem;
+    }
+
+    .integrations-use-cases__description {
+        font-size: 1.0625rem;
+    }
+
+    .integrations-use-cases__label {
+        padding: 0.5rem 1rem;
+        font-size: 1rem;
+    }
+
+    .integrations-use-cases__label-icon {
+        width: 1.25rem;
+        height: 1.25rem;
+    }
+}

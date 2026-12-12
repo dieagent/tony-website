@@ -1,0 +1,86 @@
+.section-title.main-cta-section-title {
+    text-align: center;
+    margin-bottom: 1.25rem;
+}
+
+.section-title.main-cta-section-title.cta-section-title {
+    margin-bottom: 0;
+}
+
+.cta__description {
+    max-width: 51.375rem;
+    font-size: var(--text-base-1-size);
+    line-height: var(--text-base-1-line-height);
+    font-weight: var(--font-weight-medium);
+    text-align: center;
+}
+
+.main-cta-button-wrapper {
+    grid-column-gap: .5rem;
+    grid-row-gap: .5rem;
+    justify-content: center;
+    align-items: center;
+    margin-top: 2.5rem;
+    display: flex;
+}
+
+.cta.cta_compact {
+    height: auto;
+    min-height: 0;
+    padding: 11.25rem 0 12.5rem;
+}
+
+.cta_compact .bg-animate.cta__bg-img {
+    top: -33.28rem;
+    right: auto;
+    bottom: auto;
+    left: -13.47rem;
+    width: 112.325rem;
+    min-width: 112.325rem;
+    height: 112.325rem;
+}
+
+.cta_product .main-cta-section-title {
+    margin-bottom: 0;
+    max-width: 48rem;
+}
+
+@media screen and (max-width: 767px) {
+    .cta.cta_compact {
+        padding: 7.5rem 0;
+    }
+
+    .cta.cta_product {
+        padding-bottom: 10.0625rem;
+    }
+
+    .cta_compact .cta__video-icon {
+        width: 6.25rem;
+        min-width: 6.25rem;
+        height: 6.25rem;
+        margin-bottom: 2rem;
+        border-radius: 1.625rem;
+    }
+
+    .cta_compact .main-cta-section-title {
+        font-size: 2rem;
+        line-height: 1.1;
+        letter-spacing: -0.32px;
+    }
+
+    .cta_compact .main-cta-button-wrapper {
+        margin-top: 1.5rem;
+    }
+
+    .cta_product .main-cta-button-wrapper {
+        margin-top: 1.75rem;
+    }
+
+    .cta_compact .bg-animate.cta__bg-img {
+        top: -20.87rem;
+        left: -22.43rem;
+        width: 68.75rem;
+        min-width: 68.75rem;
+        height: 68.75rem;
+    }
+}

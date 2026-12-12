@@ -1,0 +1,153 @@
+.n-section.n-section_gradient.n-section_gradient_long {
+    background-image: linear-gradient(360deg,#fff,#ffffff52 20%,#ffffff1a 35%,#73737300 100%,#ffffff42),linear-gradient(165deg,#2e49fb,#3ad4ff);
+}
+
+.n-section.n-section_gradient-revers.n-section_gradient_long {
+    background-image: linear-gradient(360deg,#fff,#ffffff52 20%,#ffffff1a 35%,#73737300 100%,#ffffff42),linear-gradient(165deg,#2e49fb,#3ad4ff);
+}
+
+.solution-int__animate-grid {
+    grid-column-gap: 3.75rem;
+    grid-row-gap: 3.75rem;
+    grid-template-rows: auto;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+    grid-auto-columns: 1fr;
+    justify-content: center;
+    align-items: flex-start;
+    display: flex;
+}
+
+.solution-int__animate-icon.solution-int__animate-icon_big {
+    align-self: flex-end;
+    width: 6.25rem;
+    height: 6.25rem;
+    margin-top: 10rem;
+}
+
+.solution-int__animate-icon.solution-int__animate-icon_big.solution-int__animate-icon_big_alt {
+    margin-top: 0;
+    margin-bottom: 5rem;
+}
+
+.solution-int__animate-icon.solution-int__animate-icon_last {
+    align-self: flex-start;
+    margin-top: 2rem;
+}
+
+.solution-int__animate-icon-wrapper {
+    flex-flow: column;
+    justify-content: space-between;
+    align-self: stretch;
+    display: flex;
+}
+
+.solution-int__animate-grid-mobile {
+    grid-column-gap: 3.75rem;
+    grid-row-gap: 3.75rem;
+    grid-template-rows: auto;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+    grid-auto-columns: 1fr;
+    justify-content: center;
+    align-items: flex-start;
+    display: none;
+}
+
+@media screen and (min-width: 768px) and (max-width: 1439px) {
+    .solution-int__animate-grid {
+        grid-column-gap: 0rem;
+        justify-content: space-between;
+        align-self: stretch;
+    }
+}
+
+@media screen and (min-width: 768px) and (max-width: 991px) {
+    .solution-int__animate-icon {
+        width: 3.5rem;
+        height: 3.5rem;
+    }
+
+    .solution-int__animate-icon.solution-int__animate-icon_big {
+        width: 4.5rem;
+        height: 4.5rem;
+        margin-top: 7rem;
+    }
+
+    .solution-int__animate-icon.solution-int__animate-icon_big.solution-int__animate-icon_big_alt {
+        margin-bottom: 3.5rem;
+    }
+
+    .solution-int__animate-icon.solution-int__animate-icon_last {
+        margin-top: 1.5rem;
+    }
+}
+
+@media screen and (max-width: 767px) {
+    .solution-int__animate-grid {
+        grid-column-gap: 1rem;
+        grid-row-gap: 1rem;
+        flex-flow: wrap;
+        display: none;
+    }
+
+    .solution-int__animate-icon.solution-int__animate-icon_big {
+        margin-top: 0;
+    }
+
+    .solution-int__animate-icon.solution-int__animate-icon_big.solution-int__animate-icon_big_alt {
+        margin-bottom: 0;
+    }
+
+    .solution-int__animate-icon.solution-int__animate-icon_last {
+        margin-top: 0;
+    }
+
+    .solution-int__animate-icon.solution-int__animate-icon_mob_m {
+        width: 4.375rem;
+        height: 4.375rem;
+    }
+
+    .solution-int__animate-icon.solution-int__animate-icon_mob-s {
+        width: 3.75rem;
+        height: 3.75rem;
+    }
+
+    .solution-int__animate-grid-mobile {
+        grid-column-gap: 1rem;
+        grid-row-gap: 1rem;
+        flex-flow: wrap;
+        grid-template: ". . . ."". . . .""Area Area Area Area"/1fr 1fr 1fr 1fr;
+        grid-auto-columns: 1fr;
+        display: grid;
+    }
+
+    .div-block-2 {
+        grid-column-gap: 2rem;
+        grid-row-gap: 2rem;
+        justify-content: center;
+        align-items: center;
+        display: flex;
+    }
+}
+
+@media screen and (min-width: 768px) and (prefers-reduced-motion: no-preference) {
+    .solution-int-scroll-section {
+        position: relative;
+        min-height: 190vh;
+        min-height: 190svh;
+    }
+
+    .solution-int-scroll-section > .solutions-tabs-container {
+        position: sticky;
+        top: 10rem;
+        z-index: 1;
+        box-sizing: border-box;
+    }
+
+    .solution-int-scroll-section .solution-int__animate-label,
+    .solution-int-scroll-section .solution-int__animate-icon {
+        will-change: transform, opacity;
+        backface-visibility: hidden;
+        transform: translate3d(0, 0, 0);
+        transition: none !important;
+    }
+}

@@ -1,0 +1,183 @@
+.integrations-steps {
+    padding: 6.25rem 0;
+    /* Figma blends the translucent stops without premultiplied alpha; flattened over the white page. */
+    background-image: linear-gradient(0deg, #3d51ff 0%, #5f86ff 16%, #82b1ff 32%, #a5d3ff 48%, #c8ecff 64%, #ebfbff 80%, #fff 100%);
+}
+
+.integrations-steps__list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+    margin-top: 3.5rem;
+}
+
+.integrations-steps__card {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    padding: 0.75rem;
+    border-radius: 2.625rem;
+    background-color: #fff;
+}
+
+.integrations-steps__media {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 20.8125rem;
+    padding: 0 2rem;
+    border-radius: 1.875rem;
+    background-image: linear-gradient(180deg, rgba(61, 122, 255, 0.2), rgba(61, 122, 255, 0.05));
+}
+
+.integrations-steps__image {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+.integrations-steps__content {
+    display: flex;
+    flex-direction: column;
+    gap: 2.5rem;
+    padding: 2rem 4rem 3.75rem 3.75rem;
+}
+
+.integrations-steps__text {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.integrations-steps__heading {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.integrations-steps__number {
+    display: flex;
+    flex: none;
+    justify-content: center;
+    align-items: center;
+    width: 2.75rem;
+    height: 2.75rem;
+    border-radius: 50%;
+    background-color: #000;
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    font-weight: 600;
+    line-height: 1.1;
+    letter-spacing: -0.01em;
+    color: #fff;
+}
+
+.integrations-steps__title {
+    margin: 0;
+    font-family: var(--font-heading);
+    font-size: 2rem;
+    font-weight: 600;
+    line-height: 1.1;
+    letter-spacing: -0.01em;
+}
+
+.integrations-steps__description {
+    margin: 0;
+    font-size: 1.125rem;
+    font-weight: 500;
+    line-height: 1.4;
+}
+
+.integrations-steps__labels {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.integrations-steps__label {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 1.25rem;
+    border-radius: 6.25rem;
+    background-color: var(--color-bg-blue);
+    font-size: 1.125rem;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+.integrations-steps__label-icon {
+    flex: none;
+    width: 1.5rem;
+    height: 1.5rem;
+}
+
+@media screen and (max-width: 991px) {
+    .integrations-steps__content {
+        padding: 1.5rem;
+    }
+}
+
+@media screen and (max-width: 767px) {
+    .integrations-steps {
+        padding: 3.5rem 0;
+        background-image: linear-gradient(0deg, #3d51ff 0%, #5f86ff 18%, #82b1ff 36%, #a5d3ff 54%, #c8ecff 72%, #ebfbff 90%, #fff 100%);
+    }
+
+    .integrations-steps__list {
+        margin-top: 3rem;
+    }
+
+    .integrations-steps__card {
+        grid-template-columns: 1fr;
+        border-radius: 1.625rem;
+    }
+
+    .integrations-steps__media {
+        order: 1;
+        height: auto;
+        min-height: 15.6875rem;
+        padding: 3rem 2rem;
+        border-radius: 0.875rem;
+    }
+
+    .integrations-steps__media.has-mobile-image {
+        min-height: 0;
+        padding: 0;
+        background: none;
+    }
+
+    .integrations-steps__media.has-mobile-image picture,
+    .integrations-steps__media.has-mobile-image .integrations-steps__image {
+        width: 100%;
+    }
+
+    .integrations-steps__content {
+        gap: 2rem;
+        padding: 0.5rem 0 2rem 0.5rem;
+    }
+
+    .integrations-steps__number {
+        width: 2.25rem;
+        height: 2.25rem;
+        font-size: 1.25rem;
+    }
+
+    .integrations-steps__title {
+        font-size: 1.5625rem;
+    }
+
+    .integrations-steps__description {
+        font-size: 1rem;
+    }
+
+    .integrations-steps__label {
+        padding: 0.5rem 1rem;
+        font-size: 1rem;
+    }
+
+    .integrations-steps__label-icon {
+        width: 1.25rem;
+        height: 1.25rem;
+    }
+}

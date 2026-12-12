@@ -1,0 +1,166 @@
+.accent-card {
+    display: flex;
+    gap: 1.25rem;
+    border-radius: 2.625rem;
+    background: radial-gradient(108.55% 483% at 0 50.2%, #2e49fb, #3ad4ff);
+    color: var(--color-text-inverse);
+}
+
+.accent-card__body {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.accent-card__title {
+    margin: 0;
+    font-family: var(--font-heading);
+    font-size: var(--text-h4-size);
+    font-weight: var(--font-weight-semibold);
+    line-height: 1.1;
+    letter-spacing: -0.01em;
+}
+
+.accent-card__text {
+    margin: 0;
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 1rem;
+    font-weight: var(--font-weight-semibold);
+    line-height: 1.4;
+}
+
+.accent-card .new-button {
+    flex: none;
+    min-width: 0;
+}
+
+.accent-card_big {
+    flex-direction: column;
+    align-items: center;
+    gap: 2.5rem;
+    padding: 3rem;
+    text-align: center;
+}
+
+.accent-card_big .accent-card__body {
+    max-width: 29.8125rem;
+}
+
+.accent-card_big .accent-card__title {
+    font-size: var(--text-h3-size);
+}
+
+.accent-card_big .accent-card__text {
+    font-size: 1.125rem;
+}
+
+.accent-card_medium {
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 2.5rem;
+}
+
+.accent-card_medium .accent-card__body {
+    max-width: 24.1875rem;
+}
+
+.accent-card_small {
+    justify-content: space-between;
+    align-items: center;
+    gap: 1.5rem;
+    padding: 2rem 2.5rem;
+}
+
+.accent-card__actions {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2.5rem;
+}
+
+.accent-card__checks {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    column-gap: 1rem;
+    max-width: 29.875rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.accent-card__checks li {
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+    font-size: 1rem;
+    font-weight: var(--font-weight-medium);
+    line-height: 1.4;
+}
+
+.accent-card__checks li::before {
+    content: "";
+    flex: none;
+    width: 1.75rem;
+    height: 1.75rem;
+    background-color: currentColor;
+    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Cpath d='M6 15l5.5 5.5L22 9' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+@media screen and (max-width: 767px) {
+    .accent-card {
+        flex-direction: column;
+        align-items: center;
+        border-radius: 1.625rem;
+        text-align: center;
+    }
+
+    .accent-card__title {
+        font-size: 1.25rem;
+    }
+
+    .accent-card__text {
+        font-size: 0.875rem;
+    }
+
+    .accent-card_medium {
+        gap: 1.5rem;
+        padding: 2.5rem 1.5rem;
+    }
+
+    .accent-card_small {
+        gap: 1.25rem;
+        padding: 2rem 1.5rem;
+    }
+
+    .accent-card_big {
+        align-items: stretch;
+        gap: 3rem;
+        margin-right: -1rem;
+        margin-left: -1rem;
+        padding: 3.375rem 1.5rem;
+        border-radius: 0;
+    }
+
+    .accent-card_big .accent-card__body {
+        gap: 1.25rem;
+        max-width: none;
+    }
+
+    .accent-card_big .accent-card__title {
+        font-size: var(--text-h2-size);
+    }
+
+    .accent-card_big .accent-card__text {
+        font-size: 1rem;
+    }
+
+    .accent-card_big .accent-card__actions {
+        align-items: stretch;
+        gap: 1rem;
+    }
+
+    .accent-card__checks li {
+        gap: 0.375rem;
+    }
+}

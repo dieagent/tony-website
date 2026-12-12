@@ -1,0 +1,93 @@
+.solutions-work-cards {
+    grid-column-gap: 5rem;
+    grid-row-gap: 5rem;
+    flex-flow: column;
+    margin-top: 3.5rem;
+    display: flex;
+}
+
+.solutions-work-cards .solutions-work-card__image-wrapper {
+    place-self: stretch;
+}
+
+.solutions-work-card[data-wf--how-works-card--variant="reverse"] > .solutions-work-card__image-wrapper {
+    order: -9999;
+}
+
+.solutions-work-card[data-wf--how-works-card--variant="reverse"] > .solutions-work-card__content {
+    justify-self: end;
+}
+
+.solutions-work-card__image {
+    width: 29.25rem;
+    height: auto;
+}
+
+.solutions-work-card__header-text {
+    background-color: var(--color-text);
+    color: var(--color-text-inverse);
+    font-size: var(--text-base-3-size);
+    line-height: var(--text-base-3-line-height);
+    font-weight: var(--font-weight-medium);
+    letter-spacing: var(--text-base-3-letter-spacing);
+    border-radius: 2.125rem;
+    padding: .25rem 1rem;
+    display: inline-block;
+}
+
+.solutions-work-card__header-text.solutions-work-card__header-text_num {
+    justify-content: center;
+    align-items: center;
+    width: 1.875rem;
+    min-width: 1.875rem;
+    height: 1.875rem;
+    padding: 0;
+    display: flex;
+}
+
+.solutions-work-card__title {
+    font-family: var(--font-heading);
+    font-size: var(--text-h3-size);
+    line-height: var(--text-h3-line-height);
+    font-weight: var(--font-weight-semibold);
+    letter-spacing: var(--text-h3-letter-spacing);
+    margin-bottom: 1.25rem;
+}
+
+.solutions-work-card__description {
+    font-family: var(--font-body);
+    color: var(--color-text-hint);
+    font-size: var(--text-base-3-size);
+    line-height: var(--text-base-3-line-height);
+    font-weight: var(--font-weight-medium);
+    letter-spacing: var(--text-base-3-letter-spacing);
+    margin-bottom: 2rem;
+}
+
+@media screen and (max-width: 767px) {
+    .n-section.market-cards-n-section {
+        padding-top: 1.5rem;
+        padding-bottom: 0;
+    }
+
+    .solutions-work-cards {
+        grid-column-gap: 3rem;
+        grid-row-gap: 3rem;
+        margin-top: 3rem;
+    }
+
+    .solutions-work-card__image {
+        width: 23.125rem;
+        height: auto;
+    }
+
+    .solutions-work-card__header-text.solutions-work-card__header-text_num {
+        width: 1.75rem;
+        min-width: 1.75rem;
+        height: 1.75rem;
+    }
+
+    .solutions-work-card__description {
+        margin-bottom: 1.5rem;
+    }
+}

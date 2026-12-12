@@ -1,0 +1,16 @@
+.solutions-why__cards.market-why__cards {
+    grid-template-rows: auto;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+
+.solutions-why__card-title-wrapper.market-why__card-title-wrapper {
+    grid-column-gap: 1.5rem;
+    grid-row-gap: 1.5rem;
+    flex-flow: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+}
+
+.solutions-why__card-title-icon {
+    font-size: var(--text-h2-size);
+}

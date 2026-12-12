@@ -1,0 +1,887 @@
+    <!DOCTYPE html>
+<html data-wf-domain="https://tony-website-mocha.vercel.app" data-wf-page="69cc485c2c090d680b0e8b4e" data-wf-site="69c81138c5e35c7dfca02c4e" lang="tr" data-wf-collection="69cc485c2c090d680b0e8b48" data-wf-item-slug="how-to-write-an-sop-with-ai">
+    <head>
+        <meta charset="UTF-8">
+        <meta content="width=device-width, initial-scale=1" name="viewport">
+        <meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />
+<link rel="alternate" href="/blog/how-to-write-an-sop-with-ai" hreflang="x-default" />
+<link rel="alternate" href="/blog/how-to-write-an-sop-with-ai" hreflang="en" />
+<link rel="alternate" href="/ru/blog/how-to-write-an-sop-with-ai" hreflang="ru" />
+<link rel="alternate" href="/tr/blog/how-to-write-an-sop-with-ai" hreflang="tr" />
+<link rel="preload" href="/wp-content/themes/tony/assets/fonts/inter/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/wp-content/themes/tony/assets/fonts/denim/DenimINK-SemiBold-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <script type="text/javascript">! function ( o, c ) {
+            var n = c.documentElement, t = " w-mod-";
+            n.className += t + "js", ( "ontouchstart" in o || o.DocumentTouch && c instanceof DocumentTouch ) && ( n.className += t + "touch" )
+        }( window, document );</script>
+    
+	<title>Yapay Zeka ile SOP Hazırlama: Şablon ve Promptlar</title>
+	<meta name="description" content="Bir işin nasıl yapıldığını anlatan notları 7 adımda standart operasyon prosedürüne (SOP) dönüştürün. Hazır şablonu ve 8 promptu kullanın." />
+	<link rel="canonical" href="/tr/blog/how-to-write-an-sop-with-ai" />
+	<meta property="og:locale" content="tr_TR" />
+	<meta property="og:type" content="article" />
+	<meta property="og:title" content="Yapay Zeka ile SOP Hazırlama: Şablon ve Promptlar" />
+	<meta property="og:description" content="Bir işin nasıl yapıldığını anlatan notları 7 adımda standart operasyon prosedürüne (SOP) dönüştürün. Hazır şablonu ve 8 promptu kullanın." />
+	<meta property="og:url" content="/tr/blog/how-to-write-an-sop-with-ai" />
+	<meta property="og:site_name" content="Ton'y" />
+	<meta property="article:published_time" content="2026-11-19T08:58:24+00:00" />
+	<meta property="article:modified_time" content="2026-12-08T14:39:07+00:00" />
+	<meta property="og:image" content="/wp-content/uploads/2026/11/how-to-write-an-sop-with-ai.webp" />
+	<meta property="og:image:width" content="2048" />
+	<meta property="og:image:height" content="1143" />
+	<meta property="og:image:type" content="image/webp" />
+	<meta name="twitter:card" content="summary_large_image" />
+
+
+<link rel='stylesheet' id='pll-language-switcher-css' href='/wp-content/plugins/polylang/css/build/language-switcher.min.css?ver=3.9.2' media='all' />
+<link rel='stylesheet' id='pll-navigation-language-switcher-css' href='/wp-content/plugins/polylang/css/build/navigation-language-switcher.min.css?ver=3.9.2' media='all' />
+<style id="tony-acf-clear-inline-css">
+.acf-field.acf-clear { clear: left !important; }
+/*# sourceURL=tony-acf-clear-inline-css */
+</style>
+<link rel='stylesheet' id='tony-fonts-css' href='/wp-content/themes/tony/assets/css/fonts.css?ver=1796896792' media='all' />
+<link rel='stylesheet' id='tony-webflow-css' href='/wp-content/themes/tony/assets/css/webflow.css?ver=1796896792' media='all' />
+<link rel='stylesheet' id='tony-theme-css' href='/wp-content/themes/tony/assets/css/theme.css?ver=1796896792' media='all' />
+<link rel='stylesheet' id='tony-header-footer-css' href='/wp-content/themes/tony/assets/css/header-footer.css?ver=1796896792' media='all' />
+<link rel='stylesheet' id='tony-ui-css' href='/wp-content/themes/tony/assets/css/components/ui.css?ver=1796896792' media="print" onload="this.onload=null;this.media='all';" />
+<noscript><link rel='stylesheet' id='tony-ui-css' href='/wp-content/themes/tony/assets/css/components/ui.css?ver=1796896792' media='all' />
+</noscript><link rel='stylesheet' id='tony-post-css' href='/wp-content/themes/tony/assets/css/post.css?ver=1796896792' media='all' />
+<link rel='stylesheet' id='acf-tony-button-css' href='/wp-content/themes/tony/template-parts/blocks/blog/button/style.css?ver=1796896793' media="print" onload="this.onload=null;this.media='all';" />
+<noscript><link rel='stylesheet' id='acf-tony-button-css' href='/wp-content/themes/tony/template-parts/blocks/blog/button/style.css?ver=1796896793' media='all' />
+</noscript><link rel='stylesheet' id='acf-tony-blog-latest-css' href='/wp-content/themes/tony/template-parts/blocks/blog/latest/style.css?ver=1796896793' media="print" onload="this.onload=null;this.media='all';" />
+<noscript><link rel='stylesheet' id='acf-tony-blog-latest-css' href='/wp-content/themes/tony/template-parts/blocks/blog/latest/style.css?ver=1796896793' media='all' />
+</noscript><link rel='stylesheet' id='acf-tony-prompt-css' href='/wp-content/themes/tony/template-parts/blocks/blog/prompt/style.css?ver=1796896793' media="print" onload="this.onload=null;this.media='all';" />
+<noscript><link rel='stylesheet' id='acf-tony-prompt-css' href='/wp-content/themes/tony/template-parts/blocks/blog/prompt/style.css?ver=1796896793' media='all' />
+</noscript><link rel='stylesheet' id='acf-tony-cta-video-css' href='/wp-content/themes/tony/template-parts/blocks/common/cta-video/style.css?ver=1796896793' media="print" onload="this.onload=null;this.media='all';" />
+<noscript><link rel='stylesheet' id='acf-tony-cta-video-css' href='/wp-content/themes/tony/template-parts/blocks/common/cta-video/style.css?ver=1796896793' media='all' />
+</noscript><link rel='stylesheet' id='acf-tony-faq-css' href='/wp-content/themes/tony/template-parts/blocks/common/faq/style.css?ver=1796896793' media="print" onload="this.onload=null;this.media='all';" />
+<noscript><link rel='stylesheet' id='acf-tony-faq-css' href='/wp-content/themes/tony/template-parts/blocks/common/faq/style.css?ver=1796896793' media='all' />
+</noscript><link rel='stylesheet' id='tony-swiper-css' href='/wp-content/themes/tony/assets/vendor/swiper/swiper-bundle.min.css?ver=11.2.10' media="print" onload="this.onload=null;this.media='all';" />
+<noscript><link rel='stylesheet' id='tony-swiper-css' href='/wp-content/themes/tony/assets/vendor/swiper/swiper-bundle.min.css?ver=11.2.10' media='all' />
+</noscript><script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@type": "BlogPosting",
+            "@id": "/tr/blog/how-to-write-an-sop-with-ai#article",
+            "headline": "Yapay zeka ile standart operasyon prosedürü (SOP) nasıl hazırlanır?",
+            "description": "Bir işin nasıl yapıldığını anlatan notları 7 adımda standart operasyon prosedürüne (SOP) dönüştürün. Hazır şablonu ve 8 promptu kullanın.",
+            "author": {
+                "@type": "Person",
+                "name": "tony Team"
+            },
+            "datePublished": "2026-11-19T08:58:24+00:00",
+            "dateModified": "2026-12-08T14:39:07+00:00",
+            "image": "/wp-content/uploads/2026/11/how-to-write-an-sop-with-ai.webp",
+            "url": "/tr/blog/how-to-write-an-sop-with-ai",
+            "mainEntityOfPage": {
+                "@type": "WebPage",
+                "@id": "/tr/blog/how-to-write-an-sop-with-ai"
+            },
+            "inLanguage": "tr",
+            "publisher": {
+                "@type": "Organization",
+                "name": "tony",
+                "url": "/tr"
+            },
+            "articleSection": "Yapay zekâ rehberleri"
+        },
+        {
+            "@type": "BreadcrumbList",
+            "@id": "/tr/blog/how-to-write-an-sop-with-ai#breadcrumbs",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Ana sayfa",
+                    "item": "/tr"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Blog",
+                    "item": "/tr/blog"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "Yapay zekâ rehberleri",
+                    "item": "/tr/blog-categories/ai-guides"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 4,
+                    "name": "Yapay Zekâ ile SOP Nasıl Yazılır: Süreç Çözüm Yolunu Açık Bir Prosedüre Dönüştürün",
+                    "item": "/tr/blog/how-to-write-an-sop-with-ai"
+                }
+            ]
+        },
+        {
+            "@type": "FAQPage",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": "İş için ilk SOP'mi nasıl yazarım?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "İş için SOP yazmayı öğrenmenin en basit yolu, her hafta tekrarladığınız bir görevle başlamaktır. Bunu yaparken kendinizi kaydedin, izlenecek yolu Prompt şablonu 1'e yapıştırın ve taslağı bir iş arkadaşınız üzerinde test edin. Küçük bir şey seçin çünkü ilki her zaman daha uzun sürer."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Bir SOP yazmak ne kadar sürer?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Basit bir SOP genellikle elle birkaç saat sürer; bu sürenin büyük bir kısmı yazmak, biçimlendirmek ve ayrıntıları takip etmekle harcanır. Kaydedilmiş bir izlenecek yol ve bir yapay zekâ taslağından başlayarak, yazma kısmı genellikle bir saatin altına düşer. Test ve onay, kaç kişinin imzaladığına bağlı olarak her iki durumda da süreyi artırır."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "SOP'lar ne sıklıkla güncellenmelidir?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Yüksek kullanımlı SOP'ları üç ayda bir, geri kalanını ise yılda en az bir kez gözden geçirin. Bir süreç, araç veya rol değişikliğinden hemen sonra herhangi bir SOP'yi güncelleyin. Değiştirilecek hiçbir şey bulamayan bir inceleme yine de sayılır, bu nedenle tarihi düzeltme geçmişine kaydedin."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Yeniden kullanılabilir bir SOP şablonu oluşturmanın en iyi yolu nedir?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Ekibiniz için bir SOP şablonunu nasıl yazacağınız üzerinde çalışıyorsanız, her SOP'nin ihtiyaç duyduğu bölümleri listeleyin, bunları sabit bir sırada tutun ve her birinin altına bir yer tutucu artı bir örnek satır ekleyin. Yukarıdaki şablon kullanıma hazır bir başlangıç ​​noktasıdır."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Yapay zekâ SOP'nin tamamını benim için yazabilir mi?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Yapay zekâ taslağı yazabilir. Birisi söylemediği sürece eşiklerinizi, kısayollarınızı veya istisnalarınızı bilemez. Çıktıyı yapılandırılmış bir ilk taslak olarak ele alın ve görevi yapan kişinin onu incelemesini sağlayın."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Bir SOP ne kadar uzun olmalıdır?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Görevin izin verdiği ölçüde kısa. Tek görevli SOP'ların çoğu bir veya iki sayfaya sığar. Sizinki daha uzun sürüyorsa, muhtemelen birden fazla SOP bir aradadır, o yüzden bölün."
+                    }
+                }
+            ]
+        }
+    ]
+}
+</script>
+<link rel="icon" href="/wp-content/themes/tony/assets/favicon/favicon-32x32.png?ver=1796896792" sizes="32x32" />
+<link rel="icon" href="/wp-content/themes/tony/assets/favicon/android-chrome-512x512.png?ver=1796896792" sizes="192x192" />
+<link rel="apple-touch-icon" href="/wp-content/themes/tony/assets/favicon/android-chrome-512x512.png?ver=1796896792" />
+<meta name="msapplication-TileImage" content="/wp-content/themes/tony/assets/favicon/android-chrome-512x512.png?ver=1796896792" />
+<style id="wp-custom-css">
+.skill-related .skill-icon__image {
+    max-width: 48px;
+    max-height: 44px;
+}
+
+.page-id-3556 .n-section.n-section_gradient.n-section_gradient_long {
+	padding-bottom: 120px;
+}
+</style>
+    </head>
+<body class="wp-singular post-template-default single single-post postid-8521 single-format-standard wp-theme-tony body">
+    <div class="w-embed w-iframe">
+        <noscript>
+            <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-K5L6QT8L" height="0" width="0" style="display:none;visibility:hidden"></iframe>
+        </noscript>
+    </div>
+    <div class="page-wrapper"><header class="site-header" data-hide-on-scroll>
+    <div class="container site-header__bar">
+        <a href="/tr" class="site-header__logo" aria-label="Ton'y"><img src="/wp-content/uploads/tony/brand/logo-dark.png" alt="Ton'y" style="height:38px;width:auto;display:block"></a>
+        <nav class="site-nav" id="site-nav" aria-label="Ana menü"><ul class="site-nav__list"><li class="site-nav__item site-nav__item_dropdown"><button type="button" class="site-nav__top" aria-expanded="false" aria-controls="site-nav-panel-8216"><span class="site-nav__label">Ürün</span><svg class="site-nav__chevron" aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3 5.33325L8 10.3333L13 5.33325" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="site-nav__panel" id="site-nav-panel-8216"><div class="site-nav__panel-inner"><div class="site-nav__columns"><ul class="site-nav__column"><li><a href="/tr/products/team-agent" class="site-nav__link">Team Agent</a></li></ul></div></div></div></li><li class="site-nav__item site-nav__item_dropdown"><button type="button" class="site-nav__top" aria-expanded="false" aria-controls="site-nav-panel-8218"><span class="site-nav__label">Çözümler</span><svg class="site-nav__chevron" aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3 5.33325L8 10.3333L13 5.33325" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="site-nav__panel" id="site-nav-panel-8218"><div class="site-nav__panel-inner"><div class="site-nav__columns"><ul class="site-nav__column"><li><a href="/tr/solutions/ai-for-marketers" class="site-nav__link">Pazarlama uzmanları</a></li><li><a href="/tr/solutions/ai-for-founders-ceo" class="site-nav__link">Kurucular ve CEO&#039;lar</a></li><li><a href="/tr/solutions/ai-for-developers" class="site-nav__link">Yazılımcılar</a></li><li><a href="/tr/solutions/ai-for-creators" class="site-nav__link">İçerik üreticileri</a></li><li><a href="/tr/solutions/ai-for-hr" class="site-nav__link">İnsan kaynakları ve işe alım</a></li><li><a href="/tr/solutions/ai-for-legal-teams" class="site-nav__link">Hukuk ekipleri</a></li></ul><ul class="site-nav__column"><li><a href="/tr/solutions/ai-for-freelancers" class="site-nav__link">Serbest çalışanlar</a></li><li><a href="/tr/solutions/ai-for-project-managers" class="site-nav__link">Proje yöneticileri</a></li><li><a href="/tr/solutions/ai-for-sales" class="site-nav__link">Satış ekipleri</a></li><li><a href="/tr/solutions/ai-for-small-business" class="site-nav__link">Küçük işletmeler</a></li><li><a href="/tr/solutions/ai-for-smm" class="site-nav__link">Sosyal medya pazarlaması</a></li><li><a href="/tr/solutions/ai-for-teachers" class="site-nav__link">Öğretmenler</a></li></ul><ul class="site-nav__column"><li><a href="/tr/solutions/ai-for-community-managers" class="site-nav__link">Topluluk yöneticileri</a></li><li><a href="/tr/solutions/ai-for-e-commerce" class="site-nav__link">E-ticaret</a></li><li><a href="/tr/solutions/ai-for-it-operations" class="site-nav__link">IT operasyonları</a></li><li><a href="/tr/solutions/ai-for-finance" class="site-nav__link">Finans ekipleri</a></li></ul></div><a href="/tr/solutions" class="more-link site-nav__more">Daha fazlasını göster<span class="more-link__arrow" aria-hidden="true">→</span></a></div></div></li><li class="site-nav__item site-nav__item_dropdown"><button type="button" class="site-nav__top" aria-expanded="false" aria-controls="site-nav-panel-8236"><span class="site-nav__label">Entegrasyonlar</span><svg class="site-nav__chevron" aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3 5.33325L8 10.3333L13 5.33325" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="site-nav__panel" id="site-nav-panel-8236"><div class="site-nav__panel-inner"><div class="site-nav__columns"><ul class="site-nav__column"><li><a href="/tr/integrations/gmail" class="site-nav__link">Gmail</a></li><li><a href="/tr/integrations/google-calendar" class="site-nav__link">Google Calendar</a></li><li><a href="/tr/integrations/google-drive" class="site-nav__link">Google Drive</a></li><li><a href="/tr/integrations/google-sheets" class="site-nav__link">Google Sheets</a></li><li><a href="/tr/integrations/notion" class="site-nav__link">Notion</a></li><li><a href="/tr/integrations/slack" class="site-nav__link">Slack</a></li></ul><ul class="site-nav__column"><li><a href="/tr/integrations/hubspot" class="site-nav__link">HubSpot</a></li><li><a href="/tr/integrations/google-analytics" class="site-nav__link">Google Analytics</a></li><li><a href="/tr/integrations/instagram" class="site-nav__link">Instagram</a></li><li><a href="/tr/integrations/figma" class="site-nav__link">Figma</a></li><li><a href="/tr/integrations/jira" class="site-nav__link">Jira</a></li><li><a href="/tr/integrations/github" class="site-nav__link">GitHub</a></li></ul></div><a href="/tr/integrations" class="more-link site-nav__more">Daha fazlasını göster<span class="more-link__arrow" aria-hidden="true">→</span></a></div></div></li><li class="site-nav__item"><a href="/tr/blog" class="site-nav__top">Blog</a></li></ul></nav>
+        <div class="site-header__actions">
+            <div class="site-nav__item site-nav__item_dropdown site-header__language"><button type="button" class="site-nav__top" aria-expanded="false" aria-controls="site-nav-panel-language" aria-label="Dil seçin"><svg class="site-nav__icon" aria-hidden="true" focusable="false" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="10" cy="10" r="7.5" stroke="currentColor" stroke-width="1.6"/><path d="M2.5 10h15M10 2.5c1.95 2.05 2.9 4.55 2.9 7.5s-.95 5.45-2.9 7.5c-1.95-2.05-2.9-4.55-2.9-7.5S8.05 4.55 10 2.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg><span class="site-nav__label">TR</span><svg class="site-nav__chevron" aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3 5.33325L8 10.3333L13 5.33325" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="site-nav__panel" id="site-nav-panel-language"><div class="site-nav__panel-inner"><div class="site-nav__columns"><ul class="site-nav__column"><li><a href="/blog/how-to-write-an-sop-with-ai" class="site-nav__link" hreflang="en">English</a></li><li><a href="/ru/blog/how-to-write-an-sop-with-ai" class="site-nav__link" hreflang="ru">Русский</a></li><li><a href="/tr/blog/how-to-write-an-sop-with-ai" aria-current="page" class="site-nav__link" hreflang="tr">Türkçe</a></li></ul></div></div></div></div>            <a data-tony-cta="1" href="https://t.me/TonyadAi?start=landing" target="_blank" class="site-button site-header__cta"><span class="site-header__cta-full">Uygulamayı açın</span><span class="site-header__cta-short">Açın</span><svg class="site-button__icon" aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M13 6L19.6784 12L13 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M19 12H4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <button type="button" class="site-header__burger" aria-controls="site-nav" aria-expanded="false" aria-label="Menüyü aç" data-label-close="Menüyü kapat"><svg class="site-header__burger-icon" aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M4.80078 9H19.2008" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M4.80078 15H19.2008" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><svg class="site-header__close-icon" aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M7 7L17 17M17 7L7 17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        </div>
+    </div>
+</header>
+    <main class="main">
+        <article class="post">
+            <div class="w-layout-blockcontainer container w-container">
+                <div class="post__inner">
+                    <header class="post-hero">
+                        <div data-wf--breadcrumbs--variant="dark" class="breadcrumbs"><div class="breadcrumbs__links"><a href="/tr" class="breadcrumbs__link w-inline-block"><img loading="lazy" src="/wp-content/themes/tony/assets/img/icons/home.svg" alt="" class="breadcrumbs__logo"><div>Ana sayfa</div></a><div class="breadcrumbs__separator">/</div><a href="/tr/blog" class="breadcrumbs__link w-inline-block"><div>Blog</div></a><div class="breadcrumbs__separator">/</div><a href="/tr/blog-categories/ai-guides" class="breadcrumbs__link w-inline-block"><div>Yapay zekâ rehberleri</div></a><div class="breadcrumbs__separator">/</div><div class="breadcrumbs__link breadcrumbs__link_current"><div>Yapay Zekâ ile SOP Nasıl Yazılır: Süreç Çözüm Yolunu Açık Bir Prosedüre Dönüştürün</div></div></div></div>                        <div class="post-hero__row">
+                            <div class="post-hero__text">
+                                <time datetime="2026-11-19" class="post-hero__date">19 Kasım 2026</time>
+                                <h1 class="post-hero__title">Yapay zeka ile standart operasyon prosedürü (SOP) nasıl hazırlanır?</h1>
+                            </div><img src="/wp-content/uploads/2026/11/how-to-write-an-sop-with-ai.webp" width="2048" loading="eager" fetchpriority="high" alt="" class="post-hero__image">                        </div>
+                    </header>
+                    <div class="post-layout">
+                        <nav class="post-toc" aria-labelledby="post-toc-title" hidden>
+                            <button type="button" class="post-toc__head" aria-expanded="false" aria-controls="post-toc-list">
+                                <span id="post-toc-title" class="post-toc__title">İçindekiler</span>
+                                <span class="post-toc__chevron" aria-hidden="true"></span>
+                            </button>
+                            <ul id="post-toc-list" class="post-toc__list" data-toc=".post-content"></ul>
+                        </nav>
+                        <div class="post-content w-richtext">
+<p class="wp-block-paragraph">Yapay zekâ ile SOP yazmanın en hızlı yolu, süreci siz bunu yaparken yüksek sesle bir kez açıklamaktır. Daha sonra yapılandırılmış bir bilgi istemiyle bu adım adım açıklamayı yapay zekâya verin ve görevi daha önce hiç yapmamış bir kişinin taslağı test etmesini sağlayın. Uzman birkaç dakika konuşur, yapay zekâ yapıyı yönetir ve yeni bir okuyucu eksik olanı yakalar.</p>
+
+
+
+<p class="wp-block-paragraph">Çoğu prosedür hiçbir zaman yazılmaz çünkü bilgi tek kişinin kafasında kalır ve yazılması saatler alır. Yapay zekâ yazmayı yönetiyor. Gerçek süreci yakalama ihtiyacını ortadan kaldırmaz; bu nedenle aşağıdaki yöntem boş bir sayfayla değil, izlenecek yol ile başlar.</p>
+
+
+
+<p class="wp-block-paragraph">Bu kılavuz, standart operasyon prosedürlerinin yedi adımda nasıl yazılacağını, ayrıca kopyalanabilir bir şablonu ve olduğu gibi yapıştırabileceğiniz sekiz istemi kapsar.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>TL;DR:</strong></p>
+
+
+
+<ul class="wp-block-list">
+<li>Bir süreç seçin.</li>
+
+
+
+<li>İşin adımlarını kaydedin.</li>
+
+
+
+<li>Bir istemle onu taslağa dönüştürün.</li>
+
+
+
+<li>Yapay zekânın uzmana takip soruları sormasına izin verin.</li>
+
+
+
+<li>Roller, istisnalar ve net bir bitiş noktası ekleyin.</li>
+
+
+
+<li>Yeni bir okuyucuda test edin.</li>
+
+
+
+<li>Bir sahibi ve inceleme tarihiyle birlikte yayınlayın.</li>
+</ul>
+
+
+
+<h2 class="wp-block-heading">Standart operasyon prosedürü (SOP) nedir?</h2>
+
+
+
+<p class="wp-block-paragraph">Standart operasyon prosedürü (SOP), yeni birinin her seferinde aynı şekilde tamamlayabileceği kadar ayrıntılı, yinelenen bir göreve yönelik yazılı, adım adım bir kılavuzdur. Her adımı kimin yaptığını, neye ihtiyaç duyduğunu, bir şeyler ters gittiğinde ne yapılacağını ve "bitmiş" şeyin neye benzediğini belirtir.</p>
+
+
+
+<p class="wp-block-paragraph">İyi bir SOP, soruları daha sorulmadan yanıtlar. "Geri ödeme taleplerine nasıl yanıt vereceğiz?" bunu her zaman yapan kişiye mesaj göndermek yerine, ekipteki herkesin takip edebileceği bir sayfa haline gelir.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Getirisi bu:</strong> tutarlı sonuçlar, yeni işe alınanlar için daha hızlı katılım ve birisi OOO olduğunda kesintiye uğramayan devirler.</p>
+
+
+
+<h3 class="wp-block-heading">SOP, süreç dokümantasyonu ve çalışma talimatları karşılaştırması</h3>
+
+
+
+<p class="wp-block-paragraph">Bir SOP, baştan sona bir görevi kapsar. Süreç dokümantasyonu, bir işletmenin nasıl yürüdüğünü açıklayan daha geniş bir kayıt kümesidir ve SOP'ler bunun bir parçasıdır. Çalışma talimatları tek bir adıma daha ayrıntılı bir şekilde yakınlaşır.</p>
+
+
+
+<figure class="wp-block-table"><div class="post-table is-start is-end"><table class="has-fixed-layout"><thead><tr><th><strong>Belge</strong></th><th><strong>Süreç dokümantasyonu</strong></th><th><strong>SOP</strong></th><th><strong>Çalışma talimatları</strong></th></tr></thead><tbody><tr><td>Kapsam</td><td>Bütün bir iş akışı veya departman</td><td>Tekrarlanabilir bir görev</td><td>Göreve doğru bir adım</td></tr><tr><td>Ayrıntı düzeyi</td><td>Genel bakış ve SOP'lara bağlantılar</td><td>Her adım, rol ve istisna</td><td>Eylem eylem</td></tr><tr><td>Örnek</td><td>Özetten yayınlamaya kadar içerik üretimi</td><td>Blog yazısı yayınlama</td><td>CMS'de standart URL'yi ayarlama</td></tr></tbody></table></div></figure>
+
+
+
+<p class="wp-block-paragraph">Hangisine ihtiyacınız olduğundan emin değil misiniz? SOP'la başlayın. Çoğu takımın eksik olduğu seviye bu.</p>
+
+
+
+<h2 class="wp-block-heading">Bir SOP neleri içermelidir?</h2>
+
+
+
+<p class="wp-block-paragraph">Bir SOP'de bir başlık, amaç, kapsam, roller, önkoşullar, numaralı adımlar, istisnalar, tamamlanma kriterleri ve inceleme tarihi olan bir sahip bulunmalıdır.</p>
+
+
+
+<p class="wp-block-paragraph">Kısa, düşük riskli görevler bunlardan birkaçını düşürebilir. Devir veya onay içeren her şey bunların hepsine ihtiyaç duyar. Proje aktarımları için Ton'y'nın nasıl kullandığına bakın <a href="/tr/solutions/ai-for-project-managers">Proje yöneticileri için yapay zekâ</a> görev sahiplerini ve son teslim tarihlerini takip etmek için.</p>
+
+
+
+<ul class="wp-block-list">
+<li><strong>Başlık ve Kimlik:</strong> "Bir blog yazısı yayınla" gibi bir fiil adı ve çok sayıda SOP'niz varsa bir sayı.</li>
+
+
+
+<li><strong>Amaç:</strong> Görevin neden var olduğuna dair bir cümle.</li>
+
+
+
+<li><strong>Kapsam ve tetikleyici:</strong> Süreci ne başlatır ve nerede biter veya devredilir.</li>
+
+
+
+<li><strong>Roller ve sorumluluklar:</strong> Her bir rolü isme göre değil, role göre kim yapıyor?</li>
+
+
+
+<li><strong>Önkoşullar:</strong> Birinci adımdan önce gereken araçlar, erişim, dosyalar ve girişler.</li>
+
+
+
+<li><strong>Adım adım talimatlar:</strong> Adım başına bir eylem, her biri bir fiille başlıyor.</li>
+
+
+
+<li><strong>Karar noktaları ve istisnalar:</strong> "Eğer X ise Y" hatları ve bir şeyler başarısız olduğunda kiminle iletişime geçileceği.</li>
+
+
+
+<li><strong>Tamamlanma kriterleri:</strong> Bitmiş sonuç nasıl görünüyor, dolayısıyla kimse erken durmaz.</li>
+
+
+
+<li><strong>Sahip, sürüm ve inceleme tarihi:</strong> Doğruluktan ve revizyon geçmişinden sorumlu bir kişi.</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">Ayrıntıyı riskle eşleştirin. Ortak bir sürücüyü düzenlemek için bir kontrol listesi yeterlidir. Müşteriye yönelik veya uyumlulukla ilgili bir görevin tam sete ihtiyacı vardır.</p>
+
+
+
+<h2 class="wp-block-heading">SOP hazırlarken yapay zekâ nerede işe yarar, nerede yetersiz kalır?</h2>
+
+
+
+<p class="wp-block-paragraph">Yapay zekâ, karmaşık açıklamaları yapılandırılmış adımlara dönüştürme konusunda iyidir. Ekibinizin gerçekte ne yaptığını bilmek kötü bir şey. Ona gerçeğin kaynağı olarak değil, yazar ve biçimlendirici olarak davranın.</p>
+
+
+
+<figure class="wp-block-table"><div class="post-table is-start is-end"><table class="has-fixed-layout"><thead><tr><th><strong>Yapay zekâ bu işi iyi hallediyor</strong></th><th><strong>Bir insana ihtiyaç var</strong></th></tr></thead><tbody><tr><td>Dağınık bir süreç anlatımını numaralı adımlara dönüştürmek</td><td>Gerçek eşikleri, araçları ve kısayolları bilmek</td></tr><tr><td>Formatın her SOP'ta tutarlı tutulması</td><td>Sürecin kendisinin doğru olup olmadığına karar verme</td></tr><tr><td>Boşlukları ve eksik istisnaları tespit etme</td><td>SOP'yi gerçek bir görevde test etme</td></tr></tbody></table></div></figure>
+
+
+
+<p class="wp-block-paragraph">Bu yöntemin hangi durumda yetersiz kaldığını görmek kolaydır. Hiçbir bağlam olmadan "bir yüklenicinin işe alınması için bir SOP" isteyin; her şirkete uyan ve özellikle hiçbir şirkete uymayan bir prosedür elde edersiniz. Yapay zekâ süreç dokümantasyonu kaynak materyal olmadan böyle görünür: genel adımlar, icat edilen ayrıntılar ve ekibinizin tanıyamayacağı hiçbir şey.</p>
+
+
+
+<p class="wp-block-paragraph">Girişin kalitesi çıkışın kalitesini belirler. Görevi yapan kişinin beş dakikalık bir incelemesi, hafızadan yazılan herhangi bir istemi geride bırakır.</p>
+
+
+
+<h3 class="wp-block-heading">Yapay zekâ ile SOP yazmanın üç yolu</h3>
+
+
+
+<p class="wp-block-paragraph">Üç ortak yol vardır ve doğru olanı sürecin nerede gerçekleştiğine bağlıdır.</p>
+
+
+
+<figure class="wp-block-table"><div class="post-table is-start is-end"><table class="has-fixed-layout"><thead><tr><th><strong>Rota</strong></th><th><strong>Şunun için en iyisi:</strong></th><th><strong>Takas</strong></th></tr></thead><tbody><tr><td>Ekran kaydeden AI SOP oluşturucu</td><td>Tıklamayla tıklamayla yazılım görevleri</td><td>Aramalarda, sohbetlerde veya ekrandan uzakta gerçekleşen işler için zayıf</td></tr><tr><td>Wikinize veya bilgi tabanınıza yerleşik yapay zekâ</td><td>Paylaşılan bir kitaplıkta bulunan SOP'ler</td><td>Yalnızca yapıştırdığınız notlar kadar iyi</td></tr><tr><td>Süreci anlatıp bir prompt vererek kullandığınız genel amaçlı yapay zekâ asistanı</td><td>Sesli notlarda, çağrılarda veya grup ileti dizilerinde açıklanan işlemler ve çeşitli araçları kapsayan görevler</td><td>Yapıyı kendiniz belirlersiniz (aşağıdaki şablonlar bunu halleder)</td></tr></tbody></table></div></figure>
+
+
+
+<p class="wp-block-paragraph">İşlem çoğunlukla tek bir uygulamanın tıklanmasıyla gerçekleşiyorsa, ekran yakalama özelliğine sahip özel bir AI SOP oluşturucu makul bir seçimdir. Eğer süreç konuşmalarda yaşanıyorsa, konuşmanın olduğu yerden başlayın.</p>
+
+
+
+<p class="wp-block-paragraph"><a href="/tr/">Ton'y</a>, mesajlaşma uygulamanızın içinde çalışan bir yapay zekâ ajanıdır, dolayısıyla izlenecek yol ayrı bir araca ihtiyaç duymaz. Ton'y'ya sesli mesaj gönderin, birinin süreci açıkladığı konuyu iletin veya orijinal sohbette Ton'y'yı etiketleyin. Ton'y bunu bir taslak SOP'ye dönüştürür ve son sürümü, onları bağladıktan sonra Google Dokümanlar veya Notion'a kaydedebilir.</p>
+
+
+
+<h2 class="wp-block-heading">7 adımda yapay zekâ ile SOP nasıl yazılır?</h2>
+
+
+
+<p class="wp-block-paragraph">Yapay zekâ ile bir SOP yazmak, elle yazmakla aynı mantığı izler: gerçek süreci yakalayın, yapılandırın, test edin ve güncel tutun.</p>
+
+
+
+<p class="wp-block-paragraph">Aradaki fark, taslağın hazırlanmasını ve biçimlendirilmesini yapay zekânın yapmasıdır, dolayısıyla uzmanın zamanı açıklamaya ve incelemeye ayrılır.</p>
+
+
+
+<h3 class="wp-block-heading">1. Bir süreç seçin ve kapsamını tanımlayın</h3>
+
+
+
+<p class="wp-block-paragraph">SOP'nin nasıl oluşturulacağına ilişkin ilk karar kapsamdır: tek bir görev seçin. "Bir blog yazısı yayınlamak" bir kapsamdır. "İçerik pazarlama" on adet SOP'a dönüşecek bir kategoridir.</p>
+
+
+
+<p class="wp-block-paragraph">Her şeyden önce üç cümle yazın:</p>
+
+
+
+<ul class="wp-block-list">
+<li><strong>Amaç:</strong> Görevin var olma nedeni.</li>
+
+
+
+<li><strong>Tetikleyici:</strong> "İçerik izleyicide bir taslak onaylandı" gibi bunu başlatan şey.</li>
+
+
+
+<li><strong>Yapılanın tanımı:</strong> "Gönderinin canlı olması ve ekip kanalında paylaşılması" gibi, durduğu veya devredildiği yer.</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">Sonra onu kimin okuyacağına karar verin. Yeni işe alınan bir kişinin, bir takım arkadaşının bir hafta boyunca birinin bakımını üstlenmesinden daha fazla ayrıntıya ihtiyacı vardır.</p>
+
+
+
+<h3 class="wp-block-heading">2. İşi yaparken adımları kaydedin</h3>
+
+
+
+<p class="wp-block-paragraph">Görevi yapan kişiyi, görevi yaparken kaydedin. Hafızanızdan veya toplantı notlarınızdan yazmayın. İnsanlar bariz olduğunu düşündükleri adımları atlarlar ve bunlar tam olarak yeni bir kullanıcının ihtiyaç duyduğu adımlardır.</p>
+
+
+
+<p class="wp-block-paragraph">Bir süreci ilk kez nasıl belgeleyeceğiniz üzerinde çalışıyorsanız, bu en önemli adımdır. İşe uygun yakalama formatını seçin:</p>
+
+
+
+<ul class="wp-block-list">
+<li><strong>Çalışırken sesli not:</strong> Çeşitli araçlarla veya masadan uzakta yapılan görevler için en iyisi.</li>
+
+
+
+<li><strong>Uzmanla kaydedilen görüşme:</strong> Uzman süreci anlatırken soru sormanız gerektiğinde en iyisi.</li>
+
+
+
+<li><strong>Ekran kaydı:</strong> Tıklamalı yazılım görevleri için en iyisi.</li>
+
+
+
+<li><strong>Kaba madde listesi:</strong> Başka hiçbir şeyin mümkün olmadığı durumlarda geri dönüş.</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">Uzmandan şunu söylemesini isteyin: <em>neden</em> her adımı ve bir şeyler ters gittiğinde ne yaptıklarını yapıyorlar. Sebepler ve istisnalar, genel SOP'ların dışarıda bıraktığı şeylerdir.</p>
+
+
+
+<p class="wp-block-paragraph">Ton'y ile, halihazırda kullanmakta olduğunuz sohbette yakalama gerçekleşir. Gönder <a href="/tr/">Ton'y</a> süreci açıklayan uzun bir sesli mesaj, bir takım arkadaşının açıkladığı sesli notları veya mesajları iletin veya orijinal grup sohbetinde Ton'y'yı etiketleyin. Ton'y sesi yazıya döküyor ve onu taslak için kaynak materyal olarak kullanıyor.</p>
+
+
+
+<h3 class="wp-block-heading">3. Kaydettiğiniz adımlardan ilk taslağı oluşturun</h3>
+
+
+
+<p class="wp-block-paragraph">Yapıyı ve kuralları belirleyen bir istemle izlenecek yolu bir yapay zekâ asistanına yapıştırın. En önemli kural "adımları icat etmeyin". Yapay zekâdan belirsiz olan her şeyi tahmin etmek yerine [DOĞRULA] ile işaretlemesini isteyin.</p>
+
+
+<div class="tony-prompt"><p class="tony-prompt__label">🟢 Prompt şablonu 1: SOP taslağına geçiş</p><div class="tony-prompt__text">SOP yazarı olarak hareket edin. Aşağıdaki süreç adımlarını standart operasyon prosedürüne dönüştürün. Bu yapıyı kullanın: - Başlık (bir fiille başlar) - Amaç (bir cümle) - Kapsam: süreci ne başlatır ve nerede biter - İlgili roller - Gerekli araçlar, erişim ve girdiler - Numaralandırılmış adımlar: adım başına bir eylem, adım başına bir rol, her biri bir fiille başlar - Karar noktaları "Eğer X ise Y" olarak yazılır - İstisnalar ve iletişime geçilecek kişi - Tamamlama kriterleri: "bitti" neye benziyor - Sahip ve inceleme tarihi (boş bırakın) Kurallar: - Sade bir dil kullanın a yeni işe alınanlar takip edebilir. - İzlenecek yoldaki her ayrıntıyı (araç adları, numaralar, son tarihler) saklayın. - Adımları icat etmeyin. Bir şey eksik veya belirsizse [DOĞRULA] olarak işaretleyin. Okuyucu: [BU SOP'U KİM TAKİP EDECEK] Çözüm Yolu: [Transkript, Notlar veya Sesli Not Metnini YAPIŞTIRIN]</div></div>
+
+<div class="tony-button tony-button_align_center"><a data-anchor-btn="false" data-tony-cta="1" data-wf--new-button--variant="medium-blue-arrow" href="https://t.me/TonyadAi" target="_blank" class="new-button w-variant-44845bbc-35b1-9df2-676f-e8c588bf048a w-inline-block"><div class="new-button__text">Ton'y&#039;ya yönelik açıklamalarınızı seslendirin</div><span class="new-button__arrow" aria-hidden="true"></span></a></div>
+
+
+<p class="wp-block-paragraph">İlk taslak bitmeyecek. Manuel olarak oluşturulması genellikle en çok zaman alan kısım olan net bir yapıya sahip olacaktır.</p>
+
+
+
+<h3 class="wp-block-heading">4. Eksik adımları tamamlamak için uzmana sorulacak soruları hazırlatın</h3>
+
+
+
+<p class="wp-block-paragraph">Yapay zekâdan boşlukları belirlemesini ve uzmanla aynı anda bir grup soruyla röportaj yapmasını isteyin. Uzman yanıt verdikçe yapay zekâ, SOP'yi günceller ve eksik ayrıntıları giderir.</p>
+
+
+<div class="tony-prompt"><p class="tony-prompt__label">🟢 Prompt şablonu 2: Eksik adımlar için sorular</p><div class="tony-prompt__text">Bu SOP taslağını sanki yarın hiçbir yardım almadan takip etmeniz gerekiyormuş gibi inceleyin. Tamamlamak için cevaplamam gereken en fazla 10 soruyu listeleyin. Bunları şu şekilde gruplandırın: 1. Eksik girdiler veya erişim 2. Belirsiz kararlar veya eşikler 3. İstisnalar ve bir şeyler başarısız olduğunda ne yapılması gerektiği 4. İnsanlar arasındaki aktarımlar Her seferinde bir gruba sorun. Ben yanıtladıktan sonra SOP'yi güncelleyin ve çözebileceğiniz tüm [VERIFY] etiketlerini kaldırın. SOP taslağı: [TASLAĞI YAPIŞTIRIN]</div></div>
+
+
+<p class="wp-block-paragraph">Bu, inceleme toplantısından daha hızlıdır. Uzman, bir belgenin tamamını yeniden okumak yerine belirli soruları birkaç dakika içinde yanıtlar.</p>
+
+
+
+<p class="wp-block-paragraph">İçinde <a href="/tr/">Ton'y</a>, taslak ve yanıtlar tek bir sohbette kalır. Ton'y bağlamı korur, böylece uzman gün boyunca kimsenin taslağı tekrar yapıştırmasına gerek kalmadan yanıt verebilir.</p>
+
+
+
+<h3 class="wp-block-heading">5. Rolleri, istisnaları ve tamamlanma kriterlerini ekleyin</h3>
+
+
+
+<p class="wp-block-paragraph">Her adım, bir fiille başlayan, tek bir rol tarafından gerçekleştirilen tek bir eylem olmalıdır. "Bağlantıları kontrol edin ve bozuk olanları düzeltin" iki adımdır. Böl onu.</p>
+
+
+
+<p class="wp-block-paragraph">Sonra belirsiz kelimeleri kurallarla değiştirin. "Gerekirse onay alın", "Gönderi fiyattan bahsediyorsa yayınlamadan önce ürün liderinden onay alın" olur. Okuyucunun ne zaman durması gerektiğini bilmesi için sonuna bir "ne zaman bitti" satırı ekleyin.</p>
+
+
+<div class="tony-prompt"><p class="tony-prompt__label">🟢 Prompt şablonu 3: Anlaşılırlık ve istisna kontrolü</p><div class="tony-prompt__text">Daha anlaşılır olması açısından bu SOP'yi düzenleyin: - Birden fazla eylem içeren herhangi bir adımı bölün. - Belirsiz kelimeleri ("gerektiğinde", "uygunsa", "düzenli olarak") açık bir kuralla değiştirin. Kuralı bilmiyorsanız [DOĞRULA] olarak işaretleyin. - Adımın bir koşula bağlı olduğu yere "X ise Y" satırı ekleyin. - Sonuna bir "Ne zaman bitti" satırı ekleyin. Revize edilmiş SOP'nin tamamını ve ardından değiştirdiğiniz şeylerin kısa bir listesini verin. SOP: [SOP YAPIŞTIR]</div></div>
+
+
+<h3 class="wp-block-heading">6. SOP’yi bu işi daha önce yapmamış birine denetin</h3>
+
+
+
+<p class="wp-block-paragraph">SOP'yi çalışmayı anlayan ancak yazmayan birine verin. Görevi yalnızca belgeyi kullanarak tamamlamalarını ve sessiz kalmalarını isteyin. Sordukları her soru eksik bir detayı işaret ediyor.</p>
+
+
+
+<p class="wp-block-paragraph">Önce AI ile hızlı bir ön test çalıştırabilirsiniz. Gerçek bir okuyucunun yerini almaz ancak bir meslektaşınızın vaktini harcamadan önce bariz boşlukları yakalar.</p>
+
+
+<div class="tony-prompt"><p class="tony-prompt__label">🟢 Prompt şablonu 4: İşi ilk kez yapacak biriyle deneme</p><div class="tony-prompt__text">[ROLE'mişsiniz gibi davranın, ör. bu SOP'yi ilk kez takip eden yeni bir yüklenici ilk haftasında. Adım adım ilerleyin. Her adım için bana şunları söyleyin: - Yalnızca verilen bilgilerle tamamlayabilir misiniz? (evet / hayır) - Hayırsa ne sormanız gerekir? İlk kez okuyan birine en çok yardımcı olacak 3 değişiklikle bitirin. SOP: [SOP YAPIŞTIR]</div></div>
+
+
+<h3 class="wp-block-heading">7. İnsanların çalıştığı yerlerde yayınlayın ve bir inceleme tarihi belirleyin</h3>
+
+
+
+<p class="wp-block-paragraph">SOP'yi ekibin halihazırda baktığı yerde saklayın, bir sahibi adlandırın ve bir inceleme tarihi belirleyin. Kimsenin bulamayacağı bir SOP, SOP'un olmamasıyla aynıdır.</p>
+
+
+
+<p class="wp-block-paragraph">Ton'y'dan son sürümü Google Dokümanlar'a veya ekibinizin wiki'sine kaydetmesini isteyin. <a href="/tr/integrations/notion">Notion entegrasyonu</a>. Ton'y, bağlı bir uygulamaya yazmadan önce izninizi ister, böylece sizin onayınız olmadan paylaşılan alana hiçbir şey girmez.</p>
+
+
+
+<p class="wp-block-paragraph">Ayrıca Ton'y'dan, sahibine SOP'yi üç ay içinde gözden geçirmesini hatırlatan zamanlanmış bir görev ayarlamasını da isteyebilirsiniz.</p>
+
+
+
+<h2 class="wp-block-heading">Uygulamalı örnek: Sesli nottan tamamlanmış SOP’ye</h2>
+
+
+
+<figure class="wp-block-image size-full w-richtext-align-fullwidth w-richtext-figure-type-image"><img fetchpriority="high" decoding="async" width="2048" height="1206" src="/wp-content/uploads/2026/12/tony-voice-note-to-sop-tr.avif" alt="Ton'y AI ile SOP nasıl yazılır?" class="wp-image-8522"></figure>
+
+
+
+<p class="wp-block-paragraph">Burada tek bir göreve uygulanan yöntemin tamamı verilmiştir: "Yeni bir kampanya için reklam öğeleri oluşturma."</p>
+
+
+
+<p class="wp-block-paragraph"><strong>1. İzlenecek yol.</strong> Baş tasarımcı, Ton'y'yı ekip sohbetinde etiketler ve dört dakikalık bir sesli mesaj kaydeder:</p>
+
+
+
+<p class="wp-block-paragraph">"Bir kampanya özeti geldiğinde, ana mesajı ve teklifi alıyorum, ardından marka kitinden en son logoyu ve renkleri alıyorum. Önce Figma'daki ana görseli tasarlıyorum, ardından onu her yerleşim için yeniden boyutlandırıyorum, genellikle feed, hikayeler ve birkaç banner boyutu. Başlık ve CTA doğrudan brifingden geliyor. Bir indirim veya herhangi bir yasal iddia varsa, hukuk departmanının herhangi bir şey çıkmadan önce bunu görmesi gerekir. Sonra her şeyi dışa aktarırım, kampanya klasörüne atıyorum ve ping atıyorum medya alıcısı."</p>
+
+
+
+<p class="wp-block-paragraph"><strong>2. Ton'y’nın eksik adımlarla ilgili soruları.</strong></p>
+
+
+
+<ul class="wp-block-list">
+<li>Siz yeniden boyutlandırmaya başlamadan önce ana görseli kim imzalıyor?</li>
+
+
+
+<li>Her kampanya için hangi yerleşimler ve boyutlar standarttır?</li>
+
+
+
+<li>Her reklam platformunun hangi dosya biçimlerine ve boyut sınırlarına ihtiyacı vardır?</li>
+
+
+
+<li>Lansman tarihine kadar yasal onay alınmazsa ne olur?</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph"><strong>3. Tamamlanan SOP (alıntı).</strong></p>
+
+
+
+<p class="wp-block-paragraph"><strong>SOP-DES-007: Yeni bir kampanya için reklam öğeleri oluşturun</strong><br><strong>Sahip:</strong> Baş tasarımcı · <strong>Sürüm:</strong> 1.0 · <strong>İnceleme:</strong> üç ayda bir<br><strong>Amaç:</strong> Özetteki her yerleşim için markaya özel, platforma hazır varlıklar sunun.<br><strong>Şu durumlarda başlar:</strong> Bir kampanya özeti proje izleyicide "Tasarıma hazır" olarak işaretleniyor.<br><strong>Şu durumlarda sona erer:</strong> Nihai öğeler kampanya klasöründedir ve medya alıcısı alındığını onayladı.</p>
+
+
+
+<ol class="wp-block-list">
+<li>Özeti okuyun ve temel mesajı, teklifi, CTA'yı ve yerleşimleri not edin.</li>
+
+
+
+<li>Marka kitinden en son logoyu, renkleri ve yazı tiplerini indirin.</li>
+
+
+
+<li>Figma'daki ana görseli 1080 × 1080 piksel boyutunda tasarlayın.</li>
+
+
+
+<li>Yeniden boyutlandırmadan önce ana görseli onay için pazarlama liderine gönderin.</li>
+
+
+
+<li>Her yerleşim için onaylanmış görseli yeniden boyutlandırın: 1080 × 1080 (özet akışı), 1080 × 1920 (hikayeler), 1200 × 628 (bağlantı reklamları).</li>
+
+
+
+<li>Metni her platformun güvenli bölgesinde tutarak özeti ve başlığı ve CTA'yı ekleyin.</li>
+
+
+
+<li>Kopya bir indirim veya yasal bir talep içeriyorsa, bunu hukuka gönderin. Lansmandan 2 iş günü önce onay alınmazsa bunu pazarlama liderine işaretleyin.</li>
+
+
+
+<li>Her platformun dosya boyutu sınırı altında, statik varlıkları PNG olarak ve hareket varlıklarını MP4 olarak dışa aktarın.</li>
+
+
+
+<li>CampaignName_Placement_Size_v1 adlandırma biçimini kullanarak kampanya klasörüne yükleyin.</li>
+
+
+
+<li>Medya alıcısına klasör bağlantısını içeren mesaj gönderin.</li>
+</ol>
+
+
+
+<p class="wp-block-paragraph"><strong>Şu durumlarda yapılır:</strong> brifingdeki her yerleşimin klasörde onaylanmış, doğru boyutta bir dosyası var ve medya alıcısı da onayladı.</p>
+
+
+
+<p class="wp-block-paragraph">Dört dakikalık konuşma ve dört yanıt, ekipteki her tasarımcının ilk kampanyasında izleyebileceği bir prosedür oluşturdu.</p>
+
+
+
+<h2 class="wp-block-heading">SOP şablonu: Kopyalayın ve doldurun</h2>
+
+
+
+<p class="wp-block-paragraph">Ekibinizin yazdığı her SOP'nin iskeleti olarak bu standart operasyon prosedürü şablonunu kullanın. Bunu Prompt şablonu 1'e yapıştırın, böylece yapay zekâ bunu adım adım kılavuzunuzdan doldurur veya elle doldurun.</p>
+
+
+<div class="tony-prompt"><p class="tony-prompt__label">🟢 SOP şablonu: Kullanıma hazır yapı</p><div class="tony-prompt__text">SOP başlığı: [Fiil-ad, ör. "Bir blog yazısı yayınlayın"] SOP Kimliği: [ör. SOP-CNT-004] Sahip: [Doğruluktan sorumlu rol] Sürüm: [1.0] Son güncelleme: [Tarih] Sonraki inceleme: [Tarih] Amaç: [Bir cümle: bu görevin neden var olduğu] Kapsam: Ne zaman başlar: [Tetikleyici] Ne zaman biter: [Bitiş noktası veya devir] Kapsanmayan: [Diğer SOP'lerde ele alınan ilgili görevler] Roller: - [Rol]: [Bu süreçte ne yaparlar] Başlamadan önce: - Araçlar ve erişim: [Liste] - Girişler: [Dosyalar, onaylar, gerekli bilgiler] Adımlar: 1. [Fiil + eylem] ([Rol]) 2. [Fiil + eylem] ([Rol]) - Eğer [koşul] ise, o zaman [eylem]. 3. ... İstisnalar: - Eğer [sorun] varsa, [ne yapmalı] ve [rol] ile iletişime geçin. Ne zaman tamamlandı: [Biten sonuç neye benziyor] Revizyon geçmişi: - [Sürüm] | [Tarih] | [Ne değişti]</div></div>
+
+<div class="tony-button tony-button_align_center"><a data-anchor-btn="false" data-tony-cta="1" data-wf--new-button--variant="medium-blue-arrow" href="https://t.me/TonyadAi" target="_blank" class="new-button w-variant-44845bbc-35b1-9df2-676f-e8c588bf048a w-inline-block"><div class="new-button__text">Bu şablonu Ton'y ile doldurun</div><span class="new-button__arrow" aria-hidden="true"></span></a></div>
+
+
+<p class="wp-block-paragraph">Bölüm sırasını her SOP'ta aynı tutun. Okuyucular nereye bakacaklarını öğrenir ve yapay zekâ tanıdık bir yapıyı daha güvenilir bir şekilde doldurur.</p>
+
+
+
+<p class="wp-block-paragraph">Adım adım çoğu görev için işe yarar, ancak hepsi için geçerli değildir. Görevin çalışma şekliyle eşleşen formatı seçin:</p>
+
+
+
+<figure class="wp-block-table"><div class="post-table is-start is-end"><table class="has-fixed-layout"><thead><tr><th><strong>Biçimi</strong></th><th><strong>Şu durumlarda kullanın:</strong></th><th><strong>Örnek</strong></th></tr></thead><tbody><tr><td>Adım adım</td><td>Görev düz bir çizgide ilerliyor</td><td>Blog yazısı yayınlama</td></tr><tr><td>Hiyerarşik</td><td>Adımların alt adımları veya birkaç rolü var</td><td>Yeni bir yükleniciyi işe almak</td></tr><tr><td>Akış Şeması</td><td>Görev çeşitli karar noktalarında dallara ayrılır</td><td>Geri ödeme talebini işleme alma</td></tr><tr><td>Kontrol Listesi</td><td>Tamlık düzenden daha önemlidir</td><td>Bir kampanyanın lansman öncesi kontrolleri</td></tr></tbody></table></div></figure>
+
+
+
+<h2 class="wp-block-heading">SOP hazırlamak için dört ek prompt</h2>
+
+
+
+<p class="wp-block-paragraph">Bu istemler, ilk taslağı oluşturmanın ötesindeki görevleri kapsar: bir görüşmeden bir SOP çıkarmak, bunu bir kontrol listesine daraltmak, güncellemek ve farklı bir okuyucu için yeniden yazmak.</p>
+
+
+<div class="tony-prompt"><p class="tony-prompt__label">🟢 Prompt şablonu 5: Bir toplantıyı veya grup yazışmasını SOP'ye dönüştürün</p><div class="tony-prompt__text">Aşağıda [NAME] adlı kişinin, [PROCESS] sürecini nasıl ele aldığımızı açıkladığı bir görüşme bulunmaktadır. Sırayla yalnızca sürecin adımlarını çıkarın. Küçük sohbetleri ve yan konuları görmezden gelin. Bunları bu yapıyla biçimlendirin: - Başlık - Amaç - Kapsam - Roller - Araçlar - Numaralandırılmış adımlar - İstisnalar - Tamamlanma kriterleri Bahsedilen ancak açıklanmayan her şeyi [DOĞRULA] olarak işaretleyin. Konuşma: [YAPIŞTIRMA KONUSU VEYA TRANSKRİPT]</div></div>
+
+<div class="tony-prompt"><p class="tony-prompt__label">🟢 Prompt şablonu 6: Bir SOP'yi tek sayfalık bir kontrol listesine dönüştürün</p><div class="tony-prompt__text">Bu SOP'yi birinin görevi yaparken kullanabileceği tek sayfalık bir kontrol listesine dönüştürün. - Adım başına bir satır, her biri bir onay kutusuyla başlar. - Karar noktalarını "Eğer X → Y" satırları kadar kısa tutun. - Arka planı ve açıklamaları dışarıda bırakın. - 20 satırın altında tutun. SOP: [SOP YAPIŞTIR]</div></div>
+
+<div class="tony-prompt"><p class="tony-prompt__label">🟢 Prompt şablonu 7: Bir süreç değişikliğinden sonra bir SOP'yi güncelleyin</p><div class="tony-prompt__text">Mevcut SOP'yi ve süreçte nelerin değiştiğinin açıklamasını burada bulabilirsiniz. SOP'yi yeni süreçle eşleşecek şekilde güncelleyin. Değişikliğin etkilemediği adımları değiştirmeyin. Ardından bir revizyon geçmişi girişi ekleyin: sürüm numarası, tarih ve her değişikliğin tek satırlık özeti. Mevcut SOP (sürüm [X]): [YAPIŞTIR SOP] Ne değişti: [DEĞİŞİKLİĞİ AÇIKLAYIN, ör. "Faturalar Araç A'dan Araç B'ye taşındı. Finans lideri artık 1.000 doların üzerindeki her şeyi onaylıyor."]</div></div>
+
+<div class="tony-prompt"><p class="tony-prompt__label">🟢 Prompt şablonu 8: Farklı bir okuyucu için SOP'yi yeniden yazın</p><div class="tony-prompt__text">Bu SOP'yi [YENİ OKUYUCU, ör. dahili araçlarımıza erişimi olmayan bir yüklenici. - Aynı adımları aynı sırada tutun. - Ayrıntı düzeyini ayarlayın: [DAHA FAZLA DETAY EKLE / ESASLARA KESME]. - Yeni okuyucunun bilmeyebileceği dahili terimleri açıklayın. SOP: [SOP YAPIŞTIR]</div></div>
+
+
+<p class="wp-block-paragraph">Ton'y ile bu görevlerin çoğunu kopyalama ve yapıştırma işlemini atlayabilirsiniz. Konuyu iletin veya sohbette Ton'y'yı etiketleyin, ardından istemi bir sonraki mesajınız olarak gönderin.</p>
+
+
+
+<h2 class="wp-block-heading">Yapay zekâ ile SOP yazarken sık karşılaşılan hatalar</h2>
+
+
+
+<p class="wp-block-paragraph">Yapay zekâ tarafından yazılan zayıf SOP'ların çoğu aynı beş nedenden dolayı başarısız oluyor ve beşinin tümü yayınlanmadan önce düzeltilebilir.</p>
+
+
+
+<ul class="wp-block-list">
+<li><strong>Kaynak materyal yok:</strong> Tek satırlık bir bilgi istemi genel bir prosedür üretir. Gerçek bir izlenecek yol ile başlayın.</li>
+
+
+
+<li><strong>İlk taslağı yayınlıyoruz:</strong> Yapay zekâ taslakları hatalı olsalar bile iyi okunuyor. Paylaşmadan önce test edin.</li>
+
+
+
+<li><strong>Bileşik adımlar:</strong> "Gözden geçir ve uygunsa onayla" iki eylemi ve tanımlanmamış bir kuralı gizler. Bölün ve kuralı tanımlayın.</li>
+
+
+
+<li><strong>Gerçek süreç yerine ideal süreç:</strong> Ekip pratikte bir adımı atlarsa SOP bunu belirtmeli veya süreç değişmelidir.</li>
+
+
+
+<li><strong>Sahip yok:</strong> Adlandırılmış bir kişi olmadan SOP'nin bayatladığını kimse fark etmez.</li>
+</ul>
+
+
+
+<h2 class="wp-block-heading">SOP'ler nasıl güncel tutulur?</h2>
+
+
+
+<p class="wp-block-paragraph">SOP'leri iki tür tetikleyiciye göre inceleyin: takvimdeki bir tarih ve süreçteki bir değişiklik. Takvim yavaş kaymayı yakalar. Değişiklik tetikleyicisi, bekleyemeyen güncellemeleri yakalar.</p>
+
+
+
+<ul class="wp-block-list">
+<li><strong>Takvim:</strong> Yüksek kullanımlı SOP'ları üç ayda bir, geri kalanını ise yılda en az bir kez kontrol edin. Düzenlemeye tabi endüstriler genellikle her bir ila iki yılda bir olmak üzere kendi döngülerini belirler.</li>
+
+
+
+<li><strong>Değişiklik:</strong> Bir araç değiştiğinde, bir rol değiştiğinde, bir hata tekrarlandığında veya birisi SOP'nin yanıtlamadığı bir soruyu sorduğunda hemen güncelleyin.</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">Güncellemenin kendisi için Prompt şablonu 7'yi kullanın. Değişmeyen adımları tutar ve sizin için revizyon geçmişini yazar.</p>
+
+
+
+<p class="wp-block-paragraph">Ton'y takvim kısmını halledebilir. "Her çeyreğin ilk Pazartesi günü, kampanya reklam varlıkları SOP'sini incelememi bana hatırlat" gibi planlanmış bir görev ayarlamasını isteyin ve hatırlatıcı sohbetinize gelsin.</p>
+
+
+
+<h2 class="wp-block-heading">Anlattığınız iş sürecini bir SOP’ye dönüştürün</h2>
+
+
+
+<p class="wp-block-paragraph">Bir SOP'nin nasıl yazılacağını bilmek tek bir alışkanlığa dayanır: önce gerçek süreci yakalayın, ardından yapay zekânın yapıyı yönetmesine izin verin. Uzman süreci bir kez açıklar, yeni bir okuyucu SOP'yi test eder ve sahibi SOP'yi güncel tutar.</p>
+
+
+
+<p class="wp-block-paragraph">Ton'y ilk adımı kolaylaştırıyor. Sürecin açıklandığı sohbette bir sesli mesaj gönderin, konuyu iletin veya Ton'y'yı etiketleyin ve aynı görüşmede bir SOP taslağı alın.</p>
+
+
+<div class="tony-button tony-button_align_center"><a data-anchor-btn="false" data-tony-cta="1" data-wf--new-button--variant="medium-blue-arrow" href="https://t.me/TonyadAi" target="_blank" class="new-button w-variant-44845bbc-35b1-9df2-676f-e8c588bf048a w-inline-block"><div class="new-button__text">Ton'y ile bir SOP oluşturun</div><span class="new-button__arrow" aria-hidden="true"></span></a></div></div>
+                                                    	<aside class="post-aside">
+		<img src="/wp-content/themes/tony/assets/img/blog/aside-picture.avif" class="post-aside__picture" alt="" loading="lazy" width="244" height="140">		<div class="post-aside__body">
+			<div>
+				<p class="post-aside__title">Sıradan işleri devredin. Önemli olanı sakla.</p>
+									<p class="post-aside__text">Ton'y araçlarınıza bağlanır, çalışmalarınızı hatırlar, doğru yolda kalmanızı sağlar ve işlerin yapılmasını sağlar.</p>
+													<ul class="post-aside__list">
+													<li>1000&#039;den fazla uygulamaya bağlanır</li>
+													<li>İşler kaymadan önce size hatırlatır</li>
+													<li>Görevleri sizin için halleder</li>
+													<li>Görüntüler ve videolar oluşturur</li>
+											</ul>
+							</div>
+			<a data-anchor-btn="false" data-tony-cta="1" data-wf--new-button--variant="small-blue-arrow" href="https://t.me/TonyadAi" target="_blank" class="new-button w-variant-44845bbc-35b1-9df2-676f-e8c588bf048a new-button_small w-inline-block"><div class="new-button__text">Ücretsiz deneyin</div><span class="new-button__arrow" aria-hidden="true"></span></a>		</div>
+	</aside>
+	                                            </div>
+                </div>
+            </div>
+                            <div class="post-float"><a data-anchor-btn="false" data-tony-cta="1" data-wf--new-button--variant="small-blue-arrow" href="https://t.me/TonyadAi" target="_blank" class="new-button w-variant-44845bbc-35b1-9df2-676f-e8c588bf048a new-button_small w-inline-block"><div class="new-button__text">Ücretsiz deneyin</div><span class="new-button__arrow" aria-hidden="true"></span></a></div>
+                    </article><div class="article-alse"><section data-wf--faq--variant="product" class="faq w-variant-345376ac-a066-75e9-2130-da6eaf947c9b faq_product">
+    <div class="w-layout-blockcontainer container w-variant-345376ac-a066-75e9-2130-da6eaf947c9b fade-in-on-scroll w-container"><h2 class="section-title w-variant-345376ac-a066-75e9-2130-da6eaf947c9b">Sık sorulan sorular</h2>
+        <div class="faq__content"><div class="w-dyn-list"><div class="faq__list_empty-state w-dyn-empty"><ul role="list" class="faq__list w-variant-345376ac-a066-75e9-2130-da6eaf947c9b"><li class="faq__list-item w-variant-345376ac-a066-75e9-2130-da6eaf947c9b faq__list-item_first"><div class="faq__list-trigger w-variant-345376ac-a066-75e9-2130-da6eaf947c9b"><h3 class="faq__list-item-title w-variant-345376ac-a066-75e9-2130-da6eaf947c9b">İş için ilk SOP&#039;mi nasıl yazarım?</h3><img width="24" height="24" src="/wp-content/themes/tony/assets/img/faq/plus-blue.svg" alt="" class="faq__list-trigger-icon_open w-variant-345376ac-a066-75e9-2130-da6eaf947c9b"><img width="24" height="24" src="/wp-content/themes/tony/assets/img/faq/minus-blue.svg" alt="" class="faq__list-trigger-icon_close w-variant-345376ac-a066-75e9-2130-da6eaf947c9b"><div class="faq__list-trigger-line w-variant-345376ac-a066-75e9-2130-da6eaf947c9b"></div></div><div class="faq__list-item-content w-variant-345376ac-a066-75e9-2130-da6eaf947c9b"><div class="faq__list-item-description-space"></div><div class="faq__list-item-description w-variant-345376ac-a066-75e9-2130-da6eaf947c9b w-richtext"><p>İş için SOP yazmayı öğrenmenin en basit yolu, her hafta tekrarladığınız bir görevle başlamaktır. Bunu yaparken kendinizi kaydedin, izlenecek yolu Prompt şablonu 1'e yapıştırın ve taslağı bir iş arkadaşınız üzerinde test edin. Küçük bir şey seçin çünkü ilki her zaman daha uzun sürer.</p>
+</div><div class="faq__list-item-description-space"></div></div></li><li class="faq__list-item w-variant-345376ac-a066-75e9-2130-da6eaf947c9b"><div class="faq__list-trigger w-variant-345376ac-a066-75e9-2130-da6eaf947c9b"><h3 class="faq__list-item-title w-variant-345376ac-a066-75e9-2130-da6eaf947c9b">Bir SOP yazmak ne kadar sürer?</h3><img width="24" height="24" src="/wp-content/themes/tony/assets/img/faq/plus-blue.svg" alt="" class="faq__list-trigger-icon_open w-variant-345376ac-a066-75e9-2130-da6eaf947c9b"><img width="24" height="24" src="/wp-content/themes/tony/assets/img/faq/minus-blue.svg" alt="" class="faq__list-trigger-icon_close w-variant-345376ac-a066-75e9-2130-da6eaf947c9b"><div class="faq__list-trigger-line w-variant-345376ac-a066-75e9-2130-da6eaf947c9b"></div></div><div class="faq__list-item-content w-variant-345376ac-a066-75e9-2130-da6eaf947c9b"><div class="faq__list-item-description-space"></div><div class="faq__list-item-description w-variant-345376ac-a066-75e9-2130-da6eaf947c9b w-richtext"><p>Basit bir SOP genellikle elle birkaç saat sürer; bu sürenin büyük bir kısmı yazmak, biçimlendirmek ve ayrıntıları takip etmekle harcanır. Kaydedilmiş bir izlenecek yol ve bir yapay zekâ taslağından başlayarak, yazma kısmı genellikle bir saatin altına düşer. Test ve onay, kaç kişinin imzaladığına bağlı olarak her iki durumda da süreyi artırır.</p>
+</div><div class="faq__list-item-description-space"></div></div></li><li class="faq__list-item w-variant-345376ac-a066-75e9-2130-da6eaf947c9b"><div class="faq__list-trigger w-variant-345376ac-a066-75e9-2130-da6eaf947c9b"><h3 class="faq__list-item-title w-variant-345376ac-a066-75e9-2130-da6eaf947c9b">SOP&#039;lar ne sıklıkla güncellenmelidir?</h3><img width="24" height="24" src="/wp-content/themes/tony/assets/img/faq/plus-blue.svg" alt="" class="faq__list-trigger-icon_open w-variant-345376ac-a066-75e9-2130-da6eaf947c9b"><img width="24" height="24" src="/wp-content/themes/tony/assets/img/faq/minus-blue.svg" alt="" class="faq__list-trigger-icon_close w-variant-345376ac-a066-75e9-2130-da6eaf947c9b"><div class="faq__list-trigger-line w-variant-345376ac-a066-75e9-2130-da6eaf947c9b"></div></div><div class="faq__list-item-content w-variant-345376ac-a066-75e9-2130-da6eaf947c9b"><div class="faq__list-item-description-space"></div><div class="faq__list-item-description w-variant-345376ac-a066-75e9-2130-da6eaf947c9b w-richtext"><p>Yüksek kullanımlı SOP'ları üç ayda bir, geri kalanını ise yılda en az bir kez gözden geçirin. Bir süreç, araç veya rol değişikliğinden hemen sonra herhangi bir SOP'yi güncelleyin. Değiştirilecek hiçbir şey bulamayan bir inceleme yine de sayılır, bu nedenle tarihi düzeltme geçmişine kaydedin.</p>
+</div><div class="faq__list-item-description-space"></div></div></li><li class="faq__list-item w-variant-345376ac-a066-75e9-2130-da6eaf947c9b"><div class="faq__list-trigger w-variant-345376ac-a066-75e9-2130-da6eaf947c9b"><h3 class="faq__list-item-title w-variant-345376ac-a066-75e9-2130-da6eaf947c9b">Yeniden kullanılabilir bir SOP şablonu oluşturmanın en iyi yolu nedir?</h3><img width="24" height="24" src="/wp-content/themes/tony/assets/img/faq/plus-blue.svg" alt="" class="faq__list-trigger-icon_open w-variant-345376ac-a066-75e9-2130-da6eaf947c9b"><img width="24" height="24" src="/wp-content/themes/tony/assets/img/faq/minus-blue.svg" alt="" class="faq__list-trigger-icon_close w-variant-345376ac-a066-75e9-2130-da6eaf947c9b"><div class="faq__list-trigger-line w-variant-345376ac-a066-75e9-2130-da6eaf947c9b"></div></div><div class="faq__list-item-content w-variant-345376ac-a066-75e9-2130-da6eaf947c9b"><div class="faq__list-item-description-space"></div><div class="faq__list-item-description w-variant-345376ac-a066-75e9-2130-da6eaf947c9b w-richtext"><p>Ekibiniz için bir SOP şablonunu nasıl yazacağınız üzerinde çalışıyorsanız, her SOP'nin ihtiyaç duyduğu bölümleri listeleyin, bunları sabit bir sırada tutun ve her birinin altına bir yer tutucu artı bir örnek satır ekleyin. Yukarıdaki şablon kullanıma hazır bir başlangıç ​​noktasıdır.</p>
+</div><div class="faq__list-item-description-space"></div></div></li><li class="faq__list-item w-variant-345376ac-a066-75e9-2130-da6eaf947c9b"><div class="faq__list-trigger w-variant-345376ac-a066-75e9-2130-da6eaf947c9b"><h3 class="faq__list-item-title w-variant-345376ac-a066-75e9-2130-da6eaf947c9b">Yapay zekâ SOP&#039;nin tamamını benim için yazabilir mi?</h3><img width="24" height="24" src="/wp-content/themes/tony/assets/img/faq/plus-blue.svg" alt="" class="faq__list-trigger-icon_open w-variant-345376ac-a066-75e9-2130-da6eaf947c9b"><img width="24" height="24" src="/wp-content/themes/tony/assets/img/faq/minus-blue.svg" alt="" class="faq__list-trigger-icon_close w-variant-345376ac-a066-75e9-2130-da6eaf947c9b"><div class="faq__list-trigger-line w-variant-345376ac-a066-75e9-2130-da6eaf947c9b"></div></div><div class="faq__list-item-content w-variant-345376ac-a066-75e9-2130-da6eaf947c9b"><div class="faq__list-item-description-space"></div><div class="faq__list-item-description w-variant-345376ac-a066-75e9-2130-da6eaf947c9b w-richtext"><p>Yapay zekâ taslağı yazabilir. Birisi söylemediği sürece eşiklerinizi, kısayollarınızı veya istisnalarınızı bilemez. Çıktıyı yapılandırılmış bir ilk taslak olarak ele alın ve görevi yapan kişinin onu incelemesini sağlayın.</p>
+</div><div class="faq__list-item-description-space"></div></div></li><li class="faq__list-item w-variant-345376ac-a066-75e9-2130-da6eaf947c9b"><div class="faq__list-trigger w-variant-345376ac-a066-75e9-2130-da6eaf947c9b"><h3 class="faq__list-item-title w-variant-345376ac-a066-75e9-2130-da6eaf947c9b">Bir SOP ne kadar uzun olmalıdır?</h3><img width="24" height="24" src="/wp-content/themes/tony/assets/img/faq/plus-blue.svg" alt="" class="faq__list-trigger-icon_open w-variant-345376ac-a066-75e9-2130-da6eaf947c9b"><img width="24" height="24" src="/wp-content/themes/tony/assets/img/faq/minus-blue.svg" alt="" class="faq__list-trigger-icon_close w-variant-345376ac-a066-75e9-2130-da6eaf947c9b"><div class="faq__list-trigger-line w-variant-345376ac-a066-75e9-2130-da6eaf947c9b"></div></div><div class="faq__list-item-content w-variant-345376ac-a066-75e9-2130-da6eaf947c9b"><div class="faq__list-item-description-space"></div><div class="faq__list-item-description w-variant-345376ac-a066-75e9-2130-da6eaf947c9b w-richtext"><p>Görevin izin verdiği ölçüde kısa. Tek görevli SOP'ların çoğu bir veya iki sayfaya sığar. Sizinki daha uzun sürüyorsa, muhtemelen birden fazla SOP bir aradadır, o yüzden bölün.</p>
+</div><div class="faq__list-item-description-space"></div></div></li></ul></div></div></div></div>
+</section>
+
+
+<section class="blog-listing-content">
+    <div class="w-layout-blockcontainer container w-container"><h2 class="article-hero-title">Yeni Makaleler</h2>        <div class="w-dyn-list" data-blog-slider>
+            <div role="list" class="blog-listing-cards w-dyn-items"><div role="listitem" class="blog-listing-item w-dyn-item"><a href="/tr/blog/ai-language-tutor" class="blog-listing-card w-inline-block"><img src="/wp-content/uploads/2026/12/ai-language-tutor.webp" loading="eager" fetchpriority="high" alt="" class="blog-listing-card__image"><div class="blog-listing-card__content"><div class="blog-listing-card__title">Yapay zekâ ile dil öğrenme: Günlük pratik, düzeltmeler ve açıklamalar</div><div class="blog-listing-card__description">Yapay zekâyla günde 15 dakika dil pratiği yapın. Hatalarınızı düzeltin, dil bilgisi kurallarını öğrenin ve hazır promptlarla hata günlüğü tutun.</div><time datetime="2026-12-02" class="blog-listing-card__date">2 Aralık 2026</time></div></a></div><div role="listitem" class="blog-listing-item w-dyn-item"><a href="/tr/blog/ai-meal-planner" class="blog-listing-card w-inline-block"><img src="/wp-content/uploads/2026/12/ai-meal-planner.webp" loading="eager" alt="" class="blog-listing-card__image"><div class="blog-listing-card__content"><div class="blog-listing-card__title">Yapay zekâ ile evdeki malzemelerden haftalık yemek planı hazırlama</div><div class="blog-listing-card__description">Evdeki malzemelerle haftalık yemek listesi hazırlayın. Bütçenize ve sürenize uygun menü oluşturun, alışveriş listesini çıkarın ve besin değerlerini kontrol edin.</div><time datetime="2026-12-02" class="blog-listing-card__date">2 Aralık 2026</time></div></a></div><div role="listitem" class="blog-listing-item w-dyn-item"><a href="/tr/blog/ai-fact-checker" class="blog-listing-card w-inline-block"><img src="/wp-content/uploads/2026/11/ai-fact-checker.webp" loading="lazy" alt="" class="blog-listing-card__image"><div class="blog-listing-card__content"><div class="blog-listing-card__title">Yapay zekânın ürettiği iddiaları birincil kaynaklardan nasıl doğrularsınız?</div><div class="blog-listing-card__description">Yapay zekânın ürettiği iddiaları, sayıları ve alıntıları 6 adımda birincil kaynaklardan doğrulayın. Hazır promptları ve kontrol listesini kullanın.</div><time datetime="2026-11-26" class="blog-listing-card__date">26 Kasım 2026</time></div></a></div></div>
+        </div>
+    </div>
+</section>
+
+
+<section class="cta cta_compact cta_product">
+    <div class="w-layout-blockcontainer container fade-in-on-scroll w-container">
+        <div class="flex-conteiner-h">
+            <div data-poster-url="/wp-content/uploads/2026/09/cta-video_poster.0000000.jpg" data-video-urls="/wp-content/uploads/2026/09/cta-video_mp4.mp4,/wp-content/uploads/2026/09/cta-video_webm.webm" data-autoplay="true" data-loop="true" data-wf-ignore="true" class="cta__video-icon w-background-video w-background-video-atom">
+                <video id="cta-video-1" autoplay="" loop="" style="background-image:url(&quot;/wp-content/uploads/2026/09/cta-video_poster.0000000.jpg&quot;)" muted="" playsinline="" data-wf-ignore="true" data-object-fit="cover"><source src="/wp-content/uploads/2026/09/cta-video_mp4.mp4" data-wf-ignore="true"/><source src="/wp-content/uploads/2026/09/cta-video_webm.webm" data-wf-ignore="true"/></video>
+            </div>
+            <h2 class="section-title main-cta-section-title">Telegram'daki kişisel yapay zekâ asistanınız. Ton'y'yı bugün etkinleştirin.</h2><div class="main-cta-button-wrapper"><a data-anchor-btn="false" data-tony-cta="1" data-wf--new-button--variant="medium-blue" href="https://t.me/TonyadAi?start=blog" target="_blank" class="new-button w-variant-44845bbc-35b1-9df2-676f-e8c588bf048a w-inline-block"><div class="new-button__icon-wrapper"><div class="new-button__icon w-variant-44845bbc-35b1-9df2-676f-e8c588bf048a"></div></div><div class="new-button__text">Uygulamayı açın</div><div class="new-button__icon-wrapper"></div></a></div></div>
+    </div><img loading="lazy" src="/wp-content/uploads/2026/09/bg-star-blue.png" alt="" class="bg-animate cta__bg-img"></section>
+
+</div></main><footer class="site-footer">
+    <div class="container site-footer__inner">
+        <div class="site-footer__main">
+            <div class="site-footer__brand">
+                <div class="site-footer__logos">
+                    <a href="/tr" class="site-footer__logo" aria-label="Ton'y"><img src="/wp-content/uploads/tony/brand/logo-dark.png" alt="Ton'y" style="height:38px;width:auto;display:block"></a>
+                                            <a href="https://top.co/" target="_blank" class="site-footer__made" aria-label="TOP ile geliştirildi"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="177" height="32" viewBox="0 0 177 32" fill="none"><g transform="translate(-100 0)"><path d="M104.656 5.76428C107.343 3.05943 113.146 4.40573 118.324 8.67834C116.422 8.67889 114.533 8.73347 112.657 8.83947C111.372 8.9121 110.615 10.289 111.241 11.4137C112.985 14.5459 114.884 17.5765 116.928 20.4938C117.624 21.4871 119.083 21.487 119.779 20.4938C121.121 18.5793 122.398 16.6147 123.611 14.6061C126.53 19.1705 127.19 23.8061 124.884 26.1285C121.858 29.1746 114.878 27.085 109.292 21.4615C103.706 15.838 101.631 8.81038 104.656 5.76428ZM118.353 8.67834C120.265 8.67834 122.164 8.73292 124.05 8.83947C125.335 8.91209 126.092 10.2891 125.467 11.4137C124.867 12.4904 124.247 13.5539 123.611 14.6061C122.702 13.1838 121.575 11.7673 120.248 10.4313C119.622 9.80129 118.977 9.21736 118.324 8.67834C118.334 8.67834 118.344 8.67834 118.353 8.67834Z" fill="currentColor"/><path d="M136.491 22.9042V11.4227H131.754V8.85337H144.119V11.4227H139.402V22.9042H136.491Z" fill="currentColor"/><path d="M152.175 23.125C151.132 23.125 150.161 22.9444 149.265 22.5831C148.368 22.2084 147.579 21.6932 146.896 21.0375C146.227 20.3684 145.699 19.5989 145.31 18.7291C144.936 17.8459 144.748 16.8958 144.748 15.8788C144.748 14.8618 144.936 13.9184 145.31 13.0486C145.699 12.1654 146.227 11.3959 146.896 10.7402C147.579 10.0711 148.368 9.55591 149.265 9.1946C150.161 8.81991 151.132 8.63257 152.175 8.63257C153.219 8.63257 154.189 8.81991 155.086 9.1946C155.996 9.55591 156.785 10.0711 157.454 10.7402C158.137 11.3959 158.665 12.1654 159.04 13.0486C159.415 13.9184 159.602 14.8618 159.602 15.8788C159.602 16.8958 159.415 17.8459 159.04 18.7291C158.665 19.5989 158.137 20.3684 157.454 21.0375C156.785 21.6932 155.996 22.2084 155.086 22.5831C154.189 22.9444 153.219 23.125 152.175 23.125ZM152.175 20.4554C152.818 20.4554 153.406 20.3416 153.942 20.1141C154.477 19.8733 154.945 19.5521 155.347 19.1506C155.748 18.7358 156.063 18.2474 156.29 17.6853C156.518 17.1233 156.631 16.5211 156.631 15.8788C156.631 15.2231 156.518 14.6209 156.29 14.0723C156.063 13.5102 155.748 13.0285 155.347 12.627C154.945 12.2122 154.477 11.891 153.942 11.6635C153.406 11.4227 152.818 11.3022 152.175 11.3022C151.546 11.3022 150.964 11.4227 150.429 11.6635C149.894 11.891 149.425 12.2122 149.024 12.627C148.622 13.0285 148.308 13.5102 148.08 14.0723C147.853 14.6209 147.739 15.2164 147.739 15.8587C147.739 16.5144 147.853 17.1233 148.08 17.6853C148.308 18.2474 148.622 18.7358 149.024 19.1506C149.425 19.5521 149.894 19.8733 150.429 20.1141C150.964 20.3416 151.546 20.4554 152.175 20.4554Z" fill="currentColor"/><path d="M162.02 22.9042V8.85337H169.066C169.989 8.85337 170.799 9.04071 171.495 9.4154C172.204 9.79009 172.759 10.312 173.161 10.9811C173.562 11.6368 173.763 12.3995 173.763 13.2694C173.763 14.099 173.562 14.8417 173.161 15.4974C172.759 16.1531 172.204 16.6683 171.495 17.043C170.786 17.4177 169.976 17.605 169.066 17.605H164.931V22.9042H162.02ZM164.931 15.1963H168.745C169.374 15.1963 169.876 15.0224 170.25 14.6744C170.638 14.3265 170.832 13.8648 170.832 13.2894C170.832 12.7006 170.638 12.2323 170.25 11.8843C169.876 11.5364 169.374 11.3624 168.745 11.3624H164.931V15.1963Z" fill="currentColor"/></g><text x="83" y="21" fill="currentColor" font-family="Arial, sans-serif" font-size="13.5" font-weight="700">ile geliştirildi</text></svg></a>
+                                    </div>
+                <div class="site-footer__social">
+                                            <a href="https://t.me/TonyadAi" target="_blank" class="site-button site-button_icon" aria-label="X"><svg class="site-button__icon" aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M17.2151 3.86487H19.9752L13.9452 10.7568L21.0391 20.1352H15.4846L11.1342 14.4473L6.15629 20.1352H3.39451L9.84424 12.7635L3.03906 3.86487H8.73452L12.6669 9.06387L17.2151 3.86487ZM16.2464 18.4831H17.7758L7.90348 5.43016H6.26226L16.2464 18.4831Z" fill="currentColor"/></svg></a>
+                                                                <a href="https://t.me/TonyadAi?media_en" class="site-button site-footer__telegram"><svg class="site-button__icon" aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3.58136 11.7708C8.64423 9.56548 12.0194 8.11147 13.707 7.40901C18.5312 5.40313 19.5323 5.05475 20.1862 5.04308C20.33 5.04064 20.6501 5.07618 20.8591 5.24522C21.0327 5.38766 21.0816 5.5803 21.106 5.71542C21.1277 5.85054 21.1576 6.15849 21.1332 6.39888C20.8727 9.14466 19.7413 15.8078 19.1661 18.8832C18.9246 20.1846 18.4443 20.6208 17.9804 20.6634C16.9711 20.7562 16.2059 19.9971 15.2291 19.357C13.7016 18.355 12.8388 17.7315 11.3547 16.7539C9.63996 15.6241 10.7523 15.0031 11.7291 13.9883C11.9841 13.7227 16.4284 9.68134 16.5125 9.31478C16.5233 9.26893 16.5342 9.098 16.4311 9.00792C16.3307 8.91757 16.1814 8.9485 16.0729 8.97292C15.9182 9.00765 13.4791 10.6215 8.74721 13.8141C8.05534 14.29 7.4286 14.522 6.86425 14.5098C6.24564 14.4965 5.0519 14.1592 4.16468 13.8711C3.07939 13.5176 2.21383 13.3306 2.2898 12.7302C2.32779 12.4176 2.75926 12.0977 3.58136 11.7708Z" fill="currentColor"/></svg>Telegram kanalı</a>
+                                    </div>
+            </div>
+            <nav class="site-footer__nav" aria-label="Alt bilgi"><div class="site-footer__column"><div class="site-footer__cell"><div class="site-footer__group"><div class="site-footer__title">Ürün</div><ul class="site-footer__links" id="site-footer-links-8250"><li><a href="/tr/products/team-agent" class="site-footer__link">Team Agent</a></li></ul></div></div><div class="site-footer__cell"><div class="site-footer__group"><div class="site-footer__title">Karşılaştır</div><ul class="site-footer__links" id="site-footer-links-8266"><li><a href="/tr/compare/tony-vs-chatgpt" class="site-footer__link">Ton'y ve ChatGPT</a></li><li><a href="/tr/compare/tony-vs-claude" class="site-footer__link">Ton'y ve Claude</a></li><li><a href="/tr/compare/tony-vs-gemini" class="site-footer__link">Ton'y ve Gemini</a></li><li><a href="/tr/compare/tony-vs-grok" class="site-footer__link">Ton'y ve Grok</a></li><li><a href="/tr/compare/tony-vs-microsoft-copilot" class="site-footer__link">Ton'y ve Copilot</a></li><li hidden><a href="/tr/compare/tony-vs-perplexity" class="site-footer__link">Ton'y ve Perplexity</a></li><li hidden><a href="/tr/compare/tony-vs-deepseek" class="site-footer__link">Ton'y ve DeepSeek</a></li><li hidden><a href="/tr/compare/tony-vs-jasper" class="site-footer__link">Ton'y ve Jasper</a></li><li hidden><a href="/tr/compare/tony-vs-viktor" class="site-footer__link">Ton'y ve Viktor</a></li><li hidden><a href="/tr/compare/tony-vs-lindy" class="site-footer__link">Ton'y ve Lindy</a></li><li hidden><a href="/tr/compare/tony-vs-folk" class="site-footer__link">Ton'y ve Folk</a></li><li hidden><a href="/tr/compare/tony-vs-zapier" class="site-footer__link">Ton'y ve Zapier</a></li><li hidden><a href="/tr/compare/tony-vs-poke" class="site-footer__link">Ton'y ve Poke</a></li><li hidden><a href="/tr/compare/tony-vs-higgsfield" class="site-footer__link">Ton'y ve Higgsfield</a></li><li hidden><a href="/tr/compare/tony-vs-openclaw" class="site-footer__link">Ton'y ve OpenClaw</a></li></ul><button type="button" class="more-link" aria-expanded="false" aria-controls="site-footer-links-8266" data-footer-expand>Daha fazlasını göster<span class="more-link__arrow" aria-hidden="true">↓</span></button></div></div></div><div class="site-footer__column site-footer__column_tall"><div class="site-footer__cell"><div class="site-footer__group"><div class="site-footer__title">Çözümler</div><ul class="site-footer__links" id="site-footer-links-8252"><li><a href="/tr/solutions/ai-for-marketers" class="site-footer__link">Pazarlama uzmanları için yapay zekâ</a></li><li><a href="/tr/solutions/ai-for-founders-ceo" class="site-footer__link">Kurucular ve CEO&#039;lar için yapay zekâ</a></li><li><a href="/tr/solutions/ai-for-developers" class="site-footer__link">Yazılımcılar için yapay zekâ</a></li><li><a href="/tr/solutions/ai-for-creators" class="site-footer__link">İçerik üreticileri</a></li><li><a href="/tr/solutions/ai-for-hr" class="site-footer__link">İnsan kaynakları ve işe alım</a></li></ul><a href="/tr/solutions" class="more-link">Daha fazlasını göster<span class="more-link__arrow" aria-hidden="true">→</span></a></div></div><div class="site-footer__cell"><div class="site-footer__group"><div class="site-footer__title">Kaynaklar</div><ul class="site-footer__links" id="site-footer-links-8282"><li><a href="/tr/blog" class="site-footer__link">Blog</a></li></ul></div></div></div><div class="site-footer__column"><div class="site-footer__cell"><div class="site-footer__group"><div class="site-footer__title">Entegrasyonlar</div><ul class="site-footer__links" id="site-footer-links-8259"><li><a href="/tr/integrations/gmail" class="site-footer__link">Gmail</a></li><li><a href="/tr/integrations/google-calendar" class="site-footer__link">Google Calendar</a></li><li><a href="/tr/integrations/google-sheets" class="site-footer__link">Google Sheets</a></li><li><a href="/tr/integrations/notion" class="site-footer__link">Notion</a></li><li><a href="/tr/integrations/slack" class="site-footer__link">Slack</a></li><li><a href="/tr/integrations/github" class="site-footer__link">GitHub</a></li></ul><a href="/tr/integrations" class="more-link">Daha fazlasını göster<span class="more-link__arrow" aria-hidden="true">→</span></a></div></div></div></nav>
+        </div>
+        <div class="site-footer__bottom">
+            <div class="site-footer__docs"><span class="site-footer__doc">Gizlilik</span><span class="site-footer__doc">Kullanım koşulları</span><span class="site-footer__doc">Çerezler</span></div>                            <div class="site-footer__copyright">© 2026 Tüm hakları saklıdır</div>
+                    </div>
+    </div>
+</footer>
+</div><!-- /.page-wrapper --><script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/tony/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+<script id="pll_cookie_script-js-after">
+(function() {
+				var expirationDate = new Date();
+				expirationDate.setTime( expirationDate.getTime() + 31536000 * 1000 );
+				document.cookie = "pll_language=tr; expires=" + expirationDate.toUTCString() + "; path=/; secure; SameSite=Lax";
+			}());
+
+//# sourceURL=pll_cookie_script-js-after
+</script>
+<script data-wp-strategy="defer" defer id="tony-header-js" src="/wp-content/themes/tony/assets/js/header.js?ver=1796896793"></script>
+<script data-wp-strategy="defer" defer id="tony-site-js" src="/wp-content/themes/tony/assets/js/site.js?ver=1796896793"></script>
+<script data-wp-strategy="defer" defer id="tony-article-toc-js" src="/wp-content/themes/tony/assets/js/components/article-toc.js?ver=1796896793"></script>
+<script data-wp-strategy="defer" defer id="tony-post-tables-js" src="/wp-content/themes/tony/assets/js/post-tables.js?ver=1796896793"></script>
+<script async data-wp-strategy="async" fetchpriority="low" id="comment-reply-js" src="/wp-includes/js/comment-reply.min.js"></script>
+<script data-wp-strategy="defer" defer id="tony-swiper-js" src="/wp-content/themes/tony/assets/vendor/swiper/swiper-bundle.min.js?ver=11.2.10"></script>
+<script data-wp-strategy="defer" defer id="acf-tony-blog-latest-script-js" src="/wp-content/themes/tony/template-parts/blocks/blog/latest/script.js?ver=1796896793"></script>
+<script data-wp-strategy="defer" defer id="acf-tony-faq-script-js" src="/wp-content/themes/tony/template-parts/blocks/common/faq/script.js?ver=1796896793"></script>
+    <script>
+        ( function () {
+            var events = [ 'scroll', 'touchstart', 'mousemove', 'keydown', 'pointerdown', 'wheel', 'touchmove', 'click' ];
+            var timer  = setTimeout( load, 10000 );
+
+            function load() {
+                clearTimeout( timer );
+                events.forEach( function ( e ) {
+                    window.removeEventListener( e, load, { passive: true } );
+                } );
+
+                ( function ( w, d, s, l, i ) {
+                    w[ l ] = w[ l ] || [];
+                    w[ l ].push( { 'gtm.start': new Date().getTime(), event: 'gtm.js' } );
+                    var f = d.getElementsByTagName( s )[ 0 ], j = d.createElement( s ), dl = l != 'dataLayer' ? '&l=' + l : '';
+                    j.async = true;
+                    j.src = 'https://www.googletagmanager.com/gtm.js?id=' + i + dl;
+                    f.parentNode.insertBefore( j, f );
+                } )( window, document, 'script', 'dataLayer', 'GTM-K5L6QT8L' );
+            }
+
+            events.forEach( function ( e ) {
+                window.addEventListener( e, load, { once: true, passive: true } );
+            } );
+        } )();
+    </script>
+    </body>
+</html>
+<!-- Dynamic page generated in 0.524 seconds. -->
+<!-- Cached page generated by WP-Super-Cache on 2026-12-11 07:35:12 -->
+
+<!-- super cache -->

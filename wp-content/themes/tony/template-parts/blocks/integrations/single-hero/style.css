@@ -1,0 +1,215 @@
+.integration-hero {
+    position: relative;
+    overflow-x: clip;
+    min-height: 50.625rem;
+    padding: 8.25rem 0 8rem;
+    color: #000;
+}
+
+/* The star glow spills under the next section as in Figma, so the backdrop sits below the page content. */
+.integration-hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: var(--color-bg-blue-fade);
+}
+
+.integration-hero__background {
+    position: absolute;
+    z-index: -1;
+    top: -35.4375rem;
+    left: calc(50% - 62.5rem);
+    width: 125rem;
+    max-width: none;
+    height: auto;
+    pointer-events: none;
+}
+
+.integration-hero .g-container {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.integration-hero__breadcrumbs {
+    align-self: stretch;
+}
+
+.integration-hero__breadcrumbs .breadcrumbs__link,
+.integration-hero__breadcrumbs .breadcrumbs__separator {
+    font-size: 0.9375rem;
+    font-weight: 600;
+    line-height: 1.25rem;
+    letter-spacing: 0;
+    color: #fff;
+}
+
+.integration-hero__breadcrumbs .breadcrumbs__separator {
+    opacity: 0.2;
+}
+
+.integration-hero__breadcrumbs .breadcrumbs__link_current {
+    opacity: 0.3;
+}
+
+.integration-hero__connection {
+    display: flex;
+    align-items: center;
+    gap: 2.1875rem;
+    margin-top: 2.875rem;
+    padding: 1rem;
+    border-radius: 5.5rem;
+    background: linear-gradient(#8dc4ff1a, #8dc4ff99);
+    box-shadow: inset 0 0 0 1px #ffffffb3;
+}
+
+.integration-hero__tony,
+.integration-hero__service {
+    display: grid;
+    place-items: center;
+    width: 6.5625rem;
+    height: 6.5625rem;
+    border-radius: 50%;
+}
+
+.integration-hero__tony {
+    background: radial-gradient(ellipse at bottom, #73d7ff, #3d51ff);
+}
+
+/* The star's rays meet at 43.26 of its 76.29 box, so the box centre is not the star centre. */
+.integration-hero__tony img {
+    translate: -6.7% -6.7%;
+}
+
+.integration-hero__service {
+    background: linear-gradient(135deg, #fff, #ffffff66);
+}
+
+.integration-hero__service img {
+    display: block;
+    width: 66%;
+    height: 66%;
+    object-fit: contain;
+}
+
+.integration-hero__plus {
+    display: grid;
+    place-items: center;
+    width: 3.625rem;
+    height: 3.625rem;
+}
+
+.integration-hero__plus img {
+    grid-area: 1 / 1;
+}
+
+.integration-hero__title {
+    position: relative;
+    z-index: 1;
+    margin: 3rem 0 0;
+    font-family: var(--font-heading);
+    font-size: 3.25rem;
+    font-weight: 600;
+    line-height: 1.1;
+    letter-spacing: -0.01em;
+    text-align: center;
+}
+
+.integration-hero__description {
+    max-width: 31.625rem;
+    margin: 1.25rem 0 0;
+    font-size: 1.25rem;
+    font-weight: 500;
+    line-height: 1.4;
+    text-align: center;
+}
+
+.integration-hero__buttons {
+    flex-direction: column;
+    gap: 1.25rem;
+    margin-top: 2.5rem;
+}
+
+.integration-hero .integration-hero__buttons .new-button {
+    min-height: 3.625rem;
+    padding: 0.9375rem 1.75rem;
+    font-size: 1.25rem;
+}
+
+@media (max-width: 767px) {
+    .integration-hero {
+        overflow: hidden;
+        min-height: 42.6875rem;
+        padding: 11.375rem 0 7.5rem;
+    }
+
+    .integration-hero__background {
+        top: -17.5rem;
+        left: calc(50% - 37.5rem);
+        width: 75rem;
+    }
+
+    .integration-hero__breadcrumbs {
+        display: none;
+    }
+
+    .integration-hero__connection {
+        gap: 1.25rem;
+        height: 5.625rem;
+        margin-top: 0;
+        padding: 0.625rem;
+    }
+
+    .integration-hero__tony,
+    .integration-hero__service {
+        width: 4.25rem;
+        height: 4.25rem;
+    }
+
+    .integration-hero__tony img {
+        width: 3.5rem;
+        height: auto;
+    }
+
+    .integration-hero__plus {
+        width: 2.375rem;
+        height: 2.375rem;
+    }
+
+    .integration-hero__plus img:first-child {
+        width: 2.375rem;
+        height: auto;
+    }
+
+    .integration-hero__plus img:last-child {
+        width: 1.125rem;
+        height: auto;
+    }
+
+    .integration-hero__title {
+        margin-top: 2.5rem;
+        font-size: 2rem;
+    }
+
+    .integration-hero__description {
+        margin-top: 1.25rem;
+        font-size: 1rem;
+    }
+
+    .integration-hero__buttons {
+        align-self: center;
+        max-width: 100%;
+        margin-top: 2rem;
+        text-align: center;
+    }
+
+    .integration-hero .integration-hero__buttons .new-button {
+        width: 100%;
+        min-height: 3.125rem;
+        padding: 0.8125rem 1.5rem;
+        font-size: 1.0625rem;
+        line-height: 1.375rem;
+    }
+}
