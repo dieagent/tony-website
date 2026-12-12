@@ -1,0 +1,118 @@
+.compare-hero {
+    padding-top: 8.25rem;
+    padding-bottom: 4.75rem;
+}
+
+.compare-hero__logos {
+    grid-column-gap: 2.5rem;
+    grid-row-gap: 2.5rem;
+    justify-content: center;
+    align-items: center;
+    margin-top: 2.25rem;
+    display: flex;
+}
+
+.compare-hero__logo {
+    width: 8.75rem;
+    min-width: 8.75rem;
+    height: 8.75rem;
+}
+
+.compare-hero__vs {
+    font-family: var(--font-heading);
+    font-size: var(--text-h3-size);
+    line-height: var(--text-h3-line-height);
+    font-weight: var(--font-weight-semibold);
+    letter-spacing: var(--text-h3-letter-spacing);
+}
+
+.compare-hero__content {
+    grid-column-gap: 1.25rem;
+    grid-row-gap: 1.25rem;
+    text-align: center;
+    flex-flow: column;
+    justify-content: flex-start;
+    align-items: center;
+    margin-top: 2.5rem;
+    display: flex;
+}
+
+.compare-hero__title {
+    font-family: var(--font-heading);
+    font-size: var(--text-h1-size);
+    line-height: var(--text-h1-line-height);
+    font-weight: var(--font-weight-semibold);
+    letter-spacing: var(--text-h1-letter-spacing);
+}
+
+.compare-hero__description {
+    max-width: 51.375rem;
+    font-size: var(--text-base-1-size);
+    line-height: var(--text-base-1-line-height);
+    font-weight: var(--font-weight-medium);
+}
+
+.compare-note.compare-note_lowcase {
+    font-size: var(--text-base-3-size);
+    line-height: var(--text-base-3-line-height);
+    font-weight: var(--font-weight-medium);
+    text-transform: none;
+}
+
+.compare-hero__actions-wrapper {
+    grid-column-gap: 1rem;
+    grid-row-gap: 1rem;
+    flex-flow: column;
+    padding-top: 1.25rem;
+    padding-bottom: 1rem;
+    display: flex;
+}
+
+.compare-hero__buttons-wrapper {
+    grid-column-gap: 1rem;
+    grid-row-gap: 1rem;
+    justify-content: center;
+    align-items: flex-start;
+    display: flex;
+}
+
+@media screen and (max-width: 767px) {
+    .compare-hero {
+        padding-top: 8.875rem;
+        padding-bottom: 5rem;
+    }
+
+    .compare-hero .breadcrumbs {
+        display: none;
+    }
+
+    .compare-hero__logos {
+        grid-column-gap: 1.25rem;
+        grid-row-gap: 1.25rem;
+        margin-top: 0;
+    }
+
+    .compare-hero__logo {
+        width: 5rem;
+        min-width: 5rem;
+        height: 5rem;
+    }
+
+    .compare-hero__description {
+        font-size: 1rem;
+    }
+
+    .compare-hero__actions-wrapper {
+        padding-top: .75rem;
+        padding-bottom: 0;
+    }
+}
+
+@media screen and (max-width: 479px) {
+    .compare-hero__buttons-wrapper {
+        flex-flow: column;
+        justify-content: flex-start;
+        align-self: stretch;
+        align-items: center;
+    }
+}

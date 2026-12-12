@@ -1,0 +1,94 @@
+.c-blue-gradient-card {
+    border-radius: var(--radius-card);
+    background-image: radial-gradient(circle at 0 0,#2e49fb,#3ad4ff);
+    flex-flow: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    padding: 2rem;
+    display: flex;
+}
+
+.c-blue-gradient-card__text {
+    grid-column-gap: .5rem;
+    grid-row-gap: .5rem;
+    flex-flow: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    margin-bottom: auto;
+}
+
+@media screen and (max-width: 767px) {
+    .c-blue-gradient-card {
+        border-radius: 1.625rem;
+        padding: 1.25rem;
+    }
+}
+
+.n-section.products-explore:not(:last-child) {
+    padding-bottom: 0;
+}
+
+.products-explore .c-label.u-bg-white-20 {
+    padding: 0.125rem 0.5rem 0.25rem;
+    border-radius: 1.75rem;
+    font-weight: 400;
+    line-height: normal;
+    letter-spacing: 0;
+    text-transform: none;
+    color: #fff;
+}
+
+@media screen and (max-width: 767px) {
+    .n-section.products-explore {
+        padding-top: 5rem;
+        padding-bottom: 5rem;
+    }
+
+    .n-section.products-explore:last-child {
+        padding-top: 3.5rem;
+        padding-bottom: 3.5rem;
+    }
+
+    .products-explore .g-grid-3-col {
+        margin-top: 2.5rem;
+        gap: 0.5rem;
+    }
+
+    .products-explore .c-blue-gradient-card__btn-wrapper {
+        margin-top: 2.5rem;
+    }
+}
+
+.n-section.products-explore.products-explore_automations {
+    padding-top: 0;
+    padding-bottom: 6.25rem;
+}
+
+.products-explore__button {
+    display: flex;
+    justify-content: center;
+    margin-top: 1.5rem;
+}
+
+.products-explore_automations .g-grid-3-col {
+    margin-top: 3.5rem;
+}
+
+@media screen and (max-width: 767px) {
+    .n-section.products-explore.products-explore_automations {
+        padding-bottom: 5rem;
+    }
+
+    .products-explore_automations .products-explore__button {
+        display: none;
+    }
+
+    .products-explore_automations .g-grid-3-col {
+        margin-top: 2.5rem;
+        gap: 0.625rem;
+    }
+
+    .products-explore_automations .c-blue-gradient-card {
+        padding: 1.25rem 0.6875rem 2.5rem 1.25rem;
+    }
+}

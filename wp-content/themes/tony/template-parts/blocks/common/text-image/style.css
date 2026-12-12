@@ -1,0 +1,53 @@
+.text-image {
+    padding: 6.25rem 0 3.5rem;
+}
+
+.text-image__inner {
+    display: grid;
+    grid-template-columns: minmax(0, 31.6875rem) minmax(0, 38.25rem);
+    justify-content: space-between;
+    align-items: center;
+    gap: 2rem;
+}
+
+.text-image__description {
+    margin: 1rem 0 0;
+    font-size: 1.125rem;
+    font-weight: 500;
+    line-height: 1.4;
+    color: var(--color-text-hint);
+}
+
+.text-image__media {
+    display: block;
+}
+
+.text-image__image {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+@media screen and (max-width: 767px) {
+    .text-image {
+        padding: 5rem 0;
+    }
+
+    .text-image__inner {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 3rem;
+        text-align: center;
+    }
+
+    .text-image__description {
+        margin-top: 1.25rem;
+        font-size: 1rem;
+    }
+}
+
+@media screen and (max-width: 767px) {
+    /* The next section continues the 80px rhythm instead of adding its own top padding. */
+    .text-image + .n-section {
+        padding-top: 0;
+    }
+}

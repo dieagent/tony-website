@@ -1,0 +1,84 @@
+.integration-card {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    height: 100%;
+    padding: 1.25rem;
+    border-radius: 1.625rem;
+    background-color: var(--color-bg-muted);
+    color: inherit;
+    text-decoration: none;
+    transition: background-color 0.2s, box-shadow 0.2s;
+}
+
+.integration-card:hover {
+    background-color: transparent;
+    box-shadow: inset 0 0 0 2px var(--color-bg-muted);
+}
+
+.integration-card__logo {
+    display: block;
+    flex: none;
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: 25%;
+    object-fit: contain;
+}
+
+.integration-card__text {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    max-width: 100%;
+}
+
+.integration-card__title,
+.integration-card__category {
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+.integration-card__title {
+    font-size: 1.125rem;
+    font-weight: 500;
+    line-height: 1.4;
+    color: #0f172a;
+}
+
+.integration-card__category {
+    font-family: "Inter Display", Inter, sans-serif;
+    font-size: 0.8125rem;
+    font-weight: 500;
+    line-height: 1rem;
+    color: var(--color-text-hint);
+}
+
+.integration-card .integration-card__category {
+    white-space: normal;
+}
+
+@media screen and (max-width: 767px) {
+    .integration-card {
+        flex-direction: row;
+        align-items: center;
+        padding: 1rem 1.25rem;
+    }
+
+    .integration-card__logo {
+        width: 3rem;
+        height: 3rem;
+    }
+
+    .integration-card__text {
+        gap: 0.125rem;
+    }
+
+    .integration-card .integration-card__title {
+        font-size: 1rem;
+    }
+
+    .integration-card .integration-card__category {
+        white-space: nowrap;
+    }
+}

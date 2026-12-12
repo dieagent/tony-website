@@ -1,0 +1,73 @@
+.n-cta-inner.n-cta-inner2 {
+    grid-column-gap: 1.5rem;
+    grid-row-gap: 1.5rem;
+    flex-flow: column;
+}
+
+.n-cta-button-wrapper.n-cta-button-wrapper2 {
+    grid-column-gap: .5rem;
+    grid-row-gap: .5rem;
+    flex-flow: row;
+    align-items: stretch;
+}
+
+.n-cta-button-wrapper2 .button[data-wf--button--variant="new-secondary"] {
+    background-color: #ffffffb3;
+}
+
+@media screen and (min-width: 768px) {
+    .n-cta-inner.n-cta-inner2 {
+        align-items: center;
+        text-align: center;
+    }
+}
+
+@media screen and (max-width: 767px) {
+    .n-cta-inner.n-cta-inner2 {
+        grid-column-gap: 2rem;
+        grid-row-gap: 2rem;
+    }
+
+    .n-cta-button-wrapper.n-cta-button-wrapper2 {
+        flex-flow: column;
+        margin-top: 0;
+    }
+}
+
+.solutions-connect_centered {
+    padding-top: 3.5rem;
+    padding-bottom: 3.5rem;
+}
+
+.solutions-connect_centered .n-cta-inner {
+    align-items: center;
+    padding: 3rem;
+    border-radius: 2.625rem;
+    background-image: radial-gradient(108.7% 500% at 0% 50%, #2e49fb 0%, #3ad4ff 100%);
+    text-align: center;
+}
+
+.solutions-connect_centered .n-cta-content {
+    max-width: none;
+}
+
+.solutions-connect_centered .n-cta-button-wrapper {
+    align-items: center;
+}
+
+@media screen and (max-width: 767px) {
+    .solutions-connect_centered {
+        padding-top: 0;
+        padding-bottom: 0;
+    }
+
+    .solutions-connect_centered .n-cta-inner {
+        gap: 2rem;
+        padding: 3.375rem 1.5rem;
+        border-radius: 0;
+    }
+
+    .solutions-connect_centered .n-cta-button-wrapper {
+        align-items: stretch;
+    }
+}

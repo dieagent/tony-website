@@ -1,0 +1,123 @@
+.solutions-chat-card__bubble {
+    z-index: 1;
+    max-width: 13.75rem;
+    font-family: var(--font-body);
+    color: var(--color-text);
+    font-size: var(--text-base-3-size);
+    line-height: var(--text-base-3-line-height);
+    font-weight: var(--font-weight-medium);
+    letter-spacing: var(--text-base-3-letter-spacing);
+    background-image: linear-gradient(132deg,#fff9,#fff);
+    border-radius: 1rem;
+    flex: 1;
+    padding: .5rem;
+    position: relative;
+}
+
+.solutions-chat-card__bubble.solutions-chat-card__bubble_blue {
+    background-color: var(--color-telegram);
+    color: var(--color-text-inverse);
+    background-image: none;
+}
+
+.solutions-chat-card__bubble-tail {
+    z-index: -1;
+    width: 1.1875rem;
+    min-width: 1.1875rem;
+    height: 2.5625rem;
+    position: absolute;
+    inset: auto -.6rem -.1rem auto;
+}
+
+.solutions-chat-card__bubble-tail.solutions-chat-card__bubble-tail_left {
+    left: -.6rem;
+    right: 0;
+}
+
+.solutions-chat-card__bubble-title {
+    font-family: var(--font-heading);
+    font-size: 1.375rem;
+    font-weight: var(--font-weight-semibold);
+    margin-bottom: .25rem;
+}
+
+.solutions-chat-card__avatar {
+    width: 2.5rem;
+    min-width: 2.5rem;
+    height: 2.5rem;
+}
+
+.facts-list {
+    grid-column-gap: 1rem;
+    grid-row-gap: 1rem;
+    background-color: #fff3;
+    border-radius: 2.625rem;
+    grid-template-rows: auto;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-auto-columns: 1fr;
+    padding: 3.75rem 5rem;
+    display: grid;
+    box-shadow: inset -1px -1px #ffffff4d;
+}
+
+.facts-list__title {
+    font-family: var(--font-heading);
+    font-size: 3.75rem;
+    line-height: var(--text-h1-letter-spacing);
+    font-weight: 500;
+}
+
+.facts-list__description {
+    font-size: var(--text-base-2-size);
+    line-height: var(--text-base-2-line-height);
+    font-weight: var(--font-weight-medium);
+    letter-spacing: var(--text-base-2-letter-spacing);
+}
+
+.n-hero__facts-list-wrapper {
+    margin-top: auto;
+}
+
+.n-hero-spacer {
+    height: 11rem;
+}
+
+.solutions-chat-cards__wrapper {
+    position: relative;
+}
+
+.sol-hero__button-wrapper.sol-hero__button-wrapper_center {
+    justify-content: center;
+    align-items: stretch;
+}
+
+@media screen and (min-width: 768px) and (max-width: 991px) {
+    .solutions-chat-cards {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .facts-list {
+        grid-template-columns: 1fr 1fr;
+        padding: 2.5rem 3rem;
+    }
+}
+
+@media screen and (max-width: 767px) {
+    .facts-list {
+        grid-template-rows: auto auto;
+        grid-template-columns: 1fr 1fr;
+        padding: 1.5rem 2rem;
+    }
+
+    .facts-list__title {
+        font-size: 2.5rem;
+    }
+
+    .n-hero__facts-list-wrapper {
+        position: static;
+    }
+
+    .n-hero-spacer {
+        height: 5rem;
+    }
+}

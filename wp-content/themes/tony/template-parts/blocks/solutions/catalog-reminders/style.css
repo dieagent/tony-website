@@ -1,0 +1,76 @@
+.n-section__title.n-section__title_left {
+    text-align: left;
+}
+
+.reminder-card__image {
+    width: 38.25rem;
+    min-width: 38.25rem;
+    height: 42.1875rem;
+    display: block;
+}
+
+.reminder-card__image.reminder-card__image_mobile {
+    width: 23.125rem;
+    min-width: 23.125rem;
+    height: 41rem;
+    display: none;
+}
+
+.reminder-card__list-icon {
+    width: 1.125rem;
+    min-width: 1.125rem;
+    height: 1.125rem;
+}
+
+.reminder-card__list-title {
+    font-family: var(--font-heading);
+    font-size: var(--text-h5-size);
+    line-height: var(--text-h5-line-height);
+    font-weight: var(--font-weight-semibold);
+    letter-spacing: var(--text-h4-letter-spacing);
+}
+
+.reminder-card__list-description {
+    font-size: var(--text-base-3-size);
+    line-height: var(--text-base-3-line-height);
+    font-weight: var(--font-weight-medium);
+    letter-spacing: var(--text-base-3-letter-spacing);
+}
+
+.reminder-card__list-title-wrapper {
+    grid-column-gap: .5rem;
+    grid-row-gap: .5rem;
+    justify-content: flex-start;
+    align-items: center;
+    margin-bottom: .5rem;
+    display: flex;
+}
+
+@media screen and (min-width: 768px) and (max-width: 1439px) {
+    .reminder-card__image {
+        width: 100%;
+        min-width: 0;
+        height: auto;
+        aspect-ratio: 38.25 / 42.1875;
+    }
+}
+
+@media screen and (min-width: 768px) {
+    .n-section.solutions-reminders {
+        padding-bottom: 12.5rem;
+    }
+}
+
+@media screen and (max-width: 767px) {
+    .tony-section__subtitle.tony-section__subtitle_left {
+        text-align: left;
+    }
+
+    .reminder-card__image {
+        display: none;
+    }
+
+    .reminder-card__image.reminder-card__image_mobile {
+        display: block;
+    }
+}
